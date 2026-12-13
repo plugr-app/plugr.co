@@ -39,6 +39,33 @@
     <h1>What's new in Plugr</h1>
     <p class="meta">Every release in plain English. Bookmark this page if you want to follow along.</p>
 
+    <h2 id="v1-0-36">1.0.36 — Rescan one plugin, not your whole library</h2>
+    <p class="meta">December 13, 2026</p>
+    <p>
+      After you install an update, Plugr should notice without re-reading every plugin you own. Until now the
+      only way to pick up a newly installed version was a full scan, which on a large library is a long wait to
+      confirm one thing you already know you did.
+    </p>
+
+    <h3>Rescan selected</h3>
+    <ul>
+      <li>Right-click a plugin — or select several — and choose Rescan. Plugr re-reads just those from your
+        drive and immediately re-checks them against their update sources, so something you've just updated
+        goes from "update available" to "up to date" in a couple of seconds</li>
+      <li>It tells you what moved, so you can see the version actually changed rather than taking it on faith</li>
+      <li>A full scan is still what finds newly installed plugins, new formats of ones you already have, and
+        renamed files. Rescan deliberately sticks to what can change when a plugin is updated in place</li>
+    </ul>
+
+    <h3>Fixes</h3>
+    <ul>
+      <li>Antares AutoTune Advanced was being checked against a different product's release notes, and the
+        version it reported was pulled out of the middle of a sentence rather than from an actual release.
+        A brand-new plugin looked like it needed a paid major upgrade. It now says to check manually, which is
+        the honest answer until Antares publishes release notes for it</li>
+      <li>Replaced an Antares download link that had stopped working</li>
+    </ul>
+
     <h2 id="v1-0-35">1.0.35 — Bulk actions apply to everything you picked</h2>
     <p class="meta">October 27, 2026</p>
     <p>
