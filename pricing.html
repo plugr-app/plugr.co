@@ -116,7 +116,7 @@
     </div>
 
     <p class="text-center mt-6 text-muted" style="font-size: 13.5px;">
-      Prices in USD. Tax added at checkout where applicable. Payments processed by our merchant of record (LemonSqueezy).
+      Prices in USD. Tax added at checkout where applicable. Payments processed by our merchant of record (Polar).
     </p>
   </div>
 </section>
@@ -351,13 +351,12 @@
       if (e.target.tagName === 'A') { nav.classList.remove('open'); btn.setAttribute('aria-expanded','false'); }
     });
 
-    // Buy buttons → Lemon Squeezy hosted checkout, one URL per tier.
-    // The `enabled=<variantId>` query param pre-selects the right variant
-    // so the customer doesn't have to pick again on the checkout page.
+    // Buy buttons → Polar hosted checkout, one checkout link per plan
+    // (the same links the app's plan picker opens).
     var CHECKOUT = {
-      monthly:  'https://plugr.lemonsqueezy.com/checkout/buy/fb836312-b7ef-4185-a9ab-0ad3b974a1fa?enabled=1851090',
-      annual:   'https://plugr.lemonsqueezy.com/checkout/buy/3d0415fb-4bc3-4329-934b-a47635c517ac?enabled=1851103',
-      lifetime: 'https://plugr.lemonsqueezy.com/checkout/buy/9831e89b-745f-4b0e-be3a-fa53280aac30?enabled=1851105',
+      monthly:  'https://buy.polar.sh/polar_cl_f7Dw6P1XP8xeH6w07Fa1MhOIHTLtolNOfNt8q2D3KbR',
+      annual:   'https://buy.polar.sh/polar_cl_KQ668QOy67oZ2S5vB6LamhhaeOJm7QylpOJTe2FMJIv',
+      lifetime: 'https://buy.polar.sh/polar_cl_eFikUcYB344SGqjF95S6qu7PomVmOCWc8wP7d4YOzDr',
     };
     document.querySelectorAll('[data-buy]').forEach(function (a) {
       var tier = a.getAttribute('data-buy');
