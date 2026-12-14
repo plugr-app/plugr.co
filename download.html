@@ -15,6 +15,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="theme-color" content="#0b0d12" />
   <link rel="stylesheet" href="/styles/main.css" />
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="71e09bff-65fa-4882-a141-3a10d854eff1" data-domains="plugr.co"></script>
 </head>
 <body>
 
@@ -165,6 +166,8 @@ var btn=document.getElementById('download-btn');
 if(btn){
   btn.addEventListener('click',function(e){
     e.preventDefault();
+    // Count the click in Umami (no cookies, no personal data).
+    try{if(window.umami)window.umami.track('Download');}catch(_){}
     var orig=btn.innerHTML;
     btn.style.opacity='0.7';btn.style.pointerEvents='none';
     btn.innerHTML='Preparing download…';
