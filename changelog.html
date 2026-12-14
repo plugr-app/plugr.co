@@ -39,6 +39,36 @@
     <h1>What's new in Plugr</h1>
     <p class="meta">Every release in plain English. Bookmark this page if you want to follow along.</p>
 
+    <h2 id="v1-0-37">1.0.37 — Fewer false "update available" results</h2>
+    <p class="meta">December 14, 2026</p>
+    <p>
+      An update badge is only useful if you can trust it. This release goes after the cases where Plugr said
+      something needed updating when it didn't, and the ones where it couldn't tell at all.
+    </p>
+    <h3>When the latest version still reports the old number</h3>
+    <ul>
+      <li>Some developers ship an update whose plugin still reports the previous version number (Cradle documents
+        this for several of its plugins). Plugr now knows about those, so a plugin you've already updated reads as
+        up to date</li>
+      <li>For any it doesn't know about, there's a new <strong>Already installed it?</strong> link on the plugin's
+        update line. It only appears when every format of the plugin reports the same older number; when just the
+        AAX lags behind, the existing <strong>Mark AAX as current</strong> banner still handles it</li>
+    </ul>
+    <h3>More plugins get a real version check</h3>
+    <ul>
+      <li>Many plugins have their developer's update address built into them. When a developer's website doesn't
+        list a version, Plugr now reads that address from the plugin and checks it</li>
+      <li>New version checks for Modalics, Newfangled Audio EQuivocate, Acon Digital Verberate 2, DeFilter and
+        Acoustica, and W. A. Production plugins that publish an update log</li>
+      <li>Changelogs that aren't in newest-first order are now read correctly</li>
+    </ul>
+    <h3>Fixes</h3>
+    <ul>
+      <li>Voxengo and CHORDS Pro checks were reading the wrong version</li>
+      <li>A bundle-ID rule was crediting some plugins to the wrong developer</li>
+      <li>GForce Installer is now recognised as GForce's update manager</li>
+    </ul>
+
     <h2 id="v1-0-36">1.0.36 — Rescan one plugin, not your whole library</h2>
     <p class="meta">December 13, 2026</p>
     <p>
