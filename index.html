@@ -126,8 +126,8 @@
            view at 2x resolution (~2880×1800) for retina sharpness. -->
       <div class="hero-screenshot">
         <img src="/assets/screenshots/library-hero.png"
-             alt="Plugr library view showing a grid of plugin cards with category colors, update statuses, and an Arturia plugin selected in the detail panel"
-             width="1080" height="700"
+             alt="Plugr library filtered to Updates available, one card per plugin, with Neutron 5 selected and an Update in Native Access button in the detail panel"
+             width="1080" height="675"
              onerror="this.style.display='none'; this.parentElement.innerHTML='<div style=&quot;aspect-ratio: 16/10; display: flex; align-items: center; justify-content: center; color: var(--muted); font-size: 14px; padding: 24px; text-align: center;&quot;>Library view screenshot<br/><small style=&quot;opacity: 0.7;&quot;>Add /assets/screenshots/library-hero.png<br/>(recommended: 2160×1400 PNG)</small></div>'" />
       </div>
     </div>
@@ -198,18 +198,19 @@
         </p>
         <ul class="checks">
           <li>Works with hundreds of major plugin and app developers right out of the box</li>
-          <li>Plugr checks for updates automatically on launch, and re-checks any time you click "Check for Plugin Updates"</li>
+          <li>Plugr checks for updates automatically on launch, re-checks any time you click "Check for Updates", and sends a macOS notification when something new turns up</li>
           <li>For developers Plugr doesn't know yet, the "Find update source" flow lets you choose — have Plugr search the developer's site automatically, or paste in the right page manually</li>
           <li>Teach Plugr a source for one plugin, and it'll try the same pattern on every other plugin from the same developer — enabling update tracking for a whole catalog in one click</li>
           <li>"Major upgrade" badge for big version jumps, so you know which updates might be paid</li>
-          <li>Companion Apps tab puts Native Access, Waves Central, Adobe Creative Cloud, and every other update manager one tap away — with update badges when a managed plugin needs attention</li>
+          <li>Apps get a second opinion from Homebrew's public list of Mac app versions, so updates the usual source misses still turn up</li>
+          <li>The Update Managers tab puts Native Access, Waves Central, Adobe Creative Cloud, and every other update manager one click away — with update badges when a managed plugin needs attention</li>
           <li>Working sources that opted in users submit feed back into a shared pool — making Plugr get better every time you use it</li>
         </ul>
       </div>
       <div class="visual">
         <img src="/assets/screenshots/updates.png"
-             alt="Plugr update status badges showing 'Update available', 'Up to date', 'Major upgrade' pills across a grid of plugins"
-             width="640" height="420"
+             alt="Plugr's Updates available view: one card per plugin with its formats, the new version, and a Major upgrade badge where it's likely paid"
+             width="640" height="390"
              onerror="this.style.display='none'; this.parentElement.style.aspectRatio='3/2'; this.parentElement.style.display='flex'; this.parentElement.style.alignItems='center'; this.parentElement.style.justifyContent='center'; this.parentElement.innerHTML='<span style=&quot;color: var(--muted); font-size: 13px;&quot;>Update badges screenshot</span>'" />
       </div>
     </div>
@@ -242,8 +243,8 @@
       </div>
       <div class="visual">
         <img src="/assets/screenshots/projects.png"
-             alt="Plugr Projects view showing a table of DAW projects with BPM, key signature, plugin counts, and tier ratings"
-             width="640" height="420"
+             alt="Plugr Projects view: your most-used plugins and the category mix across 391 projects"
+             width="640" height="381"
              onerror="this.style.display='none'; this.parentElement.style.aspectRatio='3/2'; this.parentElement.style.display='flex'; this.parentElement.style.alignItems='center'; this.parentElement.style.justifyContent='center'; this.parentElement.innerHTML='<span style=&quot;color: var(--muted); font-size: 13px;&quot;>Projects view screenshot</span>'" />
       </div>
     </div>
@@ -256,6 +257,7 @@
           Plugr keeps an eye on the major plugin sale sites — Plugin Boutique, Audio Plugin Deals, and more — and brings everything into one tidy feed. Filter by what matters to you.
         </p>
         <ul class="checks">
+          <li>Today's top deals lead with plugins you watch and developers you already own, then the biggest discounts</li>
           <li>See at a glance which deals are upgrades to plugins you already own</li>
           <li>Set deal alerts on any plugin, developer, or custom keyword — even for products you don't own yet. Plugr pings you with a native macOS notification the moment a matching sale lands.</li>
           <li>Filter by developers you trust, or just browse everything on sale today</li>
@@ -267,7 +269,7 @@
       <div class="visual">
         <img src="/assets/screenshots/deals.png"
              alt="Plugr Deals tab showing deal cards with discount percentages and Today's Top Deals"
-             width="640" height="420"
+             width="640" height="320"
              onerror="this.style.display='none'; this.parentElement.style.aspectRatio='3/2'; this.parentElement.style.display='flex'; this.parentElement.style.alignItems='center'; this.parentElement.style.justifyContent='center'; this.parentElement.innerHTML='<span style=&quot;color: var(--muted); font-size: 13px;&quot;>Deals tab screenshot</span>'" />
       </div>
     </div>
@@ -289,7 +291,7 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
         </div>
         <h3>Producer tools</h3>
-        <p>Tap tempo, BPM ↔ delay calculator, Camelot wheel — built right in. No more flipping to a browser tab in the middle of a session.</p>
+        <p>Tap tempo, BPM ↔ delay, pitch shift → tempo, note ↔ frequency, dB ↔ gain and a Camelot wheel — built right in. No more flipping to a browser tab in the middle of a session.</p>
       </div>
       <div class="feature-card">
         <div class="icon">
@@ -303,7 +305,7 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
         </div>
         <h3>Multi-format aware</h3>
-        <p>Tag, categorize, or set an update source on one format and every other format of the same plugin (VST3, VST2, AU, AAX, CLAP) inherits it automatically — no more managing the same plugin five times.</p>
+        <p>Plugr shows each plugin once, with all its formats on one card. Tag it, categorize it or give it an update source once, and every format (VST3, VST2, AU, AAX, CLAP) follows — no more managing the same plugin five times.</p>
       </div>
       <div class="feature-card">
         <div class="icon">
@@ -445,7 +447,7 @@
         <summary>How accurate is the update checking?</summary>
         <div class="answer">
           <p>For the hundreds of developers Plugr knows about — most of the big names you use every day — very accurate. For developers it doesn't recognize yet, Plugr's built-in tools will help find the correct update source, or allow you to manually add them as needed, then remembers for next time. With a little bit of one-time setup, Plugr becomes a reliable one-stop update machine.</p>
-          <p>Several developers (Plugin Alliance, Native Instruments, Slate Digital, Waves, and others) handle updates through their own update managers. Plugr knows about those too, and points you to the right place to grab the update, organizing all your companion apps in one central location.</p>
+          <p>Several developers (Plugin Alliance, Native Instruments, Slate Digital, Waves, and others) handle updates through their own update managers. Plugr knows about those too, and points you to the right place to grab the update, with every update manager together on one tab.</p>
         </div>
       </details>
 

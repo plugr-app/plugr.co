@@ -62,14 +62,15 @@
           <li>See file size, version, and developer at a glance</li>
           <li>Switch between a grid of cards or a sortable, resizable table view</li>
           <li>Filter by format, category, developer, update status, tags, and favorites</li>
-          <li>Multi-format aware — set a category, tag, or update source on one format and the rest of the family (VST3, VST2, AU, AAX, CLAP) inherit it</li>
+          <li>Each plugin shows once, with its VST3, AU, AAX and CLAP formats together on one card — or list every format separately with one click</li>
+          <li>Keyboard friendly — arrow keys move through your library, F stars a plugin, Esc closes the details</li>
           <li>Catches the rest of your apps too — organize everything in one place and never miss an update</li>
         </ul>
       </div>
       <div class="visual">
         <img src="/assets/screenshots/library-grid.png"
-             alt="Plugr library showing a grid of plugin cards organized by category"
-             width="640" height="420"
+             alt="Plugr library showing instruments as one card per plugin, each with its formats, version and update status"
+             width="640" height="432"
              onerror="this.style.display='none'; this.parentElement.style.aspectRatio='3/2'; this.parentElement.style.display='flex'; this.parentElement.style.alignItems='center'; this.parentElement.style.justifyContent='center'; this.parentElement.innerHTML='<span style=&quot;color: var(--muted); font-size: 13px;&quot;>Library grid screenshot</span>'" />
       </div>
     </div>
@@ -93,7 +94,7 @@
       <div class="visual">
         <img src="/assets/screenshots/tags.png"
              alt="Plugin detail panel showing custom tags and a personal notes field"
-             width="640" height="420"
+             width="640" height="396"
              onerror="this.style.display='none'; this.parentElement.style.aspectRatio='3/2'; this.parentElement.style.display='flex'; this.parentElement.style.alignItems='center'; this.parentElement.style.justifyContent='center'; this.parentElement.innerHTML='<span style=&quot;color: var(--muted); font-size: 13px;&quot;>Tags &amp; notes screenshot</span>'" />
       </div>
     </div>
@@ -115,6 +116,9 @@
         <ul class="checks">
           <li>Works with hundreds of major developers right out of the box (FabFilter, Soundtoys, Native Instruments, iZotope, Valhalla, UAD, Plugin Alliance, Cableguys, Xfer Records, and many more)</li>
           <li>Spots big version jumps and flags them with a "Major upgrade" badge so you know which updates might be paid</li>
+          <li>Not buying a paid upgrade? Ignore major upgrades for that plugin and still get the free updates within your version</li>
+          <li>Apps get a second opinion from Homebrew's public list of Mac app versions, so updates the usual source misses still turn up</li>
+          <li>A macOS notification when a check finds updates you haven't seen yet</li>
           <li>Check your entire library at once with a single click</li>
           <li>For developers Plugr doesn't recognize yet, the "Find update source" flow lets you either auto-search the developer's site or enter the page manually — and saved sources can be edited or removed later</li>
           <li>Teach Plugr a source for one plugin and it'll offer to mirror that pattern to every other plugin from the same developer — set up update tracking for a whole catalog with one click</li>
@@ -123,8 +127,8 @@
       </div>
       <div class="visual">
         <img src="/assets/screenshots/updates-detail.png"
-             alt="Update available badge showing 'Update available — Get v4.2.1' next to a plugin"
-             width="640" height="420"
+             alt="Plugr detail panel for Neutron 5: update to v5.3.0 available, with one button to update it in Native Access"
+             width="640" height="578"
              onerror="this.style.display='none'; this.parentElement.style.aspectRatio='3/2'; this.parentElement.style.display='flex'; this.parentElement.style.alignItems='center'; this.parentElement.style.justifyContent='center'; this.parentElement.innerHTML='<span style=&quot;color: var(--muted); font-size: 13px;&quot;>Update detection screenshot</span>'" />
       </div>
     </div>
@@ -132,13 +136,13 @@
 </section>
 
 <!-- ================================================================
-     COMPANION APPS
+     UPDATE MANAGERS
      ================================================================ -->
 <section class="section-tight">
   <div class="container">
     <div class="split-row flip">
       <div>
-        <span class="eyebrow">Companion Apps</span>
+        <span class="eyebrow">Update Managers</span>
         <h2>Every developer's update manager in one place</h2>
         <p class="lead">
           A lot of your library lives behind update managers — Native Access, Waves Central, Splice, Creative Cloud, Plugin Alliance Installer, etc. Plugr puts all of them on one screen so you don't have to dig through Launchpad.
@@ -151,10 +155,10 @@
         </ul>
       </div>
       <div class="visual">
-        <img src="/assets/screenshots/companion-apps.png"
-             alt="Plugr Companion Apps tab showing a grid of cards for Native Access, Waves Central, Splice, and other update managers with icons and update badges"
-             width="640" height="420"
-             onerror="this.style.display='none'; this.parentElement.style.aspectRatio='3/2'; this.parentElement.style.display='flex'; this.parentElement.style.alignItems='center'; this.parentElement.style.justifyContent='center'; this.parentElement.innerHTML='<span style=&quot;color: var(--muted); font-size: 13px;&quot;>Companion Apps screenshot</span>'" />
+        <img src="/assets/screenshots/update-managers.png"
+             alt="Plugr Update Managers tab showing a card for each update manager, such as Native Access and Plugin Alliance Installation Manager, with how many plugins each handles and how many have updates"
+             width="640" height="409"
+             onerror="this.style.display='none'; this.parentElement.style.aspectRatio='3/2'; this.parentElement.style.display='flex'; this.parentElement.style.alignItems='center'; this.parentElement.style.justifyContent='center'; this.parentElement.innerHTML='<span style=&quot;color: var(--muted); font-size: 13px;&quot;>Update Managers screenshot</span>'" />
       </div>
     </div>
   </div>
@@ -190,8 +194,8 @@
       </div>
       <div class="visual">
         <img src="/assets/screenshots/projects-detail.png"
-             alt="Plugr projects view showing a table of DAW projects with tempo, key, and plugin counts"
-             width="640" height="420"
+             alt="A project expanded in Plugr, with its status, tempo and key, and every bounce as a playable waveform"
+             width="640" height="338"
              onerror="this.style.display='none'; this.parentElement.style.aspectRatio='3/2'; this.parentElement.style.display='flex'; this.parentElement.style.alignItems='center'; this.parentElement.style.justifyContent='center'; this.parentElement.innerHTML='<span style=&quot;color: var(--muted); font-size: 13px;&quot;>Projects view screenshot</span>'" />
       </div>
     </div>
@@ -213,6 +217,7 @@
         </p>
         <ul class="checks">
           <li>Pulls in deals from trusted vendors like Plugin Boutique, Audio Plugin Deals, and more</li>
+          <li>Today's top deals lead with plugins you watch and developers you already own, then the biggest discounts</li>
           <li>Filter by developers you trust, or just browse everything on sale today</li>
           <li>See instantly which deals are upgrades to plugins you already own</li>
           <li>View prices in your local currency — USD, EUR, GBP, JPY</li>
@@ -222,8 +227,8 @@
       </div>
       <div class="visual">
         <img src="/assets/screenshots/deals-detail.png"
-             alt="Plugr deals tab showing discount badges and 'You own' labels"
-             width="640" height="420"
+             alt="Plugr Deals tab: today's top deals, picked for your library, with filters for developers you own and upgrades"
+             width="640" height="400"
              onerror="this.style.display='none'; this.parentElement.style.aspectRatio='3/2'; this.parentElement.style.display='flex'; this.parentElement.style.alignItems='center'; this.parentElement.style.justifyContent='center'; this.parentElement.innerHTML='<span style=&quot;color: var(--muted); font-size: 13px;&quot;>Deals tab screenshot</span>'" />
       </div>
     </div>
@@ -244,7 +249,7 @@
           pings you on macOS the moment a matching sale shows up. Works even for plugins you don't own yet.
         </p>
         <ul class="checks">
-          <li>One-click bell icons next to every plugin, developer name, and deal card — turn watches on and off from anywhere in the app</li>
+          <li>A bell on every plugin and deal card — watch that plugin, or everything from its developer — and turn watches on and off from anywhere in the app</li>
           <li>Watch by plugin (e.g. "Melodyne 5"), by developer (e.g. "Plugin Alliance"), or by custom keywords (e.g. "uvi falcon", "celemony") — perfect for plugins Plugr doesn't track natively</li>
           <li>Native macOS notifications when matches land, with smart 24-hour dedupe so you're never blasted with the same alert twice</li>
           <li>"N new" badge on the Deals tab so you know exactly when there's fresh stuff to look at</li>
@@ -255,7 +260,7 @@
       <div class="visual">
         <img src="/assets/screenshots/deal-alerts.png"
              alt="Plugr 'My Deal Alerts' management modal showing watches for plugins, developers, and keywords"
-             width="640" height="420"
+             width="640" height="524"
              onerror="this.style.display='none'; this.parentElement.style.aspectRatio='3/2'; this.parentElement.style.display='flex'; this.parentElement.style.alignItems='center'; this.parentElement.style.justifyContent='center'; this.parentElement.innerHTML='<span style=&quot;color: var(--muted); font-size: 13px;&quot;>Deal Alerts manager screenshot</span>'" />
       </div>
     </div>
@@ -279,13 +284,14 @@
           <li>Tap tempo — find the BPM of anything by tapping along, or with the spacebar</li>
           <li>BPM ↔ delay calculator — convert between any BPM and millisecond delay times for any note value</li>
           <li>Camelot wheel — find harmonically compatible keys for mixing or remixing</li>
+          <li>Pitch shift → tempo, note ↔ frequency and dB ↔ linear gain for the rest of the everyday studio math</li>
           <li>Always available, always at the same place — no more juggling browser tabs</li>
         </ul>
       </div>
       <div class="visual">
         <img src="/assets/screenshots/tools.png"
-             alt="Plugr Tools tab showing tap tempo, delay calculator, and Camelot wheel"
-             width="640" height="420"
+             alt="Plugr Tools tab: tap tempo, BPM to delay times, pitch shift to tempo, note to frequency and dB to gain"
+             width="640" height="477"
              onerror="this.style.display='none'; this.parentElement.style.aspectRatio='3/2'; this.parentElement.style.display='flex'; this.parentElement.style.alignItems='center'; this.parentElement.style.justifyContent='center'; this.parentElement.innerHTML='<span style=&quot;color: var(--muted); font-size: 13px;&quot;>Tools tab screenshot</span>'" />
       </div>
     </div>
@@ -343,7 +349,7 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg>
         </div>
         <h3>Multi-format aware</h3>
-        <p>Tag, categorize, or set an update source on one format and every other format of the same plugin (VST3, VST2, AU, AAX, CLAP) inherits it automatically.</p>
+        <p>Each plugin shows once, with all its formats on one card. Tag it, categorize it or give it an update source once, and every format (VST3, VST2, AU, AAX, CLAP) follows.</p>
       </div>
       <div class="feature-card">
         <div class="icon">
@@ -351,6 +357,13 @@
         </div>
         <h3>Duplicate detection</h3>
         <p>Spot older copies of the same plugin sitting alongside newer versions — perfect for cleaning out years of accumulated crap.</p>
+      </div>
+      <div class="feature-card">
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg>
+        </div>
+        <h3>Ready for macOS 28</h3>
+        <p>macOS 28 drops Rosetta, so Intel-only plugins stop loading. Plugr flags them now, spots the leftover Intel copies you can safely delete, and tells you when an update has a native version.</p>
       </div>
       <div class="feature-card">
         <div class="icon">
@@ -371,7 +384,7 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
         </div>
         <h3>Right-click for quick actions</h3>
-        <p>Right-click any plugin (or a multi-selection) for a contextual menu — favorite, hide, tag, change category, delete to Trash. The fastest way to clean up a list.</p>
+        <p>Right-click any plugin (or a multi-selection) for a contextual menu — favorite, hide, ignore updates, rescan, tag, change category, move to Trash. The fastest way to clean up a list.</p>
       </div>
       <div class="feature-card">
         <div class="icon">
