@@ -39,6 +39,37 @@
     <h1>What's new in Plugr</h1>
     <p class="meta">Every release in plain English. Bookmark this page if you want to follow along.</p>
 
+    <h2 id="v1-0-38">1.0.38 — A second opinion on every app update</h2>
+    <p class="meta">December 14, 2026</p>
+    <p>
+      This release is about catching updates Plugr used to miss, and about trusting the developer's own word over
+      anyone else's.
+    </p>
+    <h3>Apps get a second source</h3>
+    <ul>
+      <li>Plugr now also checks your apps against Homebrew's public list of Mac app versions. If Homebrew knows of a
+        newer version than the usual source does, Plugr tells you, and says where it found it. It caught updates for
+        iLok License Manager, Ableton Live, Tailscale, OpenVPN Connect, OneDrive and Novation Components that had
+        slipped through</li>
+      <li>When an app's own built-in update feed has stopped being updated by its developer, Plugr no longer believes
+        it and checks elsewhere</li>
+      <li>Apps that update themselves now get an <strong>Open to update</strong> button instead of a download link</li>
+    </ul>
+    <h3>More plugins get a real version check</h3>
+    <ul>
+      <li>New checks for McDSP, Spire, Serato Sample, Auto-Align 2, HALion Sonic, SoundID Reference, Sonic Academy
+        Kick 2 and Xfer DJMFilter, plus around 40 plugins whose developers don't publish a version anywhere else</li>
+      <li>Formats that report a meaningless version (some AAX copies say 0.0.0 or a wrapper's number) now borrow the
+        version from another format of the same plugin, so far fewer plugins sit at "unknown"</li>
+    </ul>
+    <h3>Fixes</h3>
+    <ul>
+      <li>Ableton Live, Kontakt, Filterverse, LFO Tool and Life were each being compared against the wrong number</li>
+      <li>Polyverse I Wish and Manipulator, Xfer DJMFilter and OTT, and elysia phils cascade no longer show as
+        outdated after you install the latest version</li>
+      <li>Apps now show the name you see in Finder rather than an internal codename</li>
+    </ul>
+
     <h2 id="v1-0-37">1.0.37 — Fewer false "update available" results</h2>
     <p class="meta">December 14, 2026</p>
     <p>
