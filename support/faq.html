@@ -29,7 +29,7 @@
       {
         "@type": "Question",
         "name": "Which DAWs does Plugr work with for project parsing?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Plugr can read project files from Ableton Live (.als, .alp), Logic Pro (.logicx), and FL Studio (.flp). We're looking at adding more — Pro Tools, Cubase, Studio One, REAPER, and Bitwig are all on the list — but those will come later. Even without project parsing, Plugr works great with any DAW for the software library, update checking, and deals features." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Plugr can read project files from Ableton Live (.als, .alp), Logic Pro (.logicx), and FL Studio (.flp). We're looking at adding more — Pro Tools, Cubase, Studio One, REAPER, and Bitwig are all on the list — but those will come later. Even without project parsing, Plugr works great with any DAW for the software library, update checking and cleanup." }
       },
       {
         "@type": "Question",
@@ -44,7 +44,7 @@
       {
         "@type": "Question",
         "name": "How does the free trial work?",
-        "acceptedAnswer": { "@type": "Answer", "text": "The trial is 14 days, no credit card required. Most features work right away — library scan, project scans across Ableton/Logic/FL, the Deals tab and deal alerts, tags, notes, favorites, ratings, and the full producer tools. Update checking is capped at 100 plugins during the trial (more than enough to see how it works), and the power-user features unlock with a paid plan: bulk operations, the 8 studio palette themes, iCloud sync, library CSV export, and backup/restore. When the trial ends, Plugr drops to read-only mode for the library and projects. You keep all your data, but you can't run new scans or check for updates until you subscribe. The Deals tab keeps working forever, even without a paid license." }
+        "acceptedAnswer": { "@type": "Answer", "text": "The trial is 14 days, no credit card required. Most features work right away — library scan, project scans across Ableton/Logic/FL, tags, notes, favorites, ratings, and the full producer tools. Update checking is capped at 100 plugins during the trial (more than enough to see how it works), and the power-user features unlock with a paid plan: bulk operations, the 8 studio palette themes, iCloud sync, library CSV export, and backup/restore. When the trial ends, Plugr drops to read-only mode for the library and projects. You keep all your data, but you can't run new scans or check for updates until you subscribe." }
       },
       {
         "@type": "Question",
@@ -69,27 +69,17 @@
       {
         "@type": "Question",
         "name": "Does Plugr send my data anywhere?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Your library, projects, tags, favorites, and notes all stay on your Mac. Plugr only reaches out to: Developer websites, to check for plugin updates (read-only); Deal sites, to pull in offers (read-only); Our licensing server, to verify your subscription is active; Homebrew's public list of Mac app versions, to double-check app updates (read-only); and, only if you opt in to sharing, the names, developers and update sources of plugins Plugr can't check yet, so they can be added for everyone. Never your projects, tags, notes or files. If you turn on iCloud sync, your data syncs between your own Macs through Apple's iCloud — not our servers. Full details in the privacy policy." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Your library, projects, tags, favorites, and notes all stay on your Mac. Plugr only reaches out to: Developer websites, to check for plugin updates (read-only); Our licensing server, to verify your subscription is active; Homebrew's public list of Mac app versions, to double-check app updates (read-only); and, unless you turn community sharing off, the names, developers and update sources of plugins Plugr can't check yet, so they can be added for everyone. Never your projects, tags, notes or files. If you turn on iCloud sync, your data syncs between your own Macs through Apple's iCloud — not our servers. Full details in the privacy policy." }
       },
       {
         "@type": "Question",
         "name": "Does Plugr work offline?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Mostly, yes. Scanning, organizing, project parsing, producer tools, themes, and viewing existing data all work offline. The features that need a connection are update checks and the Deals tab — both of which need to reach the internet." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Mostly, yes. Scanning, organizing, project parsing, producer tools, themes, and viewing existing data all work offline. The features that need a connection are update checks, licensing and the Claude and ChatGPT connection." }
       },
       {
         "@type": "Question",
         "name": "Where does Plugr keep its data?",
         "acceptedAnswer": { "@type": "Answer", "text": "In ~/Library/Application Support/Plugr/. That folder contains your library cache, tags, favorites, custom update sources, and preferences. If you delete it, Plugr will start fresh on next launch." }
-      },
-      {
-        "@type": "Question",
-        "name": "Where do the deals come from?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Plugr currently pulls deals from Plugin Boutique and Audio Plugin Deals. We're looking at adding more sources over time. Each source is updated automatically several times a day, so you're always seeing what's current." }
-      },
-      {
-        "@type": "Question",
-        "name": "I see a deal listed that doesn't actually exist anymore.",
-        "acceptedAnswer": { "@type": "Answer", "text": "That happens occasionally — retailers sometimes pull deals early or the prices change. If you find one, you can dismiss it with the × button. Plugr refreshes the deal list automatically, so stale entries usually disappear within a day or two." }
       },
       {
         "@type": "Question",
@@ -162,7 +152,7 @@
         <summary>Which DAWs does Plugr work with for project parsing?</summary>
         <div class="answer">
           <p>Plugr can read project files from <strong>Ableton Live</strong> (<code>.als</code>, <code>.alp</code>), <strong>Logic Pro</strong> (<code>.logicx</code>), and <strong>FL Studio</strong> (<code>.flp</code>). We're looking at adding more — Pro Tools, Cubase, Studio One, REAPER, and Bitwig are all on the list — but those will come later.</p>
-          <p>Even without project parsing, Plugr works great with any DAW for the software library, update checking, and deals features.</p>
+          <p>Even without project parsing, Plugr works great with any DAW for the software library, update checking and cleanup.</p>
         </div>
       </details>
 
@@ -195,8 +185,8 @@
       <details id="trial">
         <summary>How does the free trial work?</summary>
         <div class="answer">
-          <p>The trial is 14 days, no credit card required. Most features work right away — library scan, project scans across Ableton/Logic/FL, the Deals tab and deal alerts, tags, notes, favorites, ratings, and the full producer tools. Update checking is capped at 100 plugins during the trial (more than enough to see how it works), and the power-user features unlock with a paid plan: bulk operations, the 8 studio palette themes, iCloud sync, library CSV export, and backup/restore.</p>
-          <p>When the trial ends, Plugr drops to read-only mode for the library and projects. You keep all your data, but you can't run new scans or check for updates until you subscribe. The <strong>Deals tab keeps working forever</strong>, even without a paid license.</p>
+          <p>The trial is 14 days, no credit card required. Most features work right away — library scan, project scans across Ableton/Logic/FL, tags, notes, favorites, ratings, and the full producer tools. Update checking is capped at 100 plugins during the trial (more than enough to see how it works), and the power-user features unlock with a paid plan: bulk operations, the 8 studio palette themes, iCloud sync, library CSV export, and backup/restore.</p>
+          <p>When the trial ends, Plugr drops to read-only mode for the library and projects. You keep all your data, but you can't run new scans or check for updates until you subscribe.</p>
         </div>
       </details>
 
@@ -240,11 +230,10 @@
           <p>Your library, projects, tags, favorites and notes all stay on your Mac. Plugr only reaches out to:</p>
           <ul>
             <li><strong>Developer websites</strong>, to check for plugin updates (read-only)</li>
-            <li><strong>Deal sites</strong>, to pull in offers (read-only)</li>
             <li><strong>Our licensing server</strong>, to verify your subscription is active</li>
             <li><strong>Homebrew's public list of Mac app versions</strong>, to double-check app updates (read-only)</li>
             <li><strong>Only if you connect Claude or another AI app:</strong> the library details it asks for during your conversations, which reach that AI provider as part of the chat</li>
-            <li><strong>Only if you opt in to sharing:</strong> the names, developers and update sources of plugins Plugr can't check yet, so they can be added for everyone. Never your projects, tags, notes or files.</li>
+            <li><strong>Unless you turn community sharing off:</strong> the names, developers and update sources of plugins Plugr can't check yet, so they can be added for everyone. Never your projects, tags, notes or files.</li>
           </ul>
           <p>If you turn on iCloud sync, your data syncs between your own Macs through Apple's iCloud — not our servers. Full details in the <a class="text-link" href="/legal/privacy.html">privacy policy</a>.</p>
         </div>
@@ -253,7 +242,7 @@
       <details>
         <summary>Does Plugr work offline?</summary>
         <div class="answer">
-          <p>Mostly, yes. Scanning, organizing, project parsing, producer tools, themes, and viewing existing data all work offline. The features that need a connection are update checks and the Deals tab — both of which need to reach the internet.</p>
+          <p>Mostly, yes. Scanning, organizing, project parsing, producer tools, themes, and viewing existing data all work offline. The features that need a connection are update checks, licensing and the Claude and ChatGPT connection.</p>
         </div>
       </details>
 
@@ -261,23 +250,6 @@
         <summary>Where does Plugr keep its data?</summary>
         <div class="answer">
           <p>In <code>~/Library/Application Support/Plugr/</code>. That folder contains your library cache, tags, favorites, custom update sources, and preferences. If you delete it, Plugr will start fresh on next launch.</p>
-        </div>
-      </details>
-
-      <!-- DEALS TAB -->
-      <h2 style="margin: 48px 0 20px; font-size: 1.25rem;">The Deals tab</h2>
-
-      <details>
-        <summary>Where do the deals come from?</summary>
-        <div class="answer">
-          <p>Plugr currently pulls deals from <strong>Plugin Boutique</strong> and <strong>Audio Plugin Deals</strong>. We're looking at adding more sources over time. Each source is updated automatically several times a day, so you're always seeing what's current.</p>
-        </div>
-      </details>
-
-      <details>
-        <summary>I see a deal listed that doesn't actually exist anymore.</summary>
-        <div class="answer">
-          <p>That happens occasionally — retailers sometimes pull deals early or the prices change. If you find one, you can dismiss it with the × button. Plugr refreshes the deal list automatically, so stale entries usually disappear within a day or two.</p>
         </div>
       </details>
 
@@ -323,7 +295,8 @@
   <div class="container-wide">
     <div class="site-footer-grid">
       <div><div class="brand"><img src="/assets/logos/plugr-logo-dark.png" alt="Plugr" /></div><p class="footer-tag">The audio plugin library you didn't know you needed. Built for Mac, by a working producer.</p></div>
-      <div><h5>Product</h5><ul><li><a href="/features.html">Features</a></li><li><a href="/pricing.html">Pricing</a></li><li><a href="/download.html">Download</a></li><li><a href="/changelog.html">Changelog</a></li></ul></div>
+      <div><h5>Product</h5><ul><li><a href="/features.html">Features</a></li><li><a href="/pricing.html">Pricing</a></li><li><a href="/download.html">Download</a></li><li><a href="/changelog.html">Changelog</a></li>
+      <div><h5>Product</h5><ul><li><a href="/features.html">Features</a></li><li><a href="/pricing.html">Pricing</a></li><li><a href="/download.html">Download</a></li><li><a href="/visualizr/">Visualizr (free)</a></li></ul></div>
       <div><h5>Support</h5><ul><li><a href="/support/">Help center</a></li><li><a href="/support/getting-started.html">Getting started</a></li><li><a href="/support/faq.html">FAQ</a></li><li><a href="/support/troubleshooting.html">Troubleshooting</a></li><li><a href="/support/contact.html">Contact</a></li></ul></div>
       <div><h5>Legal</h5><ul><li><a href="/legal/terms.html">Terms of Service</a></li><li><a href="/legal/privacy.html">Privacy Policy</a></li><li><a href="/legal/refund.html">Refund Policy</a></li><li><a href="/legal/eula.html">License Agreement</a></li><li><a href="/about.html">About</a></li></ul></div>
     </div>

@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Features — Plugr</title>
-  <meta name="description" content="Everything Plugr can do: plugin scanning, update tracking, project organization, deal hunting, producer tools, themes, sync, and more." />
+  <meta name="description" content="Everything Plugr can do: plugin scanning, update tracking, project organization, cleanup, producer tools, Claude and ChatGPT, themes, sync, and more." />
   <link rel="canonical" href="https://plugr.co/features.html" />
   <link rel="icon" type="image/png" href="/assets/logos/plugr-icon.png" />
   <meta property="og:type" content="website" />
@@ -170,7 +170,7 @@
      ================================================================ -->
 <section class="section-tight" style="background: color-mix(in srgb, var(--bg-1) 60%, var(--bg-0));">
   <div class="container">
-    <div class="split-row flip">
+    <div class="split-row">
       <div>
         <span class="eyebrow">Projects</span>
         <h2>Discover what you actually reach for</h2>
@@ -198,71 +198,6 @@
              alt="A project expanded in Plugr, with its status, tempo and key, and every bounce as a playable waveform"
              width="640" height="338"
              onerror="this.style.display='none'; this.parentElement.style.aspectRatio='3/2'; this.parentElement.style.display='flex'; this.parentElement.style.alignItems='center'; this.parentElement.style.justifyContent='center'; this.parentElement.innerHTML='<span style=&quot;color: var(--muted); font-size: 13px;&quot;>Projects view screenshot</span>'" />
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================================================================
-     DEALS
-     ================================================================ -->
-<section class="section-tight">
-  <div class="container">
-    <div class="split-row">
-      <div>
-        <span class="eyebrow">Deals</span>
-        <h2>Smart deal hunting, built right in</h2>
-        <p class="lead">
-          Plugr keeps an eye on the major plugin sale sites and brings everything into one tidy feed.
-          Smart filters help you focus on what matters to you.
-        </p>
-        <ul class="checks">
-          <li>Pulls in deals from trusted vendors like Plugin Boutique, Audio Plugin Deals, and more</li>
-          <li>Today's top deals lead with plugins you watch and developers you already own, then the biggest discounts</li>
-          <li>Filter by developers you trust, or just browse everything on sale today</li>
-          <li>See instantly which deals are upgrades to plugins you already own</li>
-          <li>View prices in your local currency — USD, EUR, GBP, JPY</li>
-          <li>Wishlist deals to come back to, dismiss the ones that aren't for you</li>
-          <li>Sort by discount, by price, or by what's newest</li>
-        </ul>
-      </div>
-      <div class="visual">
-        <img src="/assets/screenshots/deals-detail.png"
-             alt="Plugr Deals tab: today's top deals, picked for your library, with filters for developers you own and upgrades"
-             width="640" height="400"
-             onerror="this.style.display='none'; this.parentElement.style.aspectRatio='3/2'; this.parentElement.style.display='flex'; this.parentElement.style.alignItems='center'; this.parentElement.style.justifyContent='center'; this.parentElement.innerHTML='<span style=&quot;color: var(--muted); font-size: 13px;&quot;>Deals tab screenshot</span>'" />
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================================================================
-     DEAL ALERTS
-     ================================================================ -->
-<section class="section-tight">
-  <div class="container">
-    <div class="split-row flip">
-      <div>
-        <span class="eyebrow">Deal Alerts</span>
-        <h2>Never miss a sale on the plugins you actually want</h2>
-        <p class="lead">
-          Tell Plugr what to watch — specific plugins, whole developers, or your own custom keywords — and it
-          pings you on macOS the moment a matching sale shows up. Works even for plugins you don't own yet.
-        </p>
-        <ul class="checks">
-          <li>A bell on every plugin and deal card — watch that plugin, or everything from its developer — and turn watches on and off from anywhere in the app</li>
-          <li>Watch by plugin (e.g. "Melodyne 5"), by developer (e.g. "Plugin Alliance"), or by custom keywords (e.g. "uvi falcon", "celemony") — perfect for plugins Plugr doesn't track natively</li>
-          <li>Native macOS notifications when matches land, with smart 24-hour dedupe so you're never blasted with the same alert twice</li>
-          <li>"N new" badge on the Deals tab so you know exactly when there's fresh stuff to look at</li>
-          <li>"My Deal Alerts…" management modal lists every watch with quick pause/delete controls</li>
-          <li>Optional menu-bar mode keeps Plugr alive in the background so alerts keep firing with the main window closed — pair with launch-at-login for fully hands-off deal monitoring</li>
-        </ul>
-      </div>
-      <div class="visual">
-        <img src="/assets/screenshots/deal-alerts.png"
-             alt="Plugr 'My Deal Alerts' management modal showing watches for plugins, developers, and keywords"
-             width="640" height="524"
-             onerror="this.style.display='none'; this.parentElement.style.aspectRatio='3/2'; this.parentElement.style.display='flex'; this.parentElement.style.alignItems='center'; this.parentElement.style.justifyContent='center'; this.parentElement.innerHTML='<span style=&quot;color: var(--muted); font-size: 13px;&quot;>Deal Alerts manager screenshot</span>'" />
       </div>
     </div>
   </div>
@@ -439,7 +374,7 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="4" rx="1"/><circle cx="7" cy="6" r="0.5" fill="currentColor"/><circle cx="10" cy="6" r="0.5" fill="currentColor"/><path d="M3 12h18M3 18h18"/></svg>
         </div>
         <h3>Menu bar mode</h3>
-        <p>Optionally run Plugr in the macOS menu bar so deal-alert notifications fire even when the main window is closed. Combine with launch-at-login for a fully hands-off setup.</p>
+        <p>Keep Plugr running quietly in the macOS menu bar with the main window closed, so Claude and ChatGPT can always reach your library. Pair it with launch at login.</p>
       </div>
     </div>
   </div>
@@ -463,7 +398,8 @@
   <div class="container-wide">
     <div class="site-footer-grid">
       <div><div class="brand"><img src="/assets/logos/plugr-logo-dark.png" alt="Plugr" /></div><p class="footer-tag">The audio plugin library you didn't know you needed. Built for Mac, by a working producer.</p></div>
-      <div><h5>Product</h5><ul><li><a href="/features.html">Features</a></li><li><a href="/pricing.html">Pricing</a></li><li><a href="/download.html">Download</a></li><li><a href="/changelog.html">Changelog</a></li></ul></div>
+      <div><h5>Product</h5><ul><li><a href="/features.html">Features</a></li><li><a href="/pricing.html">Pricing</a></li><li><a href="/download.html">Download</a></li><li><a href="/changelog.html">Changelog</a></li>
+      <div><h5>Product</h5><ul><li><a href="/features.html">Features</a></li><li><a href="/pricing.html">Pricing</a></li><li><a href="/download.html">Download</a></li><li><a href="/visualizr/">Visualizr (free)</a></li></ul></div>
       <div><h5>Support</h5><ul><li><a href="/support/">Help center</a></li><li><a href="/support/getting-started.html">Getting started</a></li><li><a href="/support/faq.html">FAQ</a></li><li><a href="/support/troubleshooting.html">Troubleshooting</a></li><li><a href="/support/contact.html">Contact</a></li></ul></div>
       <div><h5>Legal</h5><ul><li><a href="/legal/terms.html">Terms of Service</a></li><li><a href="/legal/privacy.html">Privacy Policy</a></li><li><a href="/legal/refund.html">Refund Policy</a></li><li><a href="/legal/eula.html">License Agreement</a></li><li><a href="/about.html">About</a></li></ul></div>
     </div>
