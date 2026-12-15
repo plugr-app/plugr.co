@@ -274,6 +274,39 @@
              onerror="this.style.display='none'; this.parentElement.style.aspectRatio='3/2'; this.parentElement.style.display='flex'; this.parentElement.style.alignItems='center'; this.parentElement.style.justifyContent='center'; this.parentElement.innerHTML='<span style=&quot;color: var(--muted); font-size: 13px;&quot;>Deals tab screenshot</span>'" />
       </div>
     </div>
+
+    <div class="split-row flip" id="claude">
+      <div>
+        <span class="eyebrow">Claude</span>
+        <h2>Ask Claude about your studio</h2>
+        <p class="lead">
+          Connect Plugr to Claude and just ask.
+        </p>
+        <ul class="checks asks">
+          <li>"What needs updating?"</li>
+          <li>"I just ran Native Access. What's still out of date?"</li>
+          <li>"Which plugins do my old projects need that I don't have anymore?"</li>
+          <li>"What reverb do I actually use the most?"</li>
+          <li>"Tag everything I use for mastering."</li>
+        </ul>
+        <p class="lead" style="margin-top: 18px;">One click to connect from Plugr's preferences.</p>
+      </div>
+      <div class="visual claude-chat" aria-label="Example conversation with Claude about a Plugr library">
+        <div class="msg you">Which of my plugins have updates, and how do I get them?</div>
+        <div class="tool">plugr · list_updates</div>
+        <div class="msg claude">42 free updates and 20 paid upgrades. Most come through apps you already have:
+          <ul>
+            <li><strong>Native Access</strong> — Neutron 5, Neoverb and more</li>
+            <li><strong>Plugin Alliance Installation Manager</strong></li>
+            <li><strong>Softube Central</strong> — one update</li>
+          </ul>
+          The rest are direct downloads. Want the links?</div>
+        <div class="msg you">Which plugins do my projects use that I don't have anymore?</div>
+        <div class="tool">plugr · missing_plugins</div>
+        <div class="msg claude">Three stand out: <strong>SC BitCrusher</strong> (13 projects), <strong>Serum 2 FX</strong> (11) and <strong>Arcade</strong> (6). Serum 2 FX is in projects from this year, so that one's worth reinstalling first.</div>
+        <div class="caption">A real conversation with a real library</div>
+      </div>
+    </div>
   </div>
 </section>
 
