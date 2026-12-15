@@ -863,3 +863,48 @@ a.text-link:hover { text-decoration-color: var(--accent-strong); }
   body { background: #fff; color: #000; }
   .prose { max-width: 100%; }
 }
+
+/* Claude connector — chat mock used in the "Ask Claude" sections */
+.split-row .visual.claude-chat {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.claude-chat .msg {
+  max-width: 88%;
+  padding: 10px 14px;
+  border-radius: 14px;
+  color: var(--text-2);
+}
+.claude-chat .msg.you {
+  align-self: flex-end;
+  background: var(--bg-3);
+  color: var(--text);
+  border-bottom-right-radius: 4px;
+}
+.claude-chat .msg.claude {
+  align-self: flex-start;
+  background: var(--bg-2);
+  border: 1px solid var(--line);
+  border-bottom-left-radius: 4px;
+}
+.claude-chat .msg.claude ul { margin: 6px 0 6px 18px; }
+.claude-chat .msg.claude li { margin: 2px 0; }
+.claude-chat .tool {
+  align-self: flex-start;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--muted);
+  padding-left: 4px;
+}
+.claude-chat .caption {
+  font-size: 12px;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 4px;
+}
+.split-row .checks.asks li { font-size: 16px; color: var(--text); }
+.split-row .checks.asks li::before { content: '›'; color: var(--accent-strong); font-size: 18px; line-height: 1.2; margin-top: -1px; }
