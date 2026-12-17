@@ -19,8 +19,8 @@
 
   // Brevo signup-form addresses (the form's "action" URL). Empty = form hidden.
   var EMAIL_FORMS = {
-    link:  'https://a54b401a.sibforms.com/serve/MUIFAGa9fsJhB4B5M9yMaZMlRdSnDMuP2Or55kpG1quCss6FaVc2naGdx10D6gHiRVcc_ycS0OVqNGg8s7d9bbpb7SSY7rwjdnM7_kAStIWYk7SUg_fynyymO97sLgVCAU9ZKgbQsMq_ljalvpSrXZSbBz1x5HMgnXHGgsSdBKZIycq83NC4FQ_bH_giH0Gvqht3vZB--ivkWPvUVw',  // phone visitors: "Email me the download link"
-    trial: 'https://a54b401a.sibforms.com/serve/MUIFAMFZtVR7xsV_VyMxHtI8crckpvGRRjsfmOG-Dmolf2sM1IzTW_SDhchw1V12sJcnclYE0hWxgy8h0RhSWjC324yIHFXNFvkgmeLZxFsyHD9Vu0pHJVvr0FG2m8weIR9cNYZrByTldh7pLtXvu68xOilBSII3ToiLgj5xQlLsHaZqPH-uTftrk-e8yU7TkAV7CuZ5jVoCcs3l_A'   // optional: setup tips during the 14-day trial
+    link:  'https://a54b401a.sibforms.com/serve/MUIFAGa9fsJhB4B5M9yMaZMlRdSnDMuP2Or55kpG1quCss6FaVc2naGdx10D6gHiRVcc_ycS0OVqNGg8s7d9bbpb7SSY7rwjdnM7_kAStIWYk7SUg_fynyymO97sLgVCAU9ZKgbQsMq_ljalvpSrXZSbBz1x5HMgnXHGgsSdBKZIycq83NC4FQ_bH_giH0Gvqht3vZB--ivkWPvUVw==',  // phone visitors: "Email me the download link"
+    trial: 'https://a54b401a.sibforms.com/serve/MUIFAMFZtVR7xsV_VyMxHtI8crckpvGRRjsfmOG-Dmolf2sM1IzTW_SDhchw1V12sJcnclYE0hWxgy8h0RhSWjC324yIHFXNFvkgmeLZxFsyHD9Vu0pHJVvr0FG2m8weIR9cNYZrByTldh7pLtXvu68xOilBSII3ToiLgj5xQlLsHaZqPH-uTftrk-e8yU7TkAV7CuZ5jVoCcs3l_A=='   // optional: setup tips during the 14-day trial
   };
 
   function track(name, data) { try { if (window.umami) window.umami.track(name, data); } catch (e) {} }
