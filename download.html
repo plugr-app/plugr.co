@@ -197,9 +197,36 @@ var mobile=/iPhone|iPad|iPod|Android|Mobile/i.test(ua)||(/Macintosh/.test(ua)&&n
 document.querySelector('.dl-mac').hidden=mobile;
 document.querySelector('.dl-phone').hidden=!mobile;
 var btn=document.getElementById('download-btn'), status=document.getElementById('dl-status');
+
+// The download link in our emails ends in #e=<their email>. Read it, then
+// remove it from the address bar right away (before analytics loads), so it
+// is never stored or shared. The part after # is never sent to the server.
+var DOWNLOADED_FORM='https://a54b401a.sibforms.com/serve/MUIFAHFJ2OpkS_TKYk2KPpOvItNySbTYX6B3Dwf1xDrdpD0uxvPph2T5C7j5Z5xVMPkVXlWhMkrAZTlH4l2R_IcGfIWQUkkWm5bBf_Zxl2xTR7AwhPBIZ3h1BMlLisk-bUoePUAhUO8JeyGtn-WuJPzBBslqGf4zjUIZezRFPhVZoyBSSElAKI7Q07qfOr60GugsMPaVXItkv43dhA==';
+var fromEmail='';
+var hm=location.hash.match(/(?:^#|&)e=([^&]+)/);
+if(hm){
+  try{fromEmail=decodeURIComponent(hm[1]).trim();}catch(_){}
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(fromEmail))fromEmail='';
+  try{history.replaceState(null,'',location.pathname+location.search);}catch(_){}
+}
+var reported=false;
+function reportDownload(){
+  // Tells Brevo this person downloaded, so the "still want to try" reminder is skipped.
+  if(!fromEmail||reported)return; reported=true;
+  var body=new URLSearchParams();
+  body.append('EMAIL',fromEmail);body.append('email_address_check','');body.append('locale','en');body.append('html_type','simple');
+  try{fetch(DOWNLOADED_FORM,{method:'POST',mode:'no-cors',body:body,keepalive:true});}catch(_){}
+}
+if(fromEmail){
+  // Save them retyping it in the trial-tips box.
+  var ti=document.querySelector('[data-email-form="trial"] input[type=email]');
+  if(ti&&!ti.value)ti.value=fromEmail;
+}
+
 function startDownload(auto){
   // Count it in Umami (no cookies, no personal data).
   try{if(window.umami)window.umami.track('Download',{auto:!!auto});}catch(_){}
+  reportDownload();
   var orig=btn.innerHTML;
   btn.style.opacity='0.7';btn.style.pointerEvents='none';
   btn.innerHTML='Preparing download…';
