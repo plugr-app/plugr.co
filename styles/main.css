@@ -839,6 +839,84 @@ section[style*="--bg-1"] {
 .help-card h3 { font-size: 1.1rem; margin-bottom: 6px; color: var(--text); }
 .help-card p { font-size: 14px; color: var(--muted); }
 
+/* Real-numbers line under the home hero */
+.proof { padding-top: 8px; }
+.proof-line {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: clamp(1.3rem, 2.4vw, 1.75rem);
+  line-height: 1.35;
+  color: var(--text-2);
+}
+.proof-line strong { color: var(--text); }
+.proof-by { margin-top: 14px; font-size: 14px; color: var(--muted); }
+
+/* Hero meta as a plain list with dot separators */
+ul.hero-meta { list-style: none; }
+ul.hero-meta { gap: 6px 22px; }
+
+/* "Also in the box": open two-column list, no icons */
+.list-title { margin-bottom: 28px; }
+.more-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 0 48px;
+}
+.more-list > div { padding: 20px 0; border-top: 1px solid var(--line); }
+.more-list dt { font-family: var(--font-heading); font-weight: 600; font-size: 1.1rem; color: var(--text); margin-bottom: 6px; }
+.more-list dd { color: var(--text-2); font-size: 15px; line-height: 1.6; }
+
+/* Compact plan cards (Home) */
+.pricing-compact .pricing-card { padding: 28px 24px 24px; }
+.pricing-compact .price-period { margin-bottom: 22px; }
+.guarantee { text-align: center; margin-top: 28px; color: var(--text-2); font-size: 15px; }
+
+/* Shared-features line above the pricing cards */
+.plan-includes {
+  max-width: 1080px;
+  margin: 0 auto 28px;
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 22px;
+  list-style: none;
+  color: var(--text-2); font-size: 14.5px;
+}
+.plan-includes li::before { content: '✓'; color: var(--accent); margin-right: 8px; }
+
+/* Pricing: trial vs paid */
+.trial-compare { display: grid; gap: 32px; }
+.trial-list { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.trial-list li { display: flex; gap: 12px; color: var(--text-2); font-size: 15px; }
+.trial-list li::before { flex: none; width: 1.2em; font-weight: 600; }
+.trial-list .yes::before { content: '✓'; color: var(--good); }
+.trial-list .part::before { content: '•'; color: var(--warn); }
+.trial-list .no::before { content: '–'; color: var(--muted); }
+.lifetime-note { font-size: 14px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 20px; }
+.lifetime-note strong { color: var(--text-2); }
+
+/* Download page states and email forms */
+.dl-status { margin-top: 18px; font-size: 14.5px; color: var(--text-2); }
+.email-box {
+  max-width: 520px;
+  margin: 28px auto 0;
+  padding: 22px;
+  background: var(--bg-1);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  text-align: left;
+}
+.email-box h3 { font-size: 1.15rem; margin-bottom: 6px; }
+.email-box p { font-size: 14.5px; }
+.email-form { display: flex; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
+.email-form input[type=email] {
+  flex: 1 1 220px; min-width: 0;
+  padding: 12px 14px; font: inherit; font-size: 16px;
+  color: var(--text); background: var(--bg-0);
+  border: 1px solid var(--line-2); border-radius: var(--radius);
+}
+.email-form input[type=email]:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.email-form [data-status] { flex-basis: 100%; font-size: 14px; color: var(--text-2); min-height: 1.4em; }
+.email-form.is-done input, .email-form.is-done button { display: none; }
+.email-note { margin-top: 10px; font-size: 12.5px; color: var(--muted); }
+
 /* 10. CLOSING SECTION ------------------------------------------------ */
 
 .closing { text-align: center; }
@@ -935,3 +1013,21 @@ section[style*="--bg-1"] {
   width: auto; height: auto; margin-top: 0; border-radius: 0; background: none;
   color: var(--accent); font-size: 18px; line-height: 1.3;
 }
+
+/* Screen-reader-only label */
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* Numbered install steps */
+.steps {
+  list-style: none; counter-reset: step;
+  display: grid; gap: 0 40px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+}
+.steps li { counter-increment: step; padding: 24px 0; border-top: 1px solid var(--line); }
+.steps li::before {
+  content: counter(step);
+  display: block; margin-bottom: 12px;
+  font-family: var(--font-heading); font-weight: 600; font-size: 1.6rem; color: var(--accent);
+}
+.steps h3 { font-size: 1.12rem; margin-bottom: 6px; }
+.steps p { font-size: 15px; }

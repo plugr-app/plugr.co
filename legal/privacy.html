@@ -40,7 +40,7 @@
       <li><a href="/pricing.html">Pricing</a></li>
       <li><a href="/support/">Support</a></li>
       <li><a href="/about.html">About</a></li>
-      <li><a href="/download.html" class="cta">Try free</a></li>
+      <li><a href="/download.html" class="cta" data-download data-mobile-label="Get the link" data-umami-event="Download CTA" data-umami-event-spot="nav">Try free</a></li>
     </ul>
   </div>
 </header>
@@ -48,7 +48,7 @@
 <section class="section">
   <article class="prose">
     <h1>Privacy Policy</h1>
-    <p class="meta">Last updated: December 15, 2026</p>
+    <p class="meta">Last updated: December 17, 2026</p>
 
     <blockquote>
       <strong>The short version.</strong> Your library, projects, tags, and notes stay on your Mac.
@@ -99,7 +99,7 @@
     <h2 id="data-site">2. What data the plugr.co website handles</h2>
     <p>
       The website is static — no user accounts, no login system, no cookies set by us. We use Umami Cloud, a
-      privacy-respecting analytics tool, to count page views and clicks on the download button, and to see which pages
+      privacy-respecting analytics tool, to count page views and clicks on the download, checkout and sign-up buttons, and to see which pages
       are most useful. Umami doesn't use cookies, doesn't collect personal data, and doesn't track you across sites.
     </p>
     <p>
@@ -111,6 +111,13 @@
       track, cover art and videos never leave your computer. If you enter your email to remove the watermark, we save
       that email (through Google Forms) and use it only to send you Plugr news now and then. Email
       <a class="text-link" href="mailto:hello@plugr.co">hello@plugr.co</a> any time and we'll remove it.
+    </p>
+    <p>
+      <strong>Download emails.</strong> On the download page you can choose to give us your email, either to have the
+      download link sent to you (handy on a phone) or to get a few setup tips during your trial. We store that email
+      with Brevo, our email service, and use it only for those emails and occasional Plugr news. Every email has an
+      unsubscribe link, and you can email <a class="text-link" href="mailto:hello@plugr.co">hello@plugr.co</a> to have
+      your address deleted.
     </p>
 
     <h2 id="license">3. Licensing &amp; payments</h2>
@@ -152,7 +159,8 @@
     <p>The services we rely on, and what they see of you:</p>
     <ul>
       <li><strong>Polar</strong> — payment processing and license keys (sees your name, email, billing address, payment info)</li>
-      <li><strong>Umami Cloud</strong> — website analytics (anonymous page view counts and download-button clicks on plugr.co; no cookies, no personal data)</li>
+      <li><strong>Umami Cloud</strong> — website analytics (anonymous page view counts and button clicks on plugr.co; no cookies, no personal data)</li>
+      <li><strong>Brevo</strong> — sends the download-link and trial emails, only if you give us your email on the download page (sees your email address and whether you open the emails)</li>
       <li><strong>Apple iCloud</strong> — only if you turn on iCloud sync (sees encrypted backups of your library data)</li>
       <li><strong>Anthropic (Claude) or another AI app</strong> — only if you connect it (sees the library details it asks Plugr for during your conversations)</li>
       <li><strong>Google Forms</strong> — receives community sharing unless you turn it off (sees the plugin names, developers and update sources described above), and the email you give Visualizr if you choose to</li>
@@ -193,7 +201,7 @@
 <footer class="site-footer">
   <div class="container-wide">
     <div class="site-footer-grid">
-      <div><div class="brand"><img src="/assets/brand/plugr-wordmark-on-dark.svg" alt="Plugr" width="120" height="46" /></div><p class="footer-tag">The audio plugin library you didn't know you needed. Built for Mac, by a working producer.</p></div>
+      <div><div class="brand"><img src="/assets/brand/plugr-wordmark-on-dark.svg" alt="Plugr" width="120" height="46" /></div><p class="footer-tag">The plugin library app for Mac, built by a working producer and Recording Academy member.</p></div>
       <div><h5>Product</h5><ul><li><a href="/features.html">Features</a></li><li><a href="/pricing.html">Pricing</a></li><li><a href="/download.html">Download</a></li><li><a href="/changelog.html">Changelog</a></li><li><a href="/visualizr/">Visualizr (free)</a></li></ul></div>
       <div><h5>Support</h5><ul><li><a href="/support/">Help center</a></li><li><a href="/support/getting-started.html">Getting started</a></li><li><a href="/support/faq.html">FAQ</a></li><li><a href="/support/troubleshooting.html">Troubleshooting</a></li><li><a href="/support/contact.html">Contact</a></li></ul></div>
       <div><h5>Legal</h5><ul><li><a href="/legal/terms.html">Terms of Service</a></li><li><a href="/legal/privacy.html">Privacy Policy</a></li><li><a href="/legal/refund.html">Refund Policy</a></li><li><a href="/legal/eula.html">License Agreement</a></li><li><a href="/about.html">About</a></li></ul></div>
@@ -202,5 +210,6 @@
   </div>
 </footer>
 <script>(function(){var b=document.querySelector('.nav-toggle'),n=document.getElementById('primary-nav');if(!b||!n)return;b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');b.setAttribute('aria-expanded','false');}});})();</script>
+<script defer src="/scripts/site.js"></script>
 </body>
 </html>

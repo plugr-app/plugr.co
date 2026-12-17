@@ -42,14 +42,13 @@
       <li><a href="/pricing.html">Pricing</a></li>
       <li><a href="/support/" aria-current="page">Support</a></li>
       <li><a href="/about.html">About</a></li>
-      <li><a href="/download.html" class="cta">Try free</a></li>
+      <li><a href="/download.html" class="cta" data-download data-mobile-label="Get the link" data-umami-event="Download CTA" data-umami-event-spot="nav">Try free</a></li>
     </ul>
   </div>
 </header>
 
 <section class="hero" style="padding-bottom: 24px;">
   <div class="container center" style="position: relative; z-index: 1;">
-    <span class="eyebrow">Help center</span>
     <h1>How can we help?</h1>
     <p class="lead mt-3" style="margin-inline: auto;">
       Most questions are answered in the pages below. If yours isn't, we're an email away.
@@ -70,7 +69,7 @@
       </a>
       <a class="help-card" href="/support/troubleshooting.html">
         <h3>Troubleshooting →</h3>
-        <p>Solutions to common issues — scan problems, missing plugins, update detection, project parsing.</p>
+        <p>Solutions to common issues: scan problems, missing plugins, update detection, project parsing.</p>
       </a>
       <a class="help-card" href="/support/contact.html">
         <h3>Contact us →</h3>
@@ -100,7 +99,7 @@
 <footer class="site-footer">
   <div class="container-wide">
     <div class="site-footer-grid">
-      <div><div class="brand"><img src="/assets/brand/plugr-wordmark-on-dark.svg" alt="Plugr" width="120" height="46" /></div><p class="footer-tag">The audio plugin library you didn't know you needed. Built for Mac, by a working producer.</p></div>
+      <div><div class="brand"><img src="/assets/brand/plugr-wordmark-on-dark.svg" alt="Plugr" width="120" height="46" /></div><p class="footer-tag">The plugin library app for Mac, built by a working producer and Recording Academy member.</p></div>
       <div><h5>Product</h5><ul><li><a href="/features.html">Features</a></li><li><a href="/pricing.html">Pricing</a></li><li><a href="/download.html">Download</a></li><li><a href="/changelog.html">Changelog</a></li><li><a href="/visualizr/">Visualizr (free)</a></li></ul></div>
       <div><h5>Support</h5><ul><li><a href="/support/">Help center</a></li><li><a href="/support/getting-started.html">Getting started</a></li><li><a href="/support/faq.html">FAQ</a></li><li><a href="/support/troubleshooting.html">Troubleshooting</a></li><li><a href="/support/contact.html">Contact</a></li></ul></div>
       <div><h5>Legal</h5><ul><li><a href="/legal/terms.html">Terms of Service</a></li><li><a href="/legal/privacy.html">Privacy Policy</a></li><li><a href="/legal/refund.html">Refund Policy</a></li><li><a href="/legal/eula.html">License Agreement</a></li><li><a href="/about.html">About</a></li></ul></div>
@@ -109,5 +108,6 @@
   </div>
 </footer>
 <script>(function(){var b=document.querySelector('.nav-toggle'),n=document.getElementById('primary-nav');if(!b||!n)return;b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');b.setAttribute('aria-expanded','false');}});})();</script>
+<script defer src="/scripts/site.js"></script>
 </body>
 </html>
