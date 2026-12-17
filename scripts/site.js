@@ -1,0 +1,97 @@
+/* Plugr site script: shared by every page. Loaded with `defer`.
+ *
+ *  1. Checkout: any element with data-buy="monthly|annual|lifetime" opens
+ *     Polar's hosted checkout in a new tab (same links the app uses).
+ *  2. Download: links with data-download go to /download.html?start=1,
+ *     where the download begins right away. On phones and tablets (which
+ *     can't install a Mac app) they go to the "email me the link" form.
+ *  3. Email forms: [data-email-form="link|trial"] post to Brevo. Until a
+ *     form address is set below, those forms stay hidden.
+ *  Analytics: buttons carry data-umami-event attributes; Umami counts
+ *  those clicks on its own. Form submits are tracked here.
+ */
+(function () {
+  var CHECKOUT = {
+    monthly:  'https://buy.polar.sh/polar_cl_f7Dw6P1XP8xeH6w07Fa1MhOIHTLtolNOfNt8q2D3KbR',
+    annual:   'https://buy.polar.sh/polar_cl_KQ668QOy67oZ2S5vB6LamhhaeOJm7QylpOJTe2FMJIv',
+    lifetime: 'https://buy.polar.sh/polar_cl_eFikUcYB344SGqjF95S6qu7PomVmOCWc8wP7d4YOzDr'
+  };
+
+  // Brevo signup-form addresses (the form's "action" URL). Empty = form hidden.
+  var EMAIL_FORMS = {
+    link:  '',  // phone visitors: "Email me the download link"
+    trial: ''   // optional: setup tips during the 14-day trial
+  };
+
+  function track(name, data) { try { if (window.umami) window.umami.track(name, data); } catch (e) {} }
+
+  // A Mac can install Plugr; phones and tablets can't. iPads report as Mac,
+  // so touch support separates them.
+  var ua = navigator.userAgent || '';
+  var isMobile = /iPhone|iPad|iPod|Android|Mobile/i.test(ua) ||
+    (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  document.documentElement.classList.toggle('is-mobile', isMobile);
+  window.plugrIsMobile = isMobile;
+
+  // 1. Checkout buttons
+  document.querySelectorAll('[data-buy]').forEach(function (a) {
+    var url = CHECKOUT[a.getAttribute('data-buy')];
+    if (!url) return;
+    a.setAttribute('href', url);
+    a.setAttribute('target', '_blank');
+    a.setAttribute('rel', 'noopener');
+  });
+
+  // 2. Download links
+  var linkFormOn = !!EMAIL_FORMS.link;
+  document.querySelectorAll('[data-download]').forEach(function (a) {
+    if (isMobile && linkFormOn) {
+      a.setAttribute('href', '/download.html#email-link');
+      var label = a.querySelector('.label') || a;
+      if (a.hasAttribute('data-mobile-label')) label.textContent = a.getAttribute('data-mobile-label');
+      a.setAttribute('data-umami-event', 'Email link CTA');
+    } else {
+      // Phones without the email form just see the download page; only a
+      // Mac starts the download automatically.
+      a.setAttribute('href', isMobile ? '/download.html' : '/download.html?start=1');
+    }
+  });
+
+  // 3. Email forms (Brevo)
+  document.querySelectorAll('[data-email-form]').forEach(function (form) {
+    var kind = form.getAttribute('data-email-form');
+    var action = EMAIL_FORMS[kind];
+    var wrap = form.closest('[data-email-wrap]') || form;
+    if (!action) { wrap.hidden = true; return; }
+    wrap.hidden = false;
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var input = form.querySelector('input[type=email]');
+      var status = form.querySelector('[data-status]');
+      var btn = form.querySelector('button');
+      var email = (input.value || '').trim();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        if (status) status.textContent = 'That email address doesn\u2019t look right.';
+        input.focus(); return;
+      }
+      btn.disabled = true;
+      if (status) status.textContent = 'Sending\u2026';
+      var body = new URLSearchParams();
+      body.append('EMAIL', email);
+      body.append('email_address_check', '');
+      body.append('locale', 'en');
+      fetch(action, { method: 'POST', mode: 'no-cors', body: body })
+        .then(function () {
+          form.classList.add('is-done');
+          if (status) status.textContent = form.getAttribute('data-done') || 'Done. Check your inbox.';
+          track(kind === 'link' ? 'Email link signup' : 'Trial tips signup');
+        })
+        .catch(function () {
+          btn.disabled = false;
+          if (status) status.textContent = 'Couldn\u2019t send that. Please try again in a moment.';
+        });
+    });
+  });
+
+  window.plugrEmailForms = EMAIL_FORMS;
+})();

@@ -40,14 +40,13 @@
       <li><a href="/pricing.html">Pricing</a></li>
       <li><a href="/support/" aria-current="page">Support</a></li>
       <li><a href="/about.html">About</a></li>
-      <li><a href="/download.html" class="cta">Try free</a></li>
+      <li><a href="/download.html" class="cta" data-download data-mobile-label="Get the link" data-umami-event="Download CTA" data-umami-event-spot="nav">Try free</a></li>
     </ul>
   </div>
 </header>
 
 <section class="section">
   <article class="prose">
-    <span class="eyebrow">Help center</span>
     <h1>Getting started with Plugr</h1>
     <p class="meta">A ten-minute walkthrough to go from "just downloaded" to "this is incredible".</p>
 
@@ -71,7 +70,7 @@
 
     <h2 id="first-scan">2. Your first library scan</h2>
     <p>
-      Plugr automatically scans your standard plugin folders when you first open it — VST2, VST3, AU, AAX, and CLAP.
+      Plugr automatically scans your standard plugin folders when you first open it: VST2, VST3, AU, AAX, and CLAP.
       For most people this takes 30 seconds to a couple of minutes. Very large libraries (thousands of plugins) might
       take a few minutes the first time; subsequent scans are much faster because Plugr remembers what it's seen.
     </p>
@@ -107,13 +106,13 @@
     </p>
     <p>
       For plugins Plugr doesn't recognize, you'll see a "No source" badge. Click any of those, then click
-      <strong>Find update source</strong> — Plugr will guess where to look and let you confirm in one click if it's successful. If not, you can manually add an update source instead, and Plugr will guide you through this.
+      <strong>Find update source</strong>. Plugr will guess where to look and let you confirm in one click if it's successful. If not, you can manually add an update source instead, and Plugr will guide you through this.
     </p>
 
     <h2 id="projects">5. Connecting your DAW projects</h2>
     <p>
       Click the <strong>Projects</strong> tab at the top, then click <strong>+ Add folder…</strong>. Point Plugr at the folder
-      where you keep your sessions — your music drive, a specific genre folder, whatever — and it'll scan every
+      where you keep your sessions (your music drive, a genre folder, whatever) and it'll scan every
       Ableton Live, Logic Pro, or FL Studio project inside.
     </p>
     <p>
@@ -124,7 +123,7 @@
 
     <h2 id="license">6. After your trial: licensing the app</h2>
     <p>
-      Your free 14-day trial covers all the core features — library scan, projects, tags and notes,
+      Your free 14-day trial covers the core features: library scan, projects, tags and notes,
       producer tools, update checking on up to 100 plugins. The power-user
       features (bulk operations, the 8 studio palette themes, iCloud sync, library export, backup/restore)
       unlock with a paid plan. When the trial ends, Plugr drops to read-only mode for the library and
@@ -149,7 +148,7 @@
 <footer class="site-footer">
   <div class="container-wide">
     <div class="site-footer-grid">
-      <div><div class="brand"><img src="/assets/brand/plugr-wordmark-on-dark.svg" alt="Plugr" width="120" height="46" /></div><p class="footer-tag">The audio plugin library you didn't know you needed. Built for Mac, by a working producer.</p></div>
+      <div><div class="brand"><img src="/assets/brand/plugr-wordmark-on-dark.svg" alt="Plugr" width="120" height="46" /></div><p class="footer-tag">The plugin library app for Mac, built by a working producer and Recording Academy member.</p></div>
       <div><h5>Product</h5><ul><li><a href="/features.html">Features</a></li><li><a href="/pricing.html">Pricing</a></li><li><a href="/download.html">Download</a></li><li><a href="/changelog.html">Changelog</a></li><li><a href="/visualizr/">Visualizr (free)</a></li></ul></div>
       <div><h5>Support</h5><ul><li><a href="/support/">Help center</a></li><li><a href="/support/getting-started.html">Getting started</a></li><li><a href="/support/faq.html">FAQ</a></li><li><a href="/support/troubleshooting.html">Troubleshooting</a></li><li><a href="/support/contact.html">Contact</a></li></ul></div>
       <div><h5>Legal</h5><ul><li><a href="/legal/terms.html">Terms of Service</a></li><li><a href="/legal/privacy.html">Privacy Policy</a></li><li><a href="/legal/refund.html">Refund Policy</a></li><li><a href="/legal/eula.html">License Agreement</a></li><li><a href="/about.html">About</a></li></ul></div>
@@ -158,5 +157,6 @@
   </div>
 </footer>
 <script>(function(){var b=document.querySelector('.nav-toggle'),n=document.getElementById('primary-nav');if(!b||!n)return;b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');b.setAttribute('aria-expanded','false');}});})();</script>
+<script defer src="/scripts/site.js"></script>
 </body>
 </html>
