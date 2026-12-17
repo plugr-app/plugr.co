@@ -27,7 +27,10 @@ Static HTML/CSS site for [plugr.co](https://plugr.co). Hosting-agnostic — work
 
 Shared:
 - `/styles/main.css` — full design system in one stylesheet
-- `/assets/logos/` — brand mark in three variants (default colored, white-wordmark for dark themes, icon-only)
+- `/styles/plugr-tokens.css` — brand colors + fonts (from Plugr Brand Kit v2; don't edit by hand)
+- `/styles/fonts.css` + `/assets/fonts/` — self-hosted Outfit and Inter (SIL OFL)
+- `/assets/brand/` — brand kit v2 wordmark, app icon, favicons, social preview image
+- `/assets/logos/` — OLD v1 logos, no longer referenced by any page (kept so outside links don't break)
 - `/assets/icons/` — DAW logos (Ableton, Logic Pro, FL Studio)
 - `/assets/screenshots/` — placeholder boxes; drop in real screenshots later
 
@@ -46,7 +49,7 @@ You'll need to do these before the site is fully production-ready:
 
 4. **Buy URLs.** The pricing-page Buy buttons currently `alert()` with a placeholder. When you set up LemonSqueezy or Paddle, replace each `data-buy="X"` button's behavior with a real checkout URL (or use their JS overlay checkout).
 
-5. **Favicon set.** `/assets/logos/plugr-icon.png` is the favicon source. You'll want to generate the full favicon set (16×16, 32×32, 180×180 apple-touch, etc.) from it. Tools like [realfavicongenerator.net](https://realfavicongenerator.net) automate this; drop the resulting files in `/assets/` and add the corresponding `<link rel>` tags to every page's `<head>`.
+5. **Favicon set.** Done — brand kit v2 icons are in `/assets/brand/`, `/favicon.ico` and `/site.webmanifest`.
 
 7. **Analytics (optional).** No analytics installed. If you want traffic data, add Plausible / Fathom / Umami (privacy-respecting, no cookie banner needed) or GA4. The privacy policy already mentions Plausible/Fathom by name — change it if you go with something else.
 
@@ -94,16 +97,18 @@ Or, if you have Node installed: `npx serve .`
 
 ## Design system reference
 
-Everything reuses tokens from `styles/main.css`:
+Brand kit v2 (Dec 2026): silver on deep ink, quiet lavender accents. All colors and fonts come from `styles/plugr-tokens.css`; `styles/main.css` maps its short names onto them.
 
-- **Brand gradient:** purple `#a85cff` → indigo `#6a6aff` → blue `#3aa6ff` (`var(--brand-gradient)`)
-- **Surfaces:** `--bg-0` deepest, `--bg-1` cards, `--bg-2` hover, `--bg-3` pressed
-- **Text:** `--text` primary, `--text-2` body, `--muted` secondary, `--muted-2` tertiary
-- **Accents:** `--accent-strong` (links + CTAs), `--good`, `--warn`, `--bad`
+- **Surfaces:** `--plugr-bg` `#100E1C` (page), `--plugr-surface`, `--plugr-surface-2`, `--plugr-border` (aliases `--bg-0`…`--bg-3`, `--line`, `--line-2`)
+- **Text:** `--plugr-text`, `--plugr-text-muted` (aliases `--text`, `--text-2`, `--muted`)
+- **Accent:** `--plugr-accent` lavender — only for links, focus rings, selected states and small highlights
+- **Buttons:** main = silver `--plugr-button` with ink text; second = transparent with a thin border
+- **Status:** `--good`, `--warn`, `--bad` — only when they mean something
+- **Type:** headings Outfit 600, body Inter 400/500 (self-hosted)
+- **Logos:** header/footer/closing use `/assets/brand/plugr-wordmark-on-dark.svg` via `<img>`. Never set "Plugr" in Outfit as a logo, never put the app icon next to the wordmark.
+- **Avoid:** purple-to-blue gradients, neon glows, glass effects, gradient text
 - **Layout:** `--maxw-narrow` 720px, `--maxw` 1080px, `--maxw-wide` 1280px
 - **Radius:** `--radius` 10px, `--radius-lg` 16px, `--radius-xl` 24px
-
-Light theme tokens are defined too, but currently only kick in if you add `class="respect-os"` to the `<html>` element. Default is dark to match the app's brand.
 
 ## SEO
 
@@ -150,10 +155,9 @@ website/
 │   ├── refund.html
 │   └── eula.html
 └── assets/
-    ├── logos/
-    │   ├── plugr-logo.png
-    │   ├── plugr-logo-dark.png
-    │   └── plugr-icon.png
+    ├── brand/          (brand kit v2: wordmark, icon, favicons, og image)
+    ├── fonts/          (Outfit + Inter, self-hosted)
+    ├── logos/          (old v1 logos, unused)
     ├── icons/
     │   ├── daw-ableton.png
     │   ├── daw-logic.png

@@ -1,0 +1,30 @@
+/* Plugr brand tokens. Dark is the default. */
+:root {
+  --plugr-bg: #100E1C;
+  --plugr-surface: #1A172B;
+  --plugr-surface-2: #252139;
+  --plugr-border: #393455;
+  --plugr-text: #F4F2FC;
+  --plugr-text-muted: #B5B0D0;
+  --plugr-accent: #B9B3EC;
+  --plugr-button: #E9E6FA;
+  --plugr-button-hover: #FFFFFF;
+  --plugr-button-text: #14112A;
+  --plugr-silver: linear-gradient(180deg, #FFFFFF 0%, #E3DFFA 50%, #B3AFE0 100%);
+  --plugr-ink: linear-gradient(180deg, #3A3560 0%, #211D3C 50%, #110F20 100%);
+  --plugr-glow: radial-gradient(closest-side, rgba(138,123,255,.22), rgba(138,123,255,0));
+  --plugr-font-heading: "Outfit", system-ui, sans-serif;
+  --plugr-font-body: "Inter", system-ui, sans-serif;
+}
+[data-theme="light"] {
+  --plugr-bg: #F7F6FC;
+  --plugr-surface: #FFFFFF;
+  --plugr-surface-2: #ECE9F7;
+  --plugr-border: #DAD6EC;
+  --plugr-text: #1A1730;
+  --plugr-text-muted: #5C5680;
+  --plugr-accent: #5B53A0;
+  --plugr-button: #2A2549;
+  --plugr-button-hover: #3F3968;
+  --plugr-button-text: #FFFFFF;
+}
