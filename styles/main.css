@@ -1043,3 +1043,8 @@ ul.hero-meta { gap: 6px 22px; }
 .footer-note { font-size: 13px; color: var(--muted); line-height: 1.6; max-width: none; margin: 0; padding-top: 24px; border-top: 1px solid var(--line); }
 .footer-note + .site-footer-bottom { border-top: 0; padding-top: 16px; }
 .footer-note a { color: inherit; text-decoration: underline; }
+
+/* Section delineation: alternate bands are a clear step lighter, with a visible divider */
+main > section[style*="--bg-1"] { background: var(--plugr-surface-2) !important; border-block: 1px solid var(--plugr-border); }
+main > section + section { border-top: 1px solid var(--plugr-border); }
+main > section.closing { background: linear-gradient(180deg, var(--plugr-surface) 0%, var(--bg-0) 100%); }
