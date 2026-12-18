@@ -132,6 +132,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
 </header>
 
 <main class="wrap">
+<h1 class="sr">Visualizr: turn a track into a music video</h1>
   <section class="stage" aria-label="Preview">
     <div class="view"><div class="frame" id="frame"><canvas id="cv" aria-label="Visualizer preview"></canvas><div class="busy" id="busy" hidden>Listening to your track…</div></div></div>
     <div class="transport">
@@ -149,7 +150,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
         <button class="btn primary" id="pick">Choose a track</button>
         <span class="lbl">or drop an audio file anywhere</span>
       </div>
-      <input type="file" id="file" accept="audio/*,.mp3,.wav,.aif,.aiff,.m4a,.flac,.ogg" class="sr">
+      <input type="file" id="file" aria-label="Choose an audio file" accept="audio/*,.mp3,.wav,.aif,.aiff,.m4a,.flac,.ogg" class="sr">
       <p class="note">MP3, WAV, AIFF, M4A or FLAC. Everything happens in your browser, so nothing is uploaded.</p>
     </section>
 
@@ -180,7 +181,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
           <button class="btn" id="coverGen" hidden>Use generated art</button>
         </div>
       </div>
-      <input type="file" id="coverFile" accept="image/*" class="sr">
+      <input type="file" id="coverFile" aria-label="Upload cover art image" accept="image/*" class="sr">
     </section>
 
     <section class="sec">
