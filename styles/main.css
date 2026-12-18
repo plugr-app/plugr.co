@@ -614,6 +614,17 @@ section[style*="--bg-1"] {
 .pricing-card.featured {
   border-color: var(--accent);
 }
+/* Lifetime launch offer: soft red (status --bad) marks the limited-time price. */
+.pricing-card.featured-limited {
+  border-color: var(--bad);
+  box-shadow: 0 0 0 1px var(--bad);
+}
+.pricing-card .badge.badge-limited {
+  color: var(--bad);
+  border-color: var(--bad);
+  font-weight: 600;
+}
+.pricing-card.featured-limited .price-period { color: var(--text-2); }
 .pricing-card .tier-name {
   font-size: 12.5px;
   font-weight: 500;
