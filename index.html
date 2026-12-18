@@ -131,9 +131,15 @@
 
       <div class="hero-visual">
       <div class="hero-screenshot">
-        <img src="/assets/screenshots/library-hero.png"
-             alt="Plugr library filtered to Updates available, one card per plugin, with Neutron 5 selected and an Update in Native Access button in the detail panel"
-             width="1080" height="675" />
+        <video class="hero-video" autoplay muted loop playsinline preload="auto"
+               poster="/assets/screenshots/scan-loop-poster.jpg"
+               width="1080" height="675"
+               aria-label="Plugr scanning a plugin library, then filtering to the plugins with updates available">
+          <source src="/assets/screenshots/scan-loop.mp4" type="video/mp4" />
+          <img src="/assets/screenshots/library-hero.png"
+               alt="Plugr library filtered to Updates available, one card per plugin, with Neutron 5 selected and an Update in Native Access button in the detail panel"
+               width="1080" height="675" />
+        </video>
       </div>
       </div>
     </div>
@@ -144,8 +150,8 @@
 <section class="section-tight proof">
   <div class="container-narrow center">
     <p class="proof-line">
-      I built Plugr for my own studio. On my Mac it found <strong>1,579 plugins and apps</strong>.
-      My <strong>391 projects</strong> use just <strong>152</strong> of them.
+      I built Plugr for my own studio. On my Mac it found <strong>1,580 plugins and apps</strong>.
+      My <strong>391 projects</strong> use just <strong>193</strong> of them.
     </p>
     <p class="proof-by">Josh, working producer and Recording Academy member</p>
   </div>
@@ -169,7 +175,7 @@
       <div class="visual">
         <img src="/assets/screenshots/updates.png"
              alt="Plugr's Updates available view: one card per plugin with its formats, the new version, and a Major upgrade badge where it's likely paid"
-             width="640" height="390" loading="lazy" />
+             width="640" height="393" loading="lazy" />
       </div>
     </div>
 
@@ -193,7 +199,7 @@
       <div class="visual">
         <img src="/assets/screenshots/projects.png"
              alt="Plugr Projects view: your most-used plugins and the category mix across 391 projects"
-             width="640" height="381" loading="lazy" />
+             width="640" height="355" loading="lazy" />
       </div>
     </div>
 
@@ -406,6 +412,7 @@
   })();
 </script>
 
+<script>(function(){var v=document.querySelector(".hero-video");if(v&&window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches){v.removeAttribute("autoplay");v.pause();}})();</script>
 <script defer src="/scripts/site.js"></script>
 </body>
 </html>
