@@ -1044,3 +1044,9 @@ ul.hero-meta { gap: 6px 22px; }
 }
 .steps h3 { font-size: 1.12rem; margin-bottom: 6px; }
 .steps p { font-size: 15px; }
+
+/* Accessibility: skip link and footer legal note */
+.skip-link { position: absolute; left: 8px; top: -48px; z-index: 1000; padding: 10px 16px; background: var(--bg-0); color: var(--text); border: 1px solid var(--accent); border-radius: var(--radius-sm); }
+.skip-link:focus { top: 8px; }
+.footer-note { font-size: 12.5px; color: var(--muted); line-height: 1.5; max-width: 70ch; margin: 24px 0 12px; }
+.footer-note a { color: inherit; text-decoration: underline; }
