@@ -440,6 +440,8 @@ section[style*="--bg-1"] {
   background: var(--bg-1);
   box-shadow: var(--shadow-lg);
 }
+.hero-screenshot img,
+.hero-screenshot video { display: block; width: 100%; height: auto; }
 
 /* Section header — used at the top of feature sections */
 .section-header {
