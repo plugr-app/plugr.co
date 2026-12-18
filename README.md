@@ -30,7 +30,6 @@ Shared:
 - `/styles/plugr-tokens.css` — brand colors + fonts (from Plugr Brand Kit v2; don't edit by hand)
 - `/styles/fonts.css` + `/assets/fonts/` — self-hosted Outfit and Inter (SIL OFL)
 - `/assets/brand/` — brand kit v2 wordmark, app icon, favicons, social preview image
-- `/assets/logos/` — not used by the site. The files now hold the v2 artwork at the old paths and sizes, so any outside links still work but show the new brand
 - `/assets/icons/` — DAW logos (Ableton, Logic Pro, FL Studio)
 - `/assets/screenshots/` — placeholder boxes; drop in real screenshots later
 
