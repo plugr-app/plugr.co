@@ -348,8 +348,8 @@ section[style*="--bg-1"] {
 .site-footer h2.footer-title {
   font-family: var(--font-sans);
   font-size: 14px;
-  font-weight: 500;
-  color: var(--muted);
+  font-weight: 600;
+  color: var(--text);
   margin-bottom: 14px;
 }
 .site-footer ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
@@ -1040,5 +1040,6 @@ ul.hero-meta { gap: 6px 22px; }
 /* Accessibility: skip link and footer legal note */
 .skip-link { position: absolute; left: 8px; top: -48px; z-index: 1000; padding: 10px 16px; background: var(--bg-0); color: var(--text); border: 1px solid var(--accent); border-radius: var(--radius-sm); }
 .skip-link:focus { top: 8px; }
-.footer-note { font-size: 12.5px; color: var(--muted); line-height: 1.5; max-width: 70ch; margin: 24px 0 12px; }
+.footer-note { font-size: 13px; color: var(--muted); line-height: 1.6; max-width: none; margin: 0; padding-top: 24px; border-top: 1px solid var(--line); }
+.footer-note + .site-footer-bottom { border-top: 0; padding-top: 16px; }
 .footer-note a { color: inherit; text-decoration: underline; }
