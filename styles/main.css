@@ -345,7 +345,7 @@ section[style*="--bg-1"] {
   .site-footer-grid { grid-template-columns: 1fr 1fr; gap: 28px; }
   .site-footer-grid > :first-child { grid-column: 1 / -1; }
 }
-.site-footer h5 {
+.site-footer h2.footer-title {
   font-family: var(--font-sans);
   font-size: 12px;
   font-weight: 500;
@@ -820,7 +820,7 @@ section[style*="--bg-1"] {
   border: 1px solid var(--line);
   border-radius: var(--radius);
 }
-.prose .toc h4 {
+.prose .toc .toc-title {
   font-family: var(--font-sans);
   font-size: 11.5px;
   font-weight: 500;
@@ -849,7 +849,7 @@ section[style*="--bg-1"] {
   display: block;
 }
 .help-card:hover { border-color: var(--line-2); background: var(--bg-2); }
-.help-card h3 { font-size: 1.1rem; margin-bottom: 6px; color: var(--text); }
+.help-card h2 { font-size: 1.1rem; margin-bottom: 6px; color: var(--text); }
 .help-card p { font-size: 14px; color: var(--muted); }
 
 /* Real-numbers line under the home hero */
