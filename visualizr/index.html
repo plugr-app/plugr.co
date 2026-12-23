@@ -875,7 +875,6 @@ async function loadFile(file) {
 
 // ---------- export ----------
 let dlNS = null, lastBlob = null, lastName = '', cancelled = false;
-(async () => { try { if (window.claude && typeof window.claude.use === 'function') dlNS = await window.claude.use('downloads'); } catch (e) {} })();
 const slug = (s) => (s || 'track').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40) || 'track';
 
 async function pickVideoCodec(w, h) {

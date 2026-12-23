@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>How to Check All Your Plugins for Updates on a Mac | Plugr</title>
+  <meta name="description" content="How to check every VST, AU, AAX and CLAP plugin on your Mac for updates, by hand or all at once." />
+  <link rel="canonical" href="https://plugr.co/guides/check-plugin-updates-mac.html" />
+  <link rel="icon" href="/favicon.ico" sizes="32x32" />
+  <link rel="icon" type="image/svg+xml" href="/assets/brand/favicon.svg" />
+  <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://plugr.co/guides/check-plugin-updates-mac.html" />
+  <meta property="og:title" content="How to Check All Your Plugins for Updates on a Mac" />
+  <meta property="og:description" content="How to check every VST, AU, AAX and CLAP plugin on your Mac for updates, by hand or all at once." />
+  <meta property="og:image" content="https://plugr.co/assets/brand/plugr-og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Plugr logo on deep ink: Built for producers who'd rather be making music." />
+  <meta name="theme-color" content="#100E1C" />
+  <link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/outfit-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/styles/plugr-tokens.css" />
+  <link rel="stylesheet" href="/styles/fonts.css" />
+  <link rel="stylesheet" href="/styles/main.css" />
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="71e09bff-65fa-4882-a141-3a10d854eff1" data-domains="plugr.co"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-nav">
+  <div class="site-nav-inner">
+    <a href="/" class="brand" aria-label="Plugr home"><img src="/assets/brand/plugr-wordmark-on-dark.svg" alt="Plugr" width="120" height="46" /></a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+    </button>
+    <ul class="nav-links" id="primary-nav">
+      <li><a href="/features.html">Features</a></li>
+      <li><a href="/pricing.html">Pricing</a></li>
+      <li><a href="/support/">Support</a></li>
+      <li><a href="/about.html">About</a></li>
+      <li><a href="/download.html" class="cta" data-download data-mobile-label="Get the link" data-umami-event="Download CTA" data-umami-event-spot="nav">Try free</a></li>
+    </ul>
+  </div>
+</header>
+<main id="main">
+
+<section class="section">
+  <article class="prose guide">
+    <h1>How to check all your plugins for updates on a Mac</h1>
+    <p class="lead">macOS has no single place that checks your plugins for updates. You check each maker’s update app, then visit the websites of the makers that don’t have one. A plugin manager such as Plugr does that checking for you.</p>
+
+    <h2>By hand</h2>
+    <ol>
+      <li><strong>Open every update app you have.</strong> For example Native Access, Waves Central, Plugin Alliance Installation Manager, Softube Central, Arturia Software Center or Splice. Install whatever each one says is out of date.</li>
+      <li><strong>List the makers that are left.</strong> In Finder, choose Go &gt; Go to Folder and open <code>/Library/Audio/Plug-Ins</code>, then <code>~/Library/Audio/Plug-Ins</code>.</li>
+      <li><strong>Find your installed version.</strong> Select a plugin, choose File &gt; Get Info and look for Version.</li>
+      <li><strong>Compare it with the maker’s website.</strong> Look for a downloads or changelog page.</li>
+      <li><strong>Read before you install.</strong> A new major version may be a paid upgrade and may sit next to the old one instead of replacing it.</li>
+    </ol>
+    <p>This is fine for 20 plugins. With a few hundred, it takes an evening, and you have to do it again next month.</p>
+
+    <div class="panel">
+    <h2>All at once, with Plugr</h2>
+    <p>Plugr is a Mac app that finds every plugin you own and checks it for updates. It knows hundreds of developers out of the box, shows which updates come through which update app, and can ignore paid upgrades while still showing free updates.</p>
+    <p>Some makers don’t publish a version number Plugr can read. Those are marked so you can check them yourself. The free trial checks up to 100 plugins; paid plans have no cap. <a href="/features.html">See how update checking works</a>.</p>
+    <div class="hero-screenshot"><img src="/assets/screenshots/updates.png" alt="Plugr showing plugins with updates available" width="1640" height="984" loading="lazy" /></div>
+    </div>
+
+    <p class="text-center guide-cta">
+      <a class="btn btn-primary btn-lg" href="/download.html">Try Plugr free for 14 days</a>
+    </p>
+
+    <nav class="more" aria-label="More guides"><a href="/guides/find-missing-plugins.html">Find missing plugins in old projects</a><a href="/guides/macos-28-plugins.html">See which plugins stop on macOS 28</a></nav>
+  </article>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="container-wide">
+    <div class="site-footer-grid">
+      <div><div class="brand"><img src="/assets/brand/plugr-wordmark-on-dark.svg" alt="Plugr" width="120" height="46" /></div><p class="footer-tag">The ultimate music production companion app for Mac.</p></div>
+      <div><h2 class="footer-title">Product</h2><ul><li><a href="/features.html">Features</a></li><li><a href="/pricing.html">Pricing</a></li><li><a href="/download.html">Download</a></li><li><a href="/changelog.html">Changelog</a></li><li><a href="/visualizr/">Visualizr (free)</a></li></ul></div>
+      <div><h2 class="footer-title">Support</h2><ul><li><a href="/support/">Help center</a></li><li><a href="/support/getting-started.html">Getting started</a></li><li><a href="/support/faq.html">FAQ</a></li><li><a href="/support/troubleshooting.html">Troubleshooting</a></li><li><a href="/guides/check-plugin-updates-mac.html">Check for plugin updates</a></li><li><a href="/guides/find-missing-plugins.html">Find missing plugins</a></li><li><a href="/guides/macos-28-plugins.html">macOS 28 plugins</a></li><li><a href="/support/contact.html">Contact</a></li></ul></div>
+      <div><h2 class="footer-title">Legal</h2><ul><li><a href="/legal/terms.html">Terms of Service</a></li><li><a href="/legal/privacy.html">Privacy Policy</a></li><li><a href="/legal/refund.html">Refund Policy</a></li><li><a href="/legal/eula.html">License Agreement</a></li><li><a href="/about.html">About</a></li></ul></div>
+    </div>
+    <p class="footer-note">Product and company names mentioned on this site, including Ableton, Logic Pro, FL Studio and plugin developers, are trademarks of their respective owners. Plugr is not affiliated with or endorsed by them. Trouble using this site? Email <a href="mailto:hello@plugr.co">hello@plugr.co</a>.</p>
+    <div class="site-footer-bottom"><span>© 2026 Plugr. Made by a real working producer</span><span><a href="mailto:hello@plugr.co">hello@plugr.co</a></span></div>
+  </div>
+</footer>
+<script>(function(){var b=document.querySelector('.nav-toggle'),n=document.getElementById('primary-nav');if(!b||!n)return;b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');b.setAttribute('aria-expanded','false');}});})();</script>
+<script defer src="/scripts/site.js"></script>
+</body>
+</html>
