@@ -1343,13 +1343,16 @@ main > section.deadline { background: linear-gradient(100deg, #4A1420, #2A0F1C 7
 .facts { display: flex; flex-wrap: wrap; gap: 14px 30px; margin: 16px 0; }
 .facts > span { display: grid; gap: 5px; justify-items: start; }
 .facts b { font-size: 16px; line-height: 26px; }
-.facts .rate { width: 26px; border-radius: 50%; text-align: center; font-size: 14px; color: #0E2A1C; background: #4FD18B; }
-.facts .stat { padding: 0 12px; border: 1px solid #60D394; border-radius: 99px; font-size: 14px; line-height: 24px; background: rgba(96,211,148,.16); }
+.ui-project button { font-family: inherit; cursor: pointer; }
+.facts button { --on: #60D394; padding: 0; border: 0; color: inherit; font-size: 14px; font-weight: 600; transition: transform .15s; }
+.facts button:hover { transform: scale(1.08); }
+.facts .rate { width: 26px; line-height: 26px; border-radius: 50%; color: #15141C; background: var(--on); }
+.facts .stat { padding: 0 12px; border: 1px solid var(--on); border-radius: 99px; line-height: 24px; background: color-mix(in srgb, var(--on) 16%, transparent); }
 .note { margin-top: 12px; padding: 12px 14px; border: 1px solid var(--ul); border-radius: 10px; background: var(--u1); font-size: 15px; }
 .note small { display: block; margin-bottom: 2px; }
 .used { display: flex; padding-inline: 2px; flex-wrap: wrap; align-items: center; gap: 7px; margin-top: 14px; }
 .used small { width: 100%; }
-.used span { padding: 3px 10px; border-radius: 99px; font-size: 13px; background: #2A2A33; }
+.used span, .used button { border: 0; color: var(--ut); padding: 3px 10px; border-radius: 99px; font-size: 13px; background: #2A2A33; }
 .used .gone { color: var(--warn-u); background: rgba(255,180,84,.14); }
 .bounce { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 8px 12px; margin-top: 12px; padding: 12px 14px; border: 1px solid var(--ul); border-radius: 10px; background: var(--u1); }
 .bounce > div { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: baseline; }
@@ -1363,6 +1366,18 @@ main > section.deadline { background: linear-gradient(100deg, #4A1420, #2A0F1C 7
 .waves { display: grid; cursor: pointer; }
 .wave { grid-area: 1 / 1; width: 100%; height: 44px; color: #8F87D9; }
 .wave.done { color: #FFFFFF; clip-path: inset(0 100% 0 0); }
+
+.used .more { font-weight: 600; background: #3A3950; }
+.ui-project { position: relative; }
+.ui-project .daw { transition: transform .15s; }
+.ui-project .daw:hover { background: #34343E; }
+.ui-project .daw:active { transform: scale(.96); }
+.quip { position: absolute; z-index: 3; left: 0; top: 0; width: max-content; max-width: min(270px, calc(100% - 20px)); padding: 10px 14px; border-radius: 11px; background: #F4F2FC; color: #16161B; font-size: 14px; font-weight: 600; line-height: 1.4; box-shadow: 0 10px 30px rgba(0,0,0,.55); visibility: hidden; opacity: 0; pointer-events: none; }
+.quip::before { content: ''; position: absolute; left: var(--tail); top: -5px; width: 12px; height: 12px; margin-left: -6px; border-radius: 2px; background: inherit; transform: rotate(45deg); }
+.quip.up::before { top: auto; bottom: -5px; }
+.quip.on { visibility: visible; opacity: 1; animation: quip .35s cubic-bezier(.3,1.6,.5,1); }
+@keyframes quip { from { opacity: 0; transform: scale(.8); } }
+@media (prefers-reduced-motion: reduce) { .quip.on { animation: none; } }
 
 /* Update managers */
 .ui-mgrs { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
@@ -1479,4 +1494,5 @@ main { overflow-x: clip; }
 .scene .facts > span { animation: rise .5s calc(var(--n) * 90ms) var(--ease) backwards; }
 .scene .waves { animation: wipe 1.5s calc(.35s + var(--n) * 350ms) cubic-bezier(.4,.1,.3,1) backwards; }
 .scene .note { animation: appear .6s 1.4s backwards; }
-.scene .used span { animation: pop .4s calc(1.5s + var(--n) * 80ms) backwards; }
+.scene .used span, .scene .used button { animation: pop .4s calc(1.5s + var(--n) * 80ms) backwards; }
+.scene .used .extra { animation-delay: calc(var(--n) * 25ms - 150ms); }
