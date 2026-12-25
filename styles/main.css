@@ -1202,14 +1202,15 @@ main > section.closing { background: linear-gradient(180deg, var(--plugr-surface
 @media (max-width: 860px) { .covers { grid-template-columns: 1fr 1fr; gap: 48px 16px; } }
 
 /* Part titles: the cover you clicked, with its record sliding out, and the name set large */
-.part-title { display: flex; align-items: center; gap: .62em; margin-bottom: clamp(28px, 4vw, 48px); font-size: clamp(2.7rem, 7.4vw, 5.8rem); line-height: .98; letter-spacing: -.035em; }
+.part-title { display: flex; align-items: center; gap: .62em; font-size: clamp(2.4rem, 4.1vw, 3.3rem); line-height: 1; letter-spacing: -.03em; }
+.split-row .part-title { margin-bottom: 26px; }
 .mini { flex: none; width: 1.15em; }
 .mini.sleeve::before { inset: 4%; transform: translateX(34%); }
 .title-activate { color: #FFB454; }
 .title-update { color: #A99BFF; }
 .title-plugins { color: #E9E6FA; }
 .title-projects { color: #7DB8F2; }
-.part-title ~ .split-row h3 { text-wrap: balance; margin-bottom: 16px; font-size: clamp(1.5rem, 2.7vw, 2.1rem); }
+:is(#activate, #update, #plugins, #projects) h3 { text-wrap: balance; margin-bottom: 16px; font-size: clamp(1.4rem, 2.1vw, 1.7rem); }
 
 /* macOS 28: the one real deadline on the page, so the one red band */
 main > section.deadline { background: linear-gradient(100deg, #4A1420, #2A0F1C 70%); border-block: 1px solid #7A2A38; }
