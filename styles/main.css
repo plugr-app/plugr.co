@@ -1272,6 +1272,7 @@ main > section.closing { background: linear-gradient(180deg, var(--plugr-surface
 .used .gone { color: var(--warn-u); background: rgba(255,180,84,.14); }
 .bounce { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 8px 12px; margin-top: 12px; padding: 12px 14px; border: 1px solid var(--ul); border-radius: 10px; background: var(--u1); }
 .bounce > div { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: baseline; }
+.bounce .time { min-width: 76px; text-align: right; font-variant-numeric: tabular-nums; }
 .bounce strong { font-size: 15px; }
 .play { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; background: #B9B3EC; color: #14112A; }
 .wave { width: 100%; height: 44px; color: #8F87D9; }
