@@ -1132,6 +1132,7 @@ main > section.closing { background: linear-gradient(180deg, var(--plugr-surface
 .hero-play-copy { position: relative; z-index: 2; max-width: min(560px, 43vw); padding-block: 56px; }
 .hero-play h1 { font-size: clamp(2.35rem, 4.3vw, 3.7rem); margin-bottom: 20px; text-wrap: balance; }
 .hero-price { margin-top: 20px; font-size: 15px; }
+.hero-price small { display: block; margin-top: 4px; font-size: 13px; }
 .hero-price a { color: var(--text); font-weight: 500; text-decoration: underline; text-decoration-color: var(--line-2); text-underline-offset: 4px; }
 .hero-price a:hover { text-decoration-color: currentColor; }
 .hero-price + .hero-meta { margin-top: 8px; }
@@ -1399,6 +1400,8 @@ main > section.deadline { background: linear-gradient(100deg, #4A1420, #2A0F1C 7
 /* Each app picture plays once as it scrolls into view. scripts/scenes.js adds
    .scene (never with reduced motion) and holds it on the first frame with .wait. */
 @property --sweep { syntax: '<angle>'; inherits: false; initial-value: 360deg; }
+/* Pictures waiting to slide in must not make a phone scroll sideways. */
+main { overflow-x: clip; }
 .scene.wait, .scene.wait *, .scene.wait *::before, .scene.wait *::after { animation-play-state: paused !important; }
 .scene { --ease: cubic-bezier(.2,.8,.2,1); }
 @keyframes rise { from { opacity: 0; transform: translateY(26px); } }
