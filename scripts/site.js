@@ -94,5 +94,19 @@
     });
   });
 
+  // Demo video: a click anywhere on the cover plays it. Safari only listens to its own small button.
+  document.querySelectorAll('.demo-play').forEach(function (btn) {
+    var video = btn.parentNode.querySelector('video');
+    video.controls = false;
+    btn.hidden = false;
+    btn.addEventListener('click', function () {
+      btn.hidden = true;
+      video.controls = true;
+      video.focus();
+      var started = video.play();
+      if (started) started.catch(function () {}); // the controls are showing, so they can try again
+    });
+  });
+
   window.plugrEmailForms = EMAIL_FORMS;
 })();
