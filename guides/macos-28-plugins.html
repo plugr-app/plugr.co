@@ -23,7 +23,7 @@
   <link rel="preload" href="/assets/fonts/outfit-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/styles/plugr-tokens.css" />
   <link rel="stylesheet" href="/styles/fonts.css" />
-  <link rel="stylesheet" href="/styles/main.css" />
+  <link rel="stylesheet" href="/styles/main.css?v=2" />
   <script defer src="https://cloud.umami.is/script.js" data-website-id="71e09bff-65fa-4882-a141-3a10d854eff1" data-domains="plugr.co"></script>
 </head>
 <body>
@@ -70,7 +70,14 @@
     <div class="panel">
     <h2>With Plugr</h2>
     <p>Plugr is a Mac app that finds every plugin you own. It flags Intel-only ones, finds leftover Intel copies you can delete and tells you when an update has a native version. It can also show which of your projects use them. <a href="/features.html">See all features</a>.</p>
-    <div class="hero-screenshot"><img src="/assets/screenshots/library-grid.png" alt="A Plugr library filtered to favorites, with effects, instruments and apps from many developers, each card showing formats, tags, version and update status" width="2000" height="1214" loading="lazy" /></div>
+    <div class="hero-screenshot ui " role="img" aria-label="Four Intel-only plugins in Plugr: two have an update to try, and two stop working on macOS 28">
+<div class="ui-cards">
+<div class="ui-card inst"><div class="strip"><b>AU · AAX · VST2</b><span>Synth</span></div><div class="body"><strong>Absynth 5</strong><span class="dev">Native Instruments</span><span class="pills"><em class="new">→ v6.1</em><em class="new">Major upgrade</em></span><span class="warn">Intel-only. Try the update, it may be universal</span></div></div>
+<div class="ui-card fx"><div class="strip"><b>AU · AAX · VST2</b><span>Distortion</span></div><div class="body"><strong>8BitShaper</strong><span class="dev">Xfer Records</span><span class="pills"><em class="new">→ v1.106</em></span><span class="warn">Intel-only. Try the update, it may be universal</span></div></div>
+<div class="ui-card inst"><div class="strip"><b>AU · AAX · VST2</b><span>Synth</span></div><div class="body"><strong>Helm</strong><span class="dev">Matt Tytel</span><span class="warn">Intel-only. Stops working on macOS 28</span></div></div>
+<div class="ui-card inst"><div class="strip"><b>AU · AAX · VST2</b><span>Synth</span></div><div class="body"><strong>Iris 2</strong><span class="dev">iZotope</span><span class="warn">Intel-only. Stops working on macOS 28</span></div></div>
+</div>
+</div>
     </div>
 
     <p class="text-center guide-cta">
