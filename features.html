@@ -25,7 +25,7 @@
   <link rel="preload" href="/assets/fonts/outfit-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/styles/plugr-tokens.css" />
   <link rel="stylesheet" href="/styles/fonts.css" />
-  <link rel="stylesheet" href="/styles/main.css" />
+  <link rel="stylesheet" href="/styles/main.css?v=2" />
   <script defer src="https://cloud.umami.is/script.js" data-website-id="71e09bff-65fa-4882-a141-3a10d854eff1" data-domains="plugr.co"></script>
 </head>
 <body>
@@ -70,11 +70,10 @@
           <li>Save your record as a picture to share. It shows brand names, never your projects</li>
         </ul>
       </div>
-      <div class="visual">
-        <img src="/assets/screenshots/checkup.png"
-             alt="Plugr Checkup results: a record made of dots, one per plugin, with amber and purple dots for the plugins that need attention"
-             width="640" height="400" loading="lazy" />
-      </div>
+      <div class="visual ui ui-record" role="img" aria-label="A finished Plugr Checkup: a record made of dots, one per plugin, with amber and purple dots for the plugins that need attention">
+<div class="disc big"><img src="/assets/screenshots/checkup-dots.svg" alt="" width="804" height="804" loading="lazy" /><span class="mid"><b>Run</b><small>again</small></span><span class="brand" style="left:30.5%;top:25.9%">Nugen Audio</span><span class="brand" style="left:84.8%;top:40.7%">Valhalla DSP</span><span class="brand" style="left:77.5%;top:74.8%">Waves</span><span class="brand" style="left:38.9%;top:78.9%">Cableguys</span><span class="brand" style="left:22.9%;top:65.0%">iZotope</span></div>
+<div class="legend"><span class="a">Fix soon</span><span class="v">Can wait</span><span class="g">Fine</span></div>
+</div>
     </div>
 
     <div class="split-row flip">
@@ -91,11 +90,15 @@
           <li>The free trial checks one brand, as often as you like</li>
         </ul>
       </div>
-      <div class="visual">
-        <img src="/assets/screenshots/license-check.png"
-             alt="License Check results in the Plugr library, with the plugins that aren’t activated listed"
-             width="640" height="372" loading="lazy" />
-      </div>
+      <div class="visual ui ui-list" role="img" aria-label="License Check results: LABS needs activation, ShaperBox 3 is a trial or demo, Ozone 12 can’t be read, and Massive X looks activated">
+<div class="head"><svg class="i" viewBox="0 0 24 24" width="18" height="18"><circle cx="8" cy="15.5" r="4.5"/><path d="M11.3 12.2L20 3.5M16 7.5l3 3"/></svg><b>License Check</b><span>17 need attention</span></div>
+<ul><li><i class="sq inst"></i><span><strong>LABS</strong><span class="dev">Spitfire Audio</span></span><em class="new">Needs activation</em></li>
+<li><i class="sq fx"></i><span><strong>ShaperBox 3</strong><span class="dev">Cableguys</span></span><em class="new">Trial or demo</em></li>
+<li><i class="sq inst"></i><span><strong>Initial 808 Studio II</strong><span class="dev">Initial Audio</span></span><em class="new">Trial or demo</em></li>
+<li><i class="sq fx"></i><span><strong>NG-EL Stereoizer</strong><span class="dev">Nugen Audio</span></span><em class="new">Trial or demo</em></li>
+<li><i class="sq fx"></i><span><strong>Ozone 12</strong><span class="dev">iZotope</span></span><em class="dim">Can’t tell</em></li>
+<li><i class="sq inst"></i><span><strong>Massive X</strong><span class="dev">Native Instruments</span></span><em class="ok">Looks activated</em></li></ul>
+</div>
     </div>
   </div>
 </section>
@@ -115,11 +118,16 @@
           <li>Keyboard friendly: arrow keys to move, F to star a plugin, Esc to close the details, CMD+F to search</li>
         </ul>
       </div>
-      <div class="visual">
-        <img src="/assets/screenshots/library-grid.png"
-             alt="A Plugr library filtered to favorites, with effects, instruments and apps from many developers, each card showing formats, tags, version and update status"
-             width="640" height="388" loading="lazy" />
-      </div>
+      <div class="visual ui " role="img" aria-label="Six cards from a Plugr library: effects, instruments and an app from different developers, each with its formats, tag, version and update status">
+<div class="ui-cards">
+<div class="ui-card fx"><div class="strip"><b>VST3 · AU · AAX</b><span>Distortion</span></div><div class="body"><strong>Decapitator</strong><i class=star>★</i><span class="dev">Soundtoys</span><span class="tag">#drums</span><span class="ver">v5.5.5 · 157 MB</span><span class="pills"><em class="ok">Up to date</em></span><span class="uses"><svg class="i" viewBox="0 0 24 24" width="13" height="13"><path d="M9 18V5.5l11-2V16"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg> Used in 198 projects</span></div></div>
+<div class="ui-card inst"><div class="strip"><b>VST3 · AU · AAX</b><span>Sampler</span></div><div class="body"><strong>Kontakt 8</strong><i class=star>★</i><span class="dev">Native Instruments</span><span class="tag">#keys</span><span class="ver">v8.15.2 · 1.3 GB</span><span class="pills"><em class="ok">Up to date</em></span><span class="uses"><svg class="i" viewBox="0 0 24 24" width="13" height="13"><path d="M9 18V5.5l11-2V16"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg> Used in 2 projects</span></div></div>
+<div class="ui-card fx"><div class="strip"><b>VST3 · AU · AAX</b><span>Pitch</span></div><div class="body"><strong>Auto-Tune Pro</strong><i class=star>★</i><span class="dev">Antares</span><span class="tag">#vocal chain</span><span class="ver">v11.6.0 · 239 MB</span><span class="pills"><em class="ok">Up to date</em></span><span class="uses"><svg class="i" viewBox="0 0 24 24" width="13" height="13"><path d="M9 18V5.5l11-2V16"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg> Used in 39 projects</span></div></div>
+<div class="ui-card inst"><div class="strip"><b>AU · AAX · VST2</b><span>Synth</span></div><div class="body"><strong>Kick 2</strong><i class=star>★</i><span class="dev">Sonic Academy</span><span class="tag">#low end</span><span class="ver">v1.1.7 · 23 MB</span><span class="pills"><em class="ok">Up to date</em></span><span class="uses"><svg class="i" viewBox="0 0 24 24" width="13" height="13"><path d="M9 18V5.5l11-2V16"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg> Used in 28 projects</span></div></div>
+<div class="ui-card fx"><div class="strip"><b>VST3 · AU · AAX</b><span>Multi-Effect</span></div><div class="body"><strong>Console 1</strong><i class=star>★</i><span class="dev">Softube</span><span class="tag">#mix bus</span><span class="ver">v2.6.48 · 60 MB</span><span class="pills"><em class="new">→ v2.6.49</em></span><span class="uses"><svg class="i" viewBox="0 0 24 24" width="13" height="13"><path d="M9 18V5.5l11-2V16"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg> Used in 83 projects</span></div></div>
+<div class="ui-card app"><div class="strip"><b>App</b><span>Application</span></div><div class="body"><strong>Loudness Meter 2</strong><i class=star>★</i><span class="dev">Youlean</span><span class="tag">#mix bus</span><span class="ver">v2.5.14 · 14 MB</span><span class="pills"><em class="ok">Up to date</em></span></div></div>
+</div>
+</div>
     </div>
 
     <div class="split-row flip">
@@ -129,11 +137,10 @@
           Group your library by type or brand. The plugins you use most sit nearest the middle.
         </p>
       </div>
-      <div class="visual">
-        <img src="/assets/screenshots/record-view.png"
-             alt="A Plugr library drawn as a record, grouped by type, with a dot for each plugin"
-             width="640" height="400" loading="lazy" />
-      </div>
+      <div class="visual ui ui-record" role="img" aria-label="Plugr’s record view: 1,491 plugins and apps as dots, grouped by type, with the most used nearest the middle">
+<div class="disc lib"><img src="/assets/screenshots/record-dots.svg" alt="" width="718" height="718" loading="lazy" /><span class="mid"><b>1,491</b><small>plugins<br>and apps</small></span><span class="lab" style="left:72.0%;top:2.9%;translate:-29% -95%">Synth</span><span class="lab" style="left:101.7%;top:44.6%;translate:-0% -55%">Dynamics</span><span class="lab" style="left:95.9%;top:74.4%;translate:-6% -27%">Distortion</span><span class="lab" style="left:77.6%;top:94.1%;translate:-24% -8%">Utility</span><span class="lab" style="left:50.0%;top:102.0%;translate:-50% 0%">EQ</span><span class="lab" style="left:26.4%;top:96.3%;translate:-73% -5%">Multi-Effect</span><span class="lab" style="left:9.0%;top:82.0%;translate:-89% -19%">Modulation</span><span class="lab" style="left:2.1%;top:70.3%;translate:-96% -30%">Reverb</span><span class="lab" style="left:-1.0%;top:59.9%;translate:-99% -40%">Delay</span><span class="lab" style="left:-2.0%;top:50.0%;translate:-100% -50%">Pitch</span><span class="lab" style="left:20.9%;top:6.9%;translate:-78% -91%">Apps</span></div>
+<div class="legend"><span class="i">Instruments</span><span class="e">Effects</span><span class="m">MIDI</span><span class="p">Apps</span></div>
+</div>
     </div>
 
     <div class="split-row">
@@ -205,11 +212,9 @@
           <li>Sort by name, by plugins managed, or by pending updates</li>
         </ul>
       </div>
-      <div class="visual">
-        <img src="/assets/screenshots/update-managers.png"
-             alt="Plugr Update Managers tab showing a card for each update manager, such as Native Access and Plugin Alliance Installation Manager, with how many plugins each handles and how many have updates"
-             width="640" height="358" loading="lazy" />
-      </div>
+      <div class="visual ui ui-mgrs" role="img" aria-label="Plugr’s update managers: Native Access has 57 updates, Plugin Alliance 6, and Splice, Auto-Tune Central, Creative Cloud and Waves Central are one click away">
+<div class="mgr"><img src="/assets/screenshots/manager-native.png" alt="" width="132" height="132" loading="lazy" /><strong>Native Access</strong><span class="cnt"><b>57</b> updates</span><span class="ver">139 items</span><span class="btn1">Open</span></div><div class="mgr"><img src="/assets/screenshots/manager-pa.png" alt="" width="132" height="132" loading="lazy" /><strong>Plugin Alliance</strong><span class="cnt"><b>6</b> updates</span><span class="ver">147 items</span><span class="btn1">Open</span></div><div class="mgr"><img src="/assets/screenshots/manager-splice.png" alt="" width="132" height="132" loading="lazy" /><strong>Splice</strong><span class="cnt"><b>1</b> update</span><span class="ver">10 items</span><span class="btn1">Open</span></div><div class="mgr"><img src="/assets/screenshots/manager-antares.png" alt="" width="132" height="132" loading="lazy" /><strong>Auto-Tune Central</strong><span class="cnt"><b>1</b> update</span><span class="ver">41 items</span><span class="btn1">Open</span></div><div class="mgr"><img src="/assets/screenshots/manager-adobe.png" alt="" width="132" height="132" loading="lazy" /><strong>Creative Cloud</strong><span class="cnt"><b>1</b> update</span><span class="ver">10 apps</span><span class="btn1">Open</span></div><div class="mgr"><img src="/assets/screenshots/manager-waves.png" alt="" width="132" height="132" loading="lazy" /><strong>Waves Central</strong><span class="cnt">No updates found</span><span class="ver">34 items</span><span class="btn2">Open</span></div>
+</div>
     </div>
   </div>
 </section>
@@ -235,11 +240,13 @@
           <figure><img src="/assets/icons/daw-flstudio.png" alt="FL Studio" /><figcaption>FL Studio</figcaption></figure>
         </div>
       </div>
-      <div class="visual">
-        <img src="/assets/screenshots/projects-detail.png"
-             alt="A project expanded in Plugr, with its status, tempo and key, and every bounce as a playable waveform"
-             width="640" height="340" loading="lazy" />
-      </div>
+      <div class="visual ui ui-project" role="img" aria-label="A project in Plugr with its tempo, key, rating, status and notes, and its bounces as playable waveforms">
+<div class="ptop"><div><strong>New Prog Idea</strong><span class="ver">11 plugins · Ableton Live 9.5</span></div><span class="btn2">Open in Ableton Live</span></div>
+<div class="facts"><span><small>Tempo</small><b>128 BPM</b></span><span><small>Key</small><b>A minor</b></span><span><small>Rating</small><b class="rate">B</b></span><span><small>Status</small><b class="stat">In Progress</b></span></div>
+<div class="note"><small>Notes</small>Lead sound works. Try a shorter break before the second drop.</div>
+<div class="bounce"><div><strong>Master 11-11.wav</strong><span class="ver">51.5 MB</span></div><span class="play"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M8 5l12 7-12 7z" fill="currentColor"/></svg></span><svg class="wave" viewBox="0 0 684 88" preserveAspectRatio="none"><path d="M2.5 8v71M9.5 9v70M16.5 9v70M23.5 9v70M30.5 9v70M37.5 8v72M44.5 8v72M51.5 8v71M58.5 8v72M65.5 8v71M72.5 8v72M79.5 25v37M86.5 8v72M93.5 8v72M100.5 8v72M107.5 8v72M114.5 8v72M121.5 8v72M128.5 8v72M135.5 8v72M142.5 8v72M149.5 8v72M156.5 8v72M163.5 8v72M170.5 8v72M177.5 8v72M184.5 8v72M191.5 8v72M198.5 8v72M205.5 8v72M212.5 8v72M219.5 8v72M226.5 8v72M233.5 8v72M240.5 8v72M247.5 8v72M254.5 8v72M261.5 8v72M268.5 8v72M275.5 8v72M282.5 8v72M289.5 8v72M296.5 10v69M303.5 33v23M310.5 40v9M317.5 38v12M324.5 38v11M331.5 32v24M338.5 24v41M345.5 8v72M352.5 8v72M359.5 8v72M366.5 8v72M373.5 8v72M380.5 8v72M387.5 8v72M394.5 8v72M401.5 8v72M408.5 8v72M415.5 8v72M422.5 8v72M429.5 8v72M436.5 8v72M443.5 8v72M450.5 8v72M457.5 8v72M464.5 8v72M471.5 8v72M478.5 8v72M485.5 8v72M492.5 8v72M499.5 8v72M506.5 8v72M513.5 8v72M520.5 8v72M527.5 8v72M534.5 8v72M541.5 8v72M548.5 8v72M555.5 8v72M562.5 8v72M569.5 8v72M576.5 8v72M583.5 8v72M590.5 8v72M597.5 8v72M604.5 8v72M611.5 8v72M618.5 8v72M625.5 8v72M632.5 8v72M639.5 8v72M646.5 9v70M653.5 8v72M660.5 8v72M667.5 8v72M674.5 8v72M681.5 8v72" stroke="currentColor" stroke-width="4.6"/></svg><span class="ver time">5:06</span></div>
+<div class="bounce"><div><strong>Mixdown 11-11.wav</strong><span class="ver">77 MB</span></div><span class="play"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M8 5l12 7-12 7z" fill="currentColor"/></svg></span><svg class="wave" viewBox="0 0 684 88" preserveAspectRatio="none"><path d="M2.5 26v35M9.5 26v35M16.5 26v35M23.5 27v34M30.5 28v32M37.5 27v34M44.5 27v34M51.5 26v36M58.5 24v40M65.5 26v36M72.5 34v21M79.5 39v10M86.5 16v56M93.5 31v26M100.5 17v54M107.5 26v36M114.5 26v36M121.5 28v32M128.5 21v47M135.5 15v57M142.5 28v31M149.5 28v32M156.5 15v58M163.5 14v59M170.5 23v42M177.5 24v40M184.5 24v40M191.5 9v70M198.5 18v51M205.5 16v55M212.5 19v50M219.5 29v30M226.5 27v34M233.5 27v34M240.5 24v40M247.5 24v40M254.5 26v36M261.5 27v34M268.5 27v34M275.5 25v37M282.5 20v49M289.5 24v40M296.5 34v19M303.5 41v7M310.5 43v3M317.5 42v4M324.5 42v4M331.5 41v6M338.5 39v10M345.5 23v43M352.5 21v46M359.5 16v56M366.5 14v60M373.5 17v53M380.5 24v41M387.5 23v42M394.5 21v46M401.5 22v44M408.5 16v55M415.5 21v47M422.5 27v33M429.5 24v41M436.5 22v45M443.5 9v70M450.5 23v43M457.5 18v51M464.5 21v46M471.5 21v47M478.5 26v36M485.5 25v38M492.5 21v46M499.5 23v42M506.5 26v35M513.5 27v34M520.5 25v37M527.5 21v47M534.5 24v41M541.5 24v39M548.5 25v38M555.5 27v33M562.5 21v47M569.5 23v43M576.5 23v43M583.5 24v41M590.5 26v35M597.5 26v36M604.5 23v43M611.5 26v36M618.5 26v35M625.5 27v34M632.5 26v35M639.5 26v35M646.5 26v35M653.5 29v30M660.5 29v30M667.5 30v29M674.5 29v30M681.5 29v30" stroke="currentColor" stroke-width="4.6"/></svg><span class="ver time">5:05</span></div>
+</div>
     </div>
 
     <div class="split-row flip">
@@ -253,11 +260,11 @@
           <li>Pitch shift to tempo, note to frequency, and dB to linear gain</li>
         </ul>
       </div>
-      <div class="visual">
-        <img src="/assets/screenshots/tools.png"
-             alt="Plugr Tools tab: tap tempo, BPM to delay times, pitch shift to tempo, a Camelot key wheel, note to frequency and dB to gain"
-             width="640" height="356" loading="lazy" />
-      </div>
+      <div class="visual ui ui-tools" role="img" aria-label="Plugr’s tools: a Camelot wheel showing keys that mix well with A minor, tap tempo, and delay times">
+<div class="tool wheelbox"><div class="ct">Camelot wheel</div><div class="wrow"><svg class="wheel" viewBox="-150 -150 300 300"><path fill="#26262E" d="M-26.0 -102.8L-36.3 -143.5A148 148 0 0 1 36.3 -143.5L26.0 -102.8A106 106 0 0 0 -26.0 -102.8Z"/><text x="0.0" y="-122.0" fill="#F2F2F5">12B</text><path fill="#31313C" d="M-15.5 -61.1L-25.3 -99.9A103 103 0 0 1 25.3 -99.9L15.5 -61.1A63 63 0 0 0 -15.5 -61.1Z"/><text x="0.0" y="-78.0" fill="#F2F2F5">12A</text><path fill="#26262E" d="M28.9 -102.0L40.3 -142.4A148 148 0 0 1 103.2 -106.1L73.9 -76.0A106 106 0 0 0 28.9 -102.0Z"/><text x="63.5" y="-105.0" fill="#F2F2F5">1B</text><path fill="#31313C" d="M17.2 -60.6L28.0 -99.1A103 103 0 0 1 71.8 -73.8L43.9 -45.2A63 63 0 0 0 17.2 -60.6Z"/><text x="41.5" y="-66.9" fill="#F2F2F5">1A</text><path fill="#26262E" d="M76.0 -73.9L106.1 -103.2A148 148 0 0 1 142.4 -40.3L102.0 -28.9A106 106 0 0 0 76.0 -73.9Z"/><text x="110.0" y="-58.5" fill="#F2F2F5">2B</text><path fill="#31313C" d="M45.2 -43.9L73.8 -71.8A103 103 0 0 1 99.1 -28.0L60.6 -17.2A63 63 0 0 0 45.2 -43.9Z"/><text x="71.9" y="-36.5" fill="#F2F2F5">2A</text><path fill="#26262E" d="M102.8 -26.0L143.5 -36.3A148 148 0 0 1 143.5 36.3L102.8 26.0A106 106 0 0 0 102.8 -26.0Z"/><text x="127.0" y="5.0" fill="#F2F2F5">3B</text><path fill="#31313C" d="M61.1 -15.5L99.9 -25.3A103 103 0 0 1 99.9 25.3L61.1 15.5A63 63 0 0 0 61.1 -15.5Z"/><text x="83.0" y="5.0" fill="#F2F2F5">3A</text><path fill="#26262E" d="M102.0 28.9L142.4 40.3A148 148 0 0 1 106.1 103.2L76.0 73.9A106 106 0 0 0 102.0 28.9Z"/><text x="110.0" y="68.5" fill="#F2F2F5">4B</text><path fill="#31313C" d="M60.6 17.2L99.1 28.0A103 103 0 0 1 73.8 71.8L45.2 43.9A63 63 0 0 0 60.6 17.2Z"/><text x="71.9" y="46.5" fill="#F2F2F5">4A</text><path fill="#26262E" d="M73.9 76.0L103.2 106.1A148 148 0 0 1 40.3 142.4L28.9 102.0A106 106 0 0 0 73.9 76.0Z"/><text x="63.5" y="115.0" fill="#F2F2F5">5B</text><path fill="#31313C" d="M43.9 45.2L71.8 73.8A103 103 0 0 1 28.0 99.1L17.2 60.6A63 63 0 0 0 43.9 45.2Z"/><text x="41.5" y="76.9" fill="#F2F2F5">5A</text><path fill="#26262E" d="M26.0 102.8L36.3 143.5A148 148 0 0 1 -36.3 143.5L-26.0 102.8A106 106 0 0 0 26.0 102.8Z"/><text x="0.0" y="132.0" fill="#F2F2F5">6B</text><path fill="#31313C" d="M15.5 61.1L25.3 99.9A103 103 0 0 1 -25.3 99.9L-15.5 61.1A63 63 0 0 0 15.5 61.1Z"/><text x="0.0" y="88.0" fill="#F2F2F5">6A</text><path fill="#26262E" d="M-28.9 102.0L-40.3 142.4A148 148 0 0 1 -103.2 106.1L-73.9 76.0A106 106 0 0 0 -28.9 102.0Z"/><text x="-63.5" y="115.0" fill="#F2F2F5">7B</text><path fill="#2D5A49" d="M-17.2 60.6L-28.0 99.1A103 103 0 0 1 -71.8 73.8L-43.9 45.2A63 63 0 0 0 -17.2 60.6Z"/><text x="-41.5" y="76.9" fill="#6FE3B4">7A</text><path fill="#2D5A49" d="M-76.0 73.9L-106.1 103.2A148 148 0 0 1 -142.4 40.3L-102.0 28.9A106 106 0 0 0 -76.0 73.9Z"/><text x="-110.0" y="68.5" fill="#6FE3B4">8B</text><path fill="#B9B3EC" d="M-45.2 43.9L-73.8 71.8A103 103 0 0 1 -99.1 28.0L-60.6 17.2A63 63 0 0 0 -45.2 43.9Z"/><text x="-71.9" y="46.5" fill="#14112A">8A</text><path fill="#26262E" d="M-102.8 26.0L-143.5 36.3A148 148 0 0 1 -143.5 -36.3L-102.8 -26.0A106 106 0 0 0 -102.8 26.0Z"/><text x="-127.0" y="5.0" fill="#F2F2F5">9B</text><path fill="#2D5A49" d="M-61.1 15.5L-99.9 25.3A103 103 0 0 1 -99.9 -25.3L-61.1 -15.5A63 63 0 0 0 -61.1 15.5Z"/><text x="-83.0" y="5.0" fill="#6FE3B4">9A</text><path fill="#26262E" d="M-102.0 -28.9L-142.4 -40.3A148 148 0 0 1 -106.1 -103.2L-76.0 -73.9A106 106 0 0 0 -102.0 -28.9Z"/><text x="-110.0" y="-58.5" fill="#F2F2F5">10B</text><path fill="#31313C" d="M-60.6 -17.2L-99.1 -28.0A103 103 0 0 1 -73.8 -71.8L-45.2 -43.9A63 63 0 0 0 -60.6 -17.2Z"/><text x="-71.9" y="-36.5" fill="#F2F2F5">10A</text><path fill="#26262E" d="M-73.9 -76.0L-103.2 -106.1A148 148 0 0 1 -40.3 -142.4L-28.9 -102.0A106 106 0 0 0 -73.9 -76.0Z"/><text x="-63.5" y="-105.0" fill="#F2F2F5">11B</text><path fill="#31313C" d="M-43.9 -45.2L-71.8 -73.8A103 103 0 0 1 -28.0 -99.1L-17.2 -60.6A63 63 0 0 0 -43.9 -45.2Z"/><text x="-41.5" y="-66.9" fill="#F2F2F5">11A</text><text class="c1" y="4">8A</text><text class="c2" y="26">A minor</text></svg><div class="mix"><small>Mixes well with</small><span><em class="ok">8B</em>C major</span><span><em class="ok">9A</em>E minor</span><span><em class="ok">7A</em>D minor</span></div></div></div>
+<div class="tool tap"><div class="ct">Tap tempo</div><div class="bpm"><b>120</b> BPM</div><span class="btn2">Tap</span></div>
+<div class="tool delay"><div class="ct">Delay times</div><table><tr><th>Note</th><th>Straight</th><th>Dotted</th></tr><tr><td>1/4</td><td>500 ms</td><td>750 ms</td></tr><tr><td>1/8</td><td>250 ms</td><td>375 ms</td></tr><tr><td>1/16</td><td>125 ms</td><td>187.5 ms</td></tr></table></div>
+</div>
     </div>
   </div>
 </section>
@@ -310,19 +317,43 @@
     <p class="lead themes-lead">Eleven themes, including light, dark, and eight palettes inspired by the DAWs you know. Here is the same view in four of them.</p>
     <div class="theme-grid">
       <figure>
-        <img src="/assets/screenshots/theme-dark.jpg" alt="Plugr library in the Dark theme" width="960" height="582" loading="lazy" />
+        <div class="frame ui ui-theme t-dark" role="img" aria-label="Plugr library in the Dark theme">
+<div class="bar0"><b>Plugins &amp; Apps</b><span>Projects</span><span class="btn1">Check for Updates</span></div>
+<div class="ui-cards">
+<div class="ui-card inst"><div class="strip"><b>VST3 · AU · AAX</b><span>Synth</span></div><div class="body"><strong>Massive X</strong><i class=star>★</i><span class="dev">Native Instruments</span><span class="ver">v1.7.2</span><span class="pills"><em class="new">→ v2.1.0</em><em class="new">Major upgrade</em></span><span class="uses"><svg class="i" viewBox="0 0 24 24" width="13" height="13"><path d="M9 18V5.5l11-2V16"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg> Used in 8 projects</span></div></div>
+<div class="ui-card fx"><div class="strip"><b>VST3 · AU · AAX</b><span>Distortion</span></div><div class="body"><strong>Decapitator</strong><i class=star>★</i><span class="dev">Soundtoys</span><span class="ver">v5.5.5</span><span class="pills"><em class="ok">Up to date</em></span><span class="uses"><svg class="i" viewBox="0 0 24 24" width="13" height="13"><path d="M9 18V5.5l11-2V16"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg> Used in 198 projects</span></div></div>
+</div>
+</div>
         <figcaption>Dark, the Plugr default</figcaption>
       </figure>
       <figure>
-        <img src="/assets/screenshots/theme-light.jpg" alt="Plugr library in the Light theme" width="960" height="582" loading="lazy" />
+        <div class="frame ui ui-theme t-light" role="img" aria-label="Plugr library in the Light theme">
+<div class="bar0"><b>Plugins &amp; Apps</b><span>Projects</span><span class="btn1">Check for Updates</span></div>
+<div class="ui-cards">
+<div class="ui-card inst"><div class="strip"><b>VST3 · AU · AAX</b><span>Synth</span></div><div class="body"><strong>Massive X</strong><i class=star>★</i><span class="dev">Native Instruments</span><span class="ver">v1.7.2</span><span class="pills"><em class="new">→ v2.1.0</em><em class="new">Major upgrade</em></span><span class="uses"><svg class="i" viewBox="0 0 24 24" width="13" height="13"><path d="M9 18V5.5l11-2V16"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg> Used in 8 projects</span></div></div>
+<div class="ui-card fx"><div class="strip"><b>VST3 · AU · AAX</b><span>Distortion</span></div><div class="body"><strong>Decapitator</strong><i class=star>★</i><span class="dev">Soundtoys</span><span class="ver">v5.5.5</span><span class="pills"><em class="ok">Up to date</em></span><span class="uses"><svg class="i" viewBox="0 0 24 24" width="13" height="13"><path d="M9 18V5.5l11-2V16"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg> Used in 198 projects</span></div></div>
+</div>
+</div>
         <figcaption>Light</figcaption>
       </figure>
       <figure>
-        <img src="/assets/screenshots/theme-abalone.jpg" alt="Plugr library in the Abalone theme" width="960" height="582" loading="lazy" />
+        <div class="frame ui ui-theme t-abalone" role="img" aria-label="Plugr library in the Abalone theme">
+<div class="bar0"><b>Plugins &amp; Apps</b><span>Projects</span><span class="btn1">Check for Updates</span></div>
+<div class="ui-cards">
+<div class="ui-card inst"><div class="strip"><b>VST3 · AU · AAX</b><span>Synth</span></div><div class="body"><strong>Massive X</strong><i class=star>★</i><span class="dev">Native Instruments</span><span class="ver">v1.7.2</span><span class="pills"><em class="new">→ v2.1.0</em><em class="new">Major upgrade</em></span><span class="uses"><svg class="i" viewBox="0 0 24 24" width="13" height="13"><path d="M9 18V5.5l11-2V16"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg> Used in 8 projects</span></div></div>
+<div class="ui-card fx"><div class="strip"><b>VST3 · AU · AAX</b><span>Distortion</span></div><div class="body"><strong>Decapitator</strong><i class=star>★</i><span class="dev">Soundtoys</span><span class="ver">v5.5.5</span><span class="pills"><em class="ok">Up to date</em></span><span class="uses"><svg class="i" viewBox="0 0 24 24" width="13" height="13"><path d="M9 18V5.5l11-2V16"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg> Used in 198 projects</span></div></div>
+</div>
+</div>
         <figcaption>Abalone</figcaption>
       </figure>
       <figure>
-        <img src="/assets/screenshots/theme-fruity.jpg" alt="Plugr library in the Fruity theme" width="960" height="582" loading="lazy" />
+        <div class="frame ui ui-theme t-fruity" role="img" aria-label="Plugr library in the Fruity theme">
+<div class="bar0"><b>Plugins &amp; Apps</b><span>Projects</span><span class="btn1">Check for Updates</span></div>
+<div class="ui-cards">
+<div class="ui-card inst"><div class="strip"><b>VST3 · AU · AAX</b><span>Synth</span></div><div class="body"><strong>Massive X</strong><i class=star>★</i><span class="dev">Native Instruments</span><span class="ver">v1.7.2</span><span class="pills"><em class="new">→ v2.1.0</em><em class="new">Major upgrade</em></span><span class="uses"><svg class="i" viewBox="0 0 24 24" width="13" height="13"><path d="M9 18V5.5l11-2V16"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg> Used in 8 projects</span></div></div>
+<div class="ui-card fx"><div class="strip"><b>VST3 · AU · AAX</b><span>Distortion</span></div><div class="body"><strong>Decapitator</strong><i class=star>★</i><span class="dev">Soundtoys</span><span class="ver">v5.5.5</span><span class="pills"><em class="ok">Up to date</em></span><span class="uses"><svg class="i" viewBox="0 0 24 24" width="13" height="13"><path d="M9 18V5.5l11-2V16"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg> Used in 198 projects</span></div></div>
+</div>
+</div>
         <figcaption>Fruity</figcaption>
       </figure>
     </div>
