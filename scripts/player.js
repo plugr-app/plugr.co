@@ -60,6 +60,12 @@
     var daw = box.querySelector('.daw'), rate = box.querySelector('.rate'), gone = box.querySelector('.gone'), more = box.querySelector('.more');
     daw.addEventListener('click', function () { say(daw, quips[q++ % quips.length]); });
     cycle(rate, 'Rating', [['A', '#60d394'], ['B', '#6ec1ff'], ['C', '#ffa552'], ['D', '#c084fc'], ['F', '#f87171']], function (r) { if (r === 'F') say(rate, 'Harsh. It’s a demo song.'); });
+    // The note can be typed in. Nothing is saved or sent; a reload brings the original back.
+    var note = box.querySelector('.note textarea');
+    function fit() { note.style.height = 'auto'; note.style.height = note.scrollHeight + 'px'; }
+    note.addEventListener('input', fit);
+    new ResizeObserver(fit).observe(box);
+    if (document.fonts) document.fonts.ready.then(fit);
     var stat = box.querySelector('.stat');
     cycle(stat, 'Status', [['Finished', '#60d394'], ['Released', '#ffd400'], ['Rough Concept', '#9aa0a6'], ['In Progress', '#6ec1ff'], ['Needs Mixing', '#ffa552'], ['Needs Mastering', '#c084fc']], function (v) { if (v === 'Rough Concept') say(stat, 'Ah, “one last tweak.”'); });
     gone.addEventListener('click', function () { say(gone, 'Not on this Mac. Plugr tells you before you open the project.'); });
