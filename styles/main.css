@@ -1390,6 +1390,10 @@ main > section.deadline { background: linear-gradient(100deg, #4A1420, #2A0F1C 7
 .facts .stat { padding: 0 12px; border: 1px solid var(--on); border-radius: 99px; line-height: 24px; background: color-mix(in srgb, var(--on) 16%, transparent); }
 .note { margin-top: 12px; padding: 12px 14px; border: 1px solid var(--ul); border-radius: 10px; background: var(--u1); font-size: 15px; }
 .note small { display: block; margin-bottom: 2px; }
+label.note { display: block; cursor: text; transition: border-color .15s; }
+label.note:hover { border-color: var(--ul2); } label.note:focus-within { border-color: var(--ua); }
+.note textarea { display: block; width: 100%; padding: 0; border: 0; border-radius: 0; outline: 0; resize: none; overflow: hidden; background: none; color: inherit; font: inherit; }
+@media (pointer: coarse) { .note textarea { font-size: 16px; } } /* smaller text makes iPhones zoom in */
 .used { display: flex; padding-inline: 2px; flex-wrap: wrap; align-items: center; gap: 7px; margin-top: 14px; }
 .used small { width: 100%; }
 .used span, .used button { border: 0; color: var(--ut); padding: 3px 10px; border-radius: 99px; font-size: 13px; background: #2A2A33; }
@@ -1518,6 +1522,7 @@ main { overflow-x: clip; }
 .scene .ring .beam { animation-name: appear; }
 .scene .ring text { animation: appear .5s calc(1.1s + var(--n, 0) * 80ms) backwards; }
 .scene .disc .at, .scene .disc .name { animation: appear .5s 2.1s backwards; }
+.scene .disc.pointed .at, .scene .disc.pointed .name { animation: none; }
 .scene .legend { animation: appear .6s 1.8s backwards; }
 
 /* Charts */

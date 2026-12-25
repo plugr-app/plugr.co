@@ -351,6 +351,7 @@ var NAMES = [[39,-130,"Serum","Xfer Records"],
       if (dx) tip.style.left = 'calc(' + (n[0] + 359) / 7.18 + '% + ' + dx + 'px)';
     }
     function point(e) {
+      disc.classList.add('pointed'); // showing the label again must not replay its delayed entrance
       var r = disc.getBoundingClientRect();
       var x = (e.clientX - r.left) / r.width * 718 - 359, y = (e.clientY - r.top) / r.height * 718 - 359;
       var far = Math.hypot(x, y);
