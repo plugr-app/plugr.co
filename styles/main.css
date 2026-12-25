@@ -1307,7 +1307,7 @@ main > section.closing { background: linear-gradient(180deg, var(--plugr-surface
 
 @container (max-width: 440px) {
   .ui-cards { gap: 10px; }
-  .ui-card .strip { padding-inline: 10px; } .ui-card .strip span { display: none; } .ui-card .strip b { font-size: 12.5px; letter-spacing: 0; }
+  .ui-card .strip { flex-direction: column; gap: 0; padding: 7px 10px; }
   .ui-card .body { padding: 10px 10px 12px; }
   .ui-charts .two { grid-template-columns: 1fr; }
   .wrow { flex-direction: column; } .wheel { flex: none; width: 100%; max-width: 300px; } .mix { width: 100%; }
@@ -1318,5 +1318,5 @@ main > section.closing { background: linear-gradient(180deg, var(--plugr-surface
   .disc .lab { font-size: 13px; }
   .bar0 span:not(.btn1) { display: none; }
 }
-@container (max-width: 320px) { .ui-cards { grid-template-columns: 1fr; } .ui-card .strip span { display: inline; } }
+@container (max-width: 320px) { .ui-cards { grid-template-columns: 1fr; } .ui-card .strip { flex-direction: row; } }
 @media (max-width: 520px) { .ui { padding: 12px; } .bar0 { margin: -12px -12px 12px; padding-inline: 12px; } .ui-mgrs { grid-template-columns: 1fr 1fr; gap: 10px; } }
