@@ -1418,6 +1418,7 @@ label.note:hover { border-color: var(--ul2); } label.note:focus-within { border-
 .used small { width: 100%; }
 .used span, .used button { border: 0; color: var(--ut); padding: 3px 10px; border-radius: 99px; font-size: 13px; background: #2A2A33; }
 .used .gone { color: var(--warn-u); background: rgba(255,180,84,.14); }
+.used .gone u { margin-left: 5px; color: #fff; text-underline-offset: 2px; }
 .bounce { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 8px 12px; margin-top: 12px; padding: 12px 14px; border: 1px solid var(--ul); border-radius: 10px; background: var(--u1); }
 .bounce > div { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: baseline; }
 .bounce .time { min-width: 76px; text-align: right; font-variant-numeric: tabular-nums; }
@@ -1561,3 +1562,4 @@ main { overflow-x: clip; }
 .scene .note { animation: appear .6s 1.4s backwards; }
 .scene .used span, .scene .used button { animation: pop .4s calc(1.5s + var(--n) * 80ms) backwards; }
 .scene .used .extra { animation-delay: calc(var(--n) * 25ms - 150ms); }
+.guarantee { text-wrap: balance; }

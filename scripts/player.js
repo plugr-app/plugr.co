@@ -68,7 +68,7 @@
     if (document.fonts) document.fonts.ready.then(fit);
     var stat = box.querySelector('.stat');
     cycle(stat, 'Status', [['Finished', '#60d394'], ['Released', '#ffd400'], ['Rough Concept', '#9aa0a6'], ['In Progress', '#6ec1ff'], ['Needs Mixing', '#ffa552'], ['Needs Mastering', '#c084fc']], function (v) { if (v === 'Rough Concept') say(stat, 'Ah, “one last tweak.”'); });
-    gone.addEventListener('click', function () { say(gone, 'Not on this Mac. Plugr tells you before you open the project, and can look it up online for you.'); });
+    gone.addEventListener('click', function () { say(gone, 'Not on this Mac. In the app, clicking this opens Native Access so you can get it.'); });
     more.addEventListener('click', function () {
       box.querySelectorAll('.extra').forEach(function (x) { x.hidden = false; });
       tip.hide();
