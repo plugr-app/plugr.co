@@ -68,7 +68,7 @@
     if (document.fonts) document.fonts.ready.then(fit);
     var stat = box.querySelector('.stat');
     cycle(stat, 'Status', [['Finished', '#60d394'], ['Released', '#ffd400'], ['Rough Concept', '#9aa0a6'], ['In Progress', '#6ec1ff'], ['Needs Mixing', '#ffa552'], ['Needs Mastering', '#c084fc']], function (v) { if (v === 'Rough Concept') say(stat, 'Ah, “one last tweak.”'); });
-    gone.addEventListener('click', function () { say(gone, 'Not on this Mac. Plugr tells you before you open the project.'); });
+    gone.addEventListener('click', function () { say(gone, 'Not on this Mac. Plugr tells you before you open the project, and can look it up online for you.'); });
     more.addEventListener('click', function () {
       box.querySelectorAll('.extra').forEach(function (x) { x.hidden = false; });
       tip.hide();
@@ -141,6 +141,9 @@
       if (box.dataset.state === 'fixed') { state('', first); again.textContent = 'Check again'; } else check(false);
     });
   });
+
+  // iPhones only show hover effects on things that can be tapped.
+  document.querySelectorAll('.daw-row figure').forEach(function (f) { f.addEventListener('click', function () {}); });
 
   function clock(s) { return Math.floor(s / 60) + ':' + ('0' + Math.floor(s % 60)).slice(-2); }
   function total(row) { return row.time.textContent.split(' / ')[1]; }
