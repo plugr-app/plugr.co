@@ -85,7 +85,7 @@
       <li>Your plugin scan results: names, formats, versions, file sizes</li>
       <li>Your DAW project library: project names, plugin usage, tempo, key, notes, ratings</li>
       <li>Your tags, favorites, custom categories, hidden items, custom update sources (except what community sharing sends, below)</li>
-      <li>License Check results: which plugins’ windows say they’re activated, in trial or not activated. They stay on the Mac you ran the check on, even with iCloud sync on</li>
+      <li>License Check results: which plugins’ windows say they’re activated, in trial, or not activated. They stay on the Mac you ran the check on, even with iCloud sync on</li>
       <li>Application preferences and theme choice</li>
     </ul>
 
@@ -93,16 +93,16 @@
     <ul>
       <li><strong>Update checks:</strong> Plugr makes HTTP requests to plugin developer websites to fetch their public product or download pages. These requests contain only standard browser headers: no personal data, no identifiers.</li>
       <li><strong>App version cross-check:</strong> Plugr downloads Homebrew’s public list of Mac app versions (formulae.brew.sh) at most once a day to double-check app updates. Nothing about you or your Mac is sent.</li>
-      <li><strong>Community sharing (on by default; you can turn it off):</strong> Plugr sends the names, developers, bundle identifiers and formats of plugins it can’t check for updates yet, plus any update source you add for one, and the Plugr version you’re running. They’re collected through Google Forms so they can be reviewed and added to Plugr for everyone. No project data, tags, notes, file paths or personal details are included. To stop it, turn off <em>Help improve Plugr for everyone</em> in Help → Preferences → Community sharing.</li>
+      <li><strong>Community sharing (on by default; you can turn it off):</strong> Plugr sends the names, developers, bundle identifiers, and formats of plugins it can’t check for updates yet, plus any update source you add for one, and the Plugr version you’re running. They’re collected through Google Forms so they can be reviewed and added to Plugr for everyone. No project data, tags, notes, file paths, or personal details are included. To stop it, turn off <em>Help improve Plugr for everyone</em> in Help → Preferences → Community sharing.</li>
       <li><strong>License verification:</strong> When you activate a paid license, Plugr contacts our license server with your license key and a hashed device fingerprint. This lets us confirm your subscription is active and prevent license sharing across more devices than your tier allows.</li>
-      <li><strong>Claude connector (optional, off until you connect it):</strong> If you connect Plugr to Claude or another AI app, that app can ask Plugr about your library while Plugr is open, over a connection that only works inside your Mac. Plugr’s answers become part of your conversation, so they reach the AI provider (for Claude, Anthropic) under that provider’s privacy policy. Plugr sends nothing to us or to the provider on its own, and the connector can’t delete, move or install files.</li>
+      <li><strong>Claude connector (optional, off until you connect it):</strong> If you connect Plugr to Claude or another AI app, that app can ask Plugr about your library while Plugr is open, over a connection that only works inside your Mac. Plugr’s answers become part of your conversation, so they reach the AI provider (for Claude, Anthropic) under that provider’s privacy policy. Plugr sends nothing to us or to the provider on its own, and the connector can’t delete, move, or install files.</li>
       <li><strong>Optional bug reports:</strong> If you submit a bug report through the in-app form, the report text and any details you choose to include are sent to our support email.</li>
     </ul>
 
     <h2 id="data-site">2. What data the plugr.co website handles</h2>
     <p>
       The website is static: no user accounts, no login system, no cookies set by us. We use Umami Cloud, a
-      privacy-respecting analytics tool, to count page views and clicks on the download, checkout and sign-up buttons, and to see which pages
+      privacy-respecting analytics tool, to count page views and clicks on the download, checkout, and sign-up buttons, and to see which pages
       are most useful. Umami doesn’t use cookies, doesn’t collect personal data, and doesn’t track you across sites.
     </p>
     <p>
@@ -111,7 +111,7 @@
     </p>
     <p>
       <strong>Visualizr.</strong> The free music visualizer at plugr.co/visualizr works entirely in your browser: your
-      track, cover art and videos never leave your computer. If you enter your email to remove the watermark, we save
+      track, cover art, and videos never leave your computer. If you enter your email to remove the watermark, we save
       that email (through Google Forms) and use it only to send you Plugr news now and then. Email
       <a class="text-link" href="mailto:hello@plugr.co">hello@plugr.co</a> any time and we’ll remove it.
     </p>
@@ -170,7 +170,7 @@
       <li><strong>Zapier</strong>: passes a buyer’s email from Polar to Brevo after a purchase, so trial emails stop (sees your email address and order details)</li>
       <li><strong>Apple iCloud</strong>: only if you turn on iCloud sync (sees encrypted backups of your library data)</li>
       <li><strong>Anthropic (Claude) or another AI app</strong>: only if you connect it (sees the library details it asks Plugr for during your conversations)</li>
-      <li><strong>Google Forms</strong>: receives community sharing unless you turn it off (sees the plugin names, developers and update sources described above), and the email you give Visualizr if you choose to</li>
+      <li><strong>Google Forms</strong>: receives community sharing unless you turn it off (sees the plugin names, developers, and update sources described above), and the email you give Visualizr if you choose to</li>
     </ul>
     <p>
       We don’t use Google Analytics, Facebook Pixel, advertising trackers, or any other behavioral tracking tools.
@@ -214,7 +214,7 @@
       <div><h2 class="footer-title">Support</h2><ul><li><a href="/support/">Help center</a></li><li><a href="/support/getting-started.html">Getting started</a></li><li><a href="/support/faq.html">FAQ</a></li><li><a href="/support/troubleshooting.html">Troubleshooting</a></li><li><a href="/guides/check-plugin-updates-mac.html">Check for plugin updates</a></li><li><a href="/guides/find-missing-plugins.html">Find missing plugins</a></li><li><a href="/guides/macos-28-plugins.html">macOS 28 plugins</a></li><li><a href="/support/contact.html">Contact</a></li></ul></div>
       <div><h2 class="footer-title">Legal</h2><ul><li><a href="/legal/terms.html">Terms of Service</a></li><li><a href="/legal/privacy.html">Privacy Policy</a></li><li><a href="/legal/refund.html">Refund Policy</a></li><li><a href="/legal/eula.html">License Agreement</a></li><li><a href="/about.html">About</a></li></ul></div>
     </div>
-    <p class="footer-note">Product and company names mentioned on this site, including Ableton, Logic Pro, FL Studio and plugin developers, are trademarks of their respective owners. Plugr is not affiliated with or endorsed by them. Trouble using this site? Email <a href="mailto:hello@plugr.co">hello@plugr.co</a>.</p>
+    <p class="footer-note">Product and company names mentioned on this site, including Ableton, Logic Pro, FL Studio, and plugin developers, are trademarks of their respective owners. Plugr is not affiliated with or endorsed by them. Trouble using this site? Email <a href="mailto:hello@plugr.co">hello@plugr.co</a>.</p>
     <div class="site-footer-bottom"><span>© 2026 Plugr™. Made by a real working producer</span><span><a href="mailto:hello@plugr.co">hello@plugr.co</a></span></div>
   </div>
 </footer>

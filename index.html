@@ -36,7 +36,7 @@
   <link rel="preload" href="/assets/fonts/outfit-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/styles/plugr-tokens.css" />
   <link rel="stylesheet" href="/styles/fonts.css" />
-  <link rel="stylesheet" href="/styles/main.css?v=2" />
+  <link rel="stylesheet" href="/styles/main.css?v=3" />
 
   <!-- JSON-LD: Software Application schema. Helps Google show a rich
        snippet with price, rating, OS, etc. when the site ranks. -->
@@ -48,7 +48,7 @@
     "operatingSystem": "macOS 13.0 or later",
     "applicationCategory": "MultimediaApplication",
     "applicationSubCategory": "Audio Software",
-    "description": "A Mac app that scans, organizes, and updates your audio plugin library. Tracks DAW projects across Ableton Live, Logic Pro and FL Studio, surfaces every update manager in one place, and finds old versions to clean up.",
+    "description": "A Mac app that scans, organizes, and updates your audio plugin library. Tracks DAW projects across Ableton Live, Logic Pro, and FL Studio, surfaces every update manager in one place, and finds old versions to clean up.",
     "url": "https://plugr.co/",
     "image": "https://plugr.co/assets/brand/plugr-og-image.png",
     "downloadUrl": "https://plugr.co/download.html",
@@ -120,13 +120,11 @@
           <a class="btn btn-primary btn-lg" href="/download.html" data-download data-mobile-label="Email me the download link" data-umami-event="Download CTA" data-umami-event-spot="hero">
             <span class="label">Download free trial</span>
           </a>
-          <a class="hero-price" href="/pricing.html">$149 once</a>
           <a class="btn btn-ghost btn-lg" href="#demo" data-umami-event="Watch demo" data-umami-event-spot="hero">Watch the demo</a>
         </div>
+        <p class="hero-price">Free for 14 days, no credit card. Then <a href="/pricing.html">$7 a month, $49 a year, or $149 once</a>.</p>
         <ul class="hero-meta">
-          <li>For Mac, macOS 13 or later</li>
-          <li>14-day free trial</li>
-          <li>No credit card</li>
+          <li>For macOS 13 or later</li>
           <li>14-day money-back guarantee</li>
         </ul>
     </div>
@@ -145,7 +143,6 @@
         <li><b data-n="210">210</b><span>updates ready</span></li>
         <li><b data-n="52">52</b><span>will stop working on macOS 28</span></li>
       </ul>
-      <p>One real Checkup, on the Mac Plugr was built on.</p>
     </div>
   </div>
 </section>
@@ -154,7 +151,7 @@
 <section class="section-tight proof">
   <div class="container-narrow center">
     <p class="proof-line">
-      I built Plugr for my own studio. On my Mac it found <strong>1,491 plugins and apps</strong>.
+      I built Plugr for my own studio, and those numbers are from my Mac. It found <strong>1,491 plugins and apps</strong>.
       My <strong>392 projects</strong> use just <strong>189</strong> of them.
     </p>
     <p class="proof-by">Josh, working producer and Recording Academy member</p>
@@ -184,18 +181,39 @@
   </div>
 </section>
 
-<!-- THE FOUR PARTS: each card opens its section below -->
+<!-- THE FOUR PARTS: drawn as record covers, each opens its section below -->
 <section class="section section-tight" id="what">
   <div class="container">
-    <div class="section-header">
-      <h2>Four things Plugr takes care&nbsp;of</h2>
-      <p class="lead">A Checkup finds what needs activating or updating. The rest keeps you organized.</p>
-    </div>
-    <div class="parts">
-      <a class="part" href="#activate"><h3 class="part-activate">Activate</h3><p>Find the plugins that aren’t activated, and open each one to fix it.</p></a>
-      <a class="part" href="#update"><h3 class="part-update">Update</h3><p>See what’s out of date, where to get it, and what stops working on macOS 28.</p></a>
-      <a class="part" href="#plugins"><h3 class="part-organize">Tidy your plugins</h3><p>Tag, favorite, sort, add notes, and clear out what you don’t need.</p></a>
-      <a class="part" href="#projects"><h3 class="part-organize">Know your projects</h3><p>Play bounces, see tempo and key, and spot missing plugins.</p></a>
+    <h2 class="covers-title">The stuff you keep meaning to sort&nbsp;out</h2>
+    <div class="covers">
+      <a class="cover" href="#activate">
+        <span class="sleeve sleeve-activate">
+          <svg viewBox="0 0 240 240" aria-hidden="true"><path class="dim" stroke-width="10" d="M30 92h.01M50 92h.01M70 92h.01M90 92h.01M110 92h.01M130 92h.01M150 92h.01M170 92h.01M190 92h.01M210 92h.01M30 112h.01M50 112h.01M70 112h.01M90 112h.01M110 112h.01M130 112h.01M150 112h.01M170 112h.01M190 112h.01M210 112h.01M30 132h.01M50 132h.01M70 132h.01M90 132h.01M110 132h.01M130 132h.01M150 132h.01M170 132h.01M190 132h.01M210 132h.01M30 152h.01M50 152h.01M70 152h.01M90 152h.01M110 152h.01M130 152h.01M170 152h.01M190 152h.01M210 152h.01M30 172h.01M50 172h.01M70 172h.01M90 172h.01M110 172h.01M130 172h.01M150 172h.01M170 172h.01M190 172h.01M210 172h.01M30 192h.01M50 192h.01M70 192h.01M90 192h.01M110 192h.01M130 192h.01M150 192h.01M170 192h.01M190 192h.01M210 192h.01M30 212h.01M50 212h.01M70 212h.01M90 212h.01M110 212h.01M130 212h.01M150 212h.01M170 212h.01M190 212h.01M210 212h.01"/><path class="halo" stroke-width="34" d="M150 152h.01"/><path class="hot" stroke-width="19" d="M150 152h.01"/></svg>
+          <h3>Activate</h3>
+        </span>
+        <p>See which plugins are waiting for a login or a serial, and open them to fix it.</p>
+      </a>
+      <a class="cover" href="#update">
+        <span class="sleeve sleeve-update">
+          <svg viewBox="0 0 240 240" aria-hidden="true"><path class="dim" stroke-width="6" d="M30 92h.01M50 92h.01M70 92h.01M90 92h.01M150 92h.01M170 92h.01M190 92h.01M210 92h.01M30 112h.01M50 112h.01M70 112h.01M170 112h.01M190 112h.01M210 112h.01M30 132h.01M50 132h.01M190 132h.01M210 132h.01M30 152h.01M210 152h.01M30 172h.01M50 172h.01M70 172h.01M90 172h.01M150 172h.01M170 172h.01M190 172h.01M210 172h.01M30 192h.01M50 192h.01M70 192h.01M90 192h.01M150 192h.01M170 192h.01M190 192h.01M210 192h.01M30 212h.01M50 212h.01M70 212h.01M90 212h.01M150 212h.01M170 212h.01M190 212h.01M210 212h.01"/><g class="arrow"><path class="hot" stroke-width="14" d="M50 152h.01M70 132h.01M70 152h.01M90 112h.01M90 132h.01M90 152h.01M110 92h.01M110 112h.01M110 132h.01M110 152h.01M110 172h.01M110 192h.01M110 212h.01M130 92h.01M130 112h.01M130 132h.01M130 152h.01M130 172h.01M130 192h.01M130 212h.01M150 112h.01M150 132h.01M150 152h.01M170 132h.01M170 152h.01M190 152h.01"/></g></svg>
+          <h3>Update</h3>
+        </span>
+        <p>See what’s out of date, and where to get the new version.</p>
+      </a>
+      <a class="cover" href="#plugins">
+        <span class="sleeve sleeve-plugins">
+          <svg viewBox="0 0 240 240" aria-hidden="true"><path class="k1" stroke-width="13" d="M150 92h.01M170 92h.01M190 92h.01M210 92h.01M150 112h.01M170 112h.01M190 112h.01M210 112h.01"/><path class="k2" stroke-width="13" d="M150 132h.01M170 132h.01M190 132h.01M210 132h.01M150 152h.01M170 152h.01M190 152h.01M210 152h.01M150 172h.01M170 172h.01M190 172h.01M210 172h.01"/><path class="k3" stroke-width="13" d="M150 192h.01M170 192h.01M190 192h.01M210 192h.01M150 212h.01M170 212h.01M190 212h.01M210 212h.01"/><path class="k1" stroke-width="13" d="M57.1 108.7h.01M32.7 101.2h.01M86.2 207.5h.01M102.3 176.7h.01M71.5 172.4h.01M42 185.7h.01"/><path class="k2" stroke-width="13" d="M88.5 99h.01M31.6 152.9h.01M66.8 192.5h.01M119.7 95.8h.01M56.2 162.6h.01M29.8 172.9h.01M52.7 141.5h.01M28.4 198.4h.01"/><path class="k3" stroke-width="13" d="M77.4 135.3h.01M37.9 117.7h.01M108.4 125.9h.01M106.6 207.1h.01M35.7 135.1h.01"/></svg>
+          <h3>Tidy your plugins</h3>
+        </span>
+        <p>Tag, favorite, and sort them, and clear out old copies.</p>
+      </a>
+      <a class="cover" href="#projects">
+        <span class="sleeve sleeve-projects">
+          <svg viewBox="0 0 240 240" aria-hidden="true"><path class="hot" stroke-width="11" d="M22 152h.01M36 143h.01M36 161h.01M50 125h.01M50 143h.01M50 161h.01M50 179h.01M64 134h.01M64 152h.01M64 170h.01M78 116h.01M78 134h.01M78 152h.01M78 170h.01M78 188h.01M92 98h.01M92 116h.01M92 134h.01M92 152h.01M92 170h.01M92 188h.01M92 206h.01M106 107h.01M106 125h.01M106 143h.01M106 161h.01M106 179h.01M106 197h.01M120 125h.01M120 143h.01M120 161h.01M120 179h.01"/><path class="dim" stroke-width="11" d="M134 116h.01M134 134h.01M134 152h.01M134 170h.01M134 188h.01M148 98h.01M148 116h.01M148 134h.01M148 152h.01M148 170h.01M148 188h.01M148 206h.01M162 107h.01M162 125h.01M162 143h.01M162 161h.01M162 179h.01M162 197h.01M176 134h.01M176 152h.01M176 170h.01M190 125h.01M190 143h.01M190 161h.01M190 179h.01M204 143h.01M204 161h.01M218 152h.01"/></svg>
+          <h3>Know your projects</h3>
+        </span>
+        <p>Play bounces, see tempo and key, and spot missing plugins.</p>
+      </a>
     </div>
   </div>
 </section>
@@ -238,10 +256,10 @@
         </p>
         <ul class="checks">
           <li>A “Major upgrade” badge when an update might be paid</li>
-          <li>Native Access, Waves Central and other update managers, one click away</li>
+          <li>Native Access, Waves Central, and other update managers, one click away</li>
         </ul>
       </div>
-      <div class="visual ui " role="img" aria-label="Four plugins with updates in Plugr: Massive X, Neoverb, EchoBoy and OTT, each with its new version, and a Major upgrade badge where it’s likely paid">
+      <div class="visual ui " role="img" aria-label="Four plugins with updates in Plugr: Massive X, Neoverb, EchoBoy, and OTT, each with its new version, and a Major upgrade badge where it’s likely paid">
 <div class="ui-cards">
 <div class="ui-card inst"><div class="strip"><b>VST3 · AU · AAX</b><span>Synth</span></div><div class="body"><strong>Massive X</strong><i class=star>★</i><span class="dev">Native Instruments</span><span class="ver">v1.7.2 · 679 MB</span><span class="pills"><em class="new">→ v2.1.0</em><em class="new">Major upgrade</em></span><span class="uses"><svg class="i" viewBox="0 0 24 24" width="13" height="13"><path d="M9 18V5.5l11-2V16"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg> Used in 8 projects</span></div></div>
 <div class="ui-card fx"><div class="strip"><b>VST3 · AU · AAX</b><span>Reverb</span></div><div class="body"><strong>Neoverb</strong><i class=star>★</i><span class="dev">iZotope</span><span class="ver">v1.4.0 · 227 MB</span><span class="pills"><em class="new">→ v1.5.0</em></span><span class="uses"><svg class="i" viewBox="0 0 24 24" width="13" height="13"><path d="M9 18V5.5l11-2V16"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg> Used in 79 projects</span></div></div>
@@ -250,10 +268,23 @@
 </div>
 </div>
     </div>
-    <div class="part-note" id="macos-28">
-    <h3>Some of your plugins may stop working on macOS 28</h3>
-    <p class="lead mt-4">macOS 28 drops support for plugins that only run on Intel. Plugr shows you which ones you have, and which already have an update.</p>
-    <p class="mt-4"><a class="text-link" href="/guides/macos-28-plugins.html">Which plugins stop working on macOS 28?</a></p>
+  </div>
+</section>
+
+<!-- MACOS 28 -->
+<section class="section section-tight deadline" id="macos-28">
+  <div class="container deadline-in">
+    <div>
+      <h2>Some of your plugins may stop working on macOS&nbsp;28</h2>
+      <p class="lead">macOS 28 drops support for plugins that only run on Intel. Plugr shows you which ones you have, and which already have an update.</p>
+      <a class="btn" href="/guides/macos-28-plugins.html">Which plugins stop working?</a>
+    </div>
+    <div class="os" data-os="28">
+      <div class="os-pick" role="group" aria-label="macOS version">
+        <button type="button" data-v="27" aria-pressed="false">macOS 27</button><button type="button" data-v="28" aria-pressed="true">macOS 28</button>
+      </div>
+      <div class="os-dots" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i><i style="--i:12"></i><i style="--i:13"></i><i style="--i:14"></i><i style="--i:15"></i><i style="--i:16"></i><i style="--i:17"></i><i style="--i:18"></i><i style="--i:19"></i><i style="--i:20"></i><i style="--i:21"></i><i style="--i:22"></i><i style="--i:23"></i><i style="--i:24"></i><i style="--i:25"></i><i style="--i:26"></i><i style="--i:27"></i><i style="--i:28"></i><i style="--i:29"></i><i style="--i:30"></i><i style="--i:31"></i><i style="--i:32"></i><i style="--i:33"></i><i style="--i:34"></i><i style="--i:35"></i><i style="--i:36"></i><i style="--i:37"></i><i style="--i:38"></i><i style="--i:39"></i><i style="--i:40"></i><i style="--i:41"></i><i style="--i:42"></i><i style="--i:43"></i><i style="--i:44"></i><i style="--i:45"></i><i style="--i:46"></i><i style="--i:47"></i><i style="--i:48"></i><i style="--i:49"></i><i style="--i:50"></i><i style="--i:51"></i></div>
+      <p class="os-say" role="status"><span class="on27">The 52 Intel-only plugins on my Mac all still work.</span><span class="on28"><b>All 52 stop working.</b> Those are the Intel-only plugins on my Mac.</span></p>
     </div>
   </div>
 </section>
@@ -286,7 +317,7 @@
         <h2>Browse it as a record</h2>
         <p class="lead">Group your library by type or brand. The plugins you use most sit nearest the middle.</p>
         <ul class="checks">
-          <li>Tag, favorite, sort and add notes to any plugin</li>
+          <li>Tag, favorite, sort, and add notes to any plugin</li>
           <li>Clear out old versions and duplicate copies, and see which projects use a plugin before you remove it</li>
         </ul>
       </div>
@@ -305,10 +336,10 @@
       <div>
         <p class="part-label part-organize">Know your projects</p>
         <h2>Find the right version without opening your DAW</h2>
-        <p class="lead">Every project in one list, with its tempo, its key and the plugins it uses.</p>
+        <p class="lead">Every project in one list, with its tempo, its key, and the plugins it uses.</p>
         <ul class="checks">
           <li>Play your bounces right in the list</li>
-          <li>Tag, rate and add notes to any project, and track its status</li>
+          <li>Tag, rate, and add notes to any project, and track its status</li>
           <li>See which plugins a project is missing before you open it</li>
         </ul>
         <div class="daw-row" aria-label="Supported DAWs">
@@ -317,7 +348,7 @@
           <figure><img src="/assets/icons/daw-flstudio.png" alt="" /><figcaption>FL Studio</figcaption></figure>
         </div>
       </div>
-      <div class="visual ui ui-project" role="img" aria-label="A project in Plugr with its tempo, key, rating, status and notes, its mix and its louder master as playable waveforms, and the plugins it uses, one of which isn’t installed">
+      <div class="visual ui ui-project" role="img" aria-label="A project in Plugr with its tempo, key, rating, status, and notes, its mix and its louder master as playable waveforms, and the plugins it uses, one of which isn’t installed">
 <div class="ptop"><div><strong>Glass Horizon</strong><span class="ver">24 plugins · Ableton Live 12</span></div><span class="btn2">Open in Ableton Live</span></div>
 <div class="facts"><span><small>Tempo</small><b>124 BPM</b></span><span><small>Key</small><b>F minor</b></span><span><small>Rating</small><b class="rate">A</b></span><span><small>Status</small><b class="stat">Finished</b></span></div>
 <div class="bounce"><div><strong>Glass Horizon Master.wav</strong><span class="ver">58.7 MB</span></div><span class="play"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M7 5h4v14H7zM13.5 5h4v14h-4z" fill="currentColor"/></svg></span><svg class="wave" viewBox="0 0 544 88" preserveAspectRatio="none"><path d="M2.5 21v45M9.5 27v35M16.5 24v40M23.5 25v39M30.5 18v52M37.5 22v44M44.5 22v45M51.5 25v39M58.5 15v58M65.5 10v68M72.5 21v47M79.5 10v69M86.5 14v60M93.5 6v76M100.5 12v64M107.5 5v78M114.5 8v73M121.5 5v77M128.5 4v79M135.5 4v79M142.5 6v76M149.5 5v78M156.5 6v76M163.5 5v79M170.5 5v77M177.5 4v80M184.5 4v80M191.5 5v78M198.5 4v80M205.5 5v77" stroke="#D9D4FF" stroke-width="4.6"/><path d="M212.5 6v76M219.5 5v78M226.5 6v76M233.5 6v77M240.5 5v78M247.5 28v33M254.5 31v26M261.5 32v24M268.5 26v36M275.5 23v42M282.5 26v36M289.5 24v41M296.5 22v44M303.5 18v51M310.5 21v46M317.5 11v66M324.5 9v70M331.5 10v67M338.5 5v78M345.5 4v80M352.5 5v78M359.5 5v78M366.5 5v79M373.5 6v77M380.5 5v77M387.5 4v80M394.5 5v78M401.5 5v78M408.5 6v76M415.5 5v78M422.5 5v78M429.5 6v76M436.5 5v78M443.5 5v79M450.5 6v76M457.5 5v79M464.5 5v78M471.5 5v79M478.5 5v77M485.5 5v79M492.5 5v79M499.5 6v76M506.5 14v60M513.5 15v59M520.5 19v50M527.5 21v46M534.5 27v35M541.5 32v24" stroke="currentColor" stroke-width="4.6"/></svg><span class="ver time">1:24 / 3:42</span></div>
@@ -336,32 +367,49 @@
       <div>
         <h2>Ask Claude or ChatGPT about your studio</h2>
         <p class="lead">Connect Plugr from its preferences in one click, then just ask.</p>
-        <ul class="checks asks">
-          <li>“Which of my plugins have free updates?”</li>
-          <li>“What reverb do I actually use the most?”</li>
-        </ul>
+        <div class="asks" role="group" aria-label="Example questions">
+          <button type="button" aria-pressed="true" data-umami-event="Ask example">Which plugins do my projects use that I don’t have anymore?</button>
+          <button type="button" aria-pressed="false" data-umami-event="Ask example">Which of my updates should I get first?</button>
+          <button type="button" aria-pressed="false" data-umami-event="Ask example">What reverb do I actually use the most?</button>
+        </div>
       </div>
-      <div class="visual claude-chat" aria-label="Example conversation with an AI app about a Plugr library">
-        <div class="msg you">Which plugins do my projects use that I don’t have anymore?</div>
-        <div class="tool">plugr · missing_plugins</div>
-        <div class="msg claude">Three stand out: <strong>SC BitCrusher</strong> (245 projects), <strong>CamelCrusher</strong> (195) and <strong>Arcade</strong> (21). SC BitCrusher and Arcade are both in projects from this year, so I’d reinstall those first.</div>
+      <div class="visual claude-chat" role="group" aria-label="Example conversation with an AI app about a Plugr library">
+        <div class="talk on">
+          <div class="msg you">Which plugins do my projects use that I don’t have anymore?</div>
+          <div class="tool">plugr · missing_plugins</div>
+          <div class="msg claude">Three stand out: <strong>SC BitCrusher</strong> (245 projects), <strong>CamelCrusher</strong> (195), and <strong>Arcade</strong> (21). SC BitCrusher and Arcade are both in projects from this year, so I’d reinstall those first.</div>
+        </div>
+        <div class="talk">
+          <div class="msg you">Which of my updates should I get first?</div>
+          <div class="tool">plugr · list_updates</div>
+          <div class="msg claude">Start with the ones you use most: <strong>OTT</strong> 1.3.7 (183 projects), <strong>EchoBoy</strong> 5.5.5 (142), and <strong>Neoverb</strong> 1.5.0 (79). Massive X 2.1.0 is a major upgrade, so check whether it’s paid before you click.</div>
+        </div>
+        <div class="talk">
+          <div class="msg you">What reverb do I actually use the most?</div>
+          <div class="tool">plugr · usage_by_type</div>
+          <div class="msg claude"><strong>ValhallaVintageVerb</strong>. It’s in 264 of your 392 projects. You also have <strong>Neoverb</strong> in 79, and that one has an update waiting.</div>
+        </div>
         <div class="caption">An example, with real numbers from my library</div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- MORE -->
+<!-- MORE: a patch bay. /scripts/home.js draws the cable to the row you point at. -->
 <section class="section">
   <div class="container">
     <h2 class="list-title">Get plugged in</h2>
-    <dl class="more-list">
-      <div><dt>Producer tools</dt><dd>Tap tempo, BPM to delay, pitch shift to tempo, note to frequency, dB to gain, and a Camelot wheel.</dd></div>
-      <div><dt>One card per plugin</dt><dd>VST3, VST2, AU, AAX and CLAP together. Tag or categorize it once and every format follows. Or, switch views to see each format type separately.</dd></div>
-      <div><dt>Open a plugin without your DAW</dt><dd>Audio Units and VST3s open in their own window. Good for activating something or trying a sound.</dd></div>
-      <div><dt>iCloud sync and backup</dt><dd>Keep tags, favorites, projects, and update sources in sync between your Macs, or save your whole setup as one file.</dd></div>
-      <div><dt>A little something extra</dt><dd>Click the Plugr logo five times in the app. That’s all we’re telling you.</dd></div>
-    </dl>
+    <div class="bay">
+      <img class="bay-out" src="/assets/brand/plugr-icon.svg" alt="" width="104" height="104" loading="lazy" />
+      <dl>
+        <div class="patch"><span class="jack" aria-hidden="true"></span><dt>Producer tools</dt><dd>Tap tempo, BPM to delay, pitch shift to tempo, note to frequency, dB to gain, and a Camelot wheel.</dd></div>
+        <div class="patch"><span class="jack" aria-hidden="true"></span><dt>One card per plugin</dt><dd>VST3, VST2, AU, AAX, and CLAP together. Tag or categorize it once and every format follows. Or, switch views to see each format type separately.</dd></div>
+        <div class="patch"><span class="jack" aria-hidden="true"></span><dt>Open a plugin without your DAW</dt><dd>Audio Units and VST3s open in their own window. Good for activating something or trying a sound.</dd></div>
+        <div class="patch"><span class="jack" aria-hidden="true"></span><dt>iCloud sync and backup</dt><dd>Keep tags, favorites, projects, and update sources in sync between your Macs, or save your whole setup as one file.</dd></div>
+        <div class="patch"><span class="jack" aria-hidden="true"></span><dt>A little something extra</dt><dd>Click the Plugr logo five times in the app. That’s all we’re telling you.</dd></div>
+      </dl>
+      <svg class="cable" aria-hidden="true"></svg>
+    </div>
     <p class="mt-4"><a class="text-link" href="/features.html">See every feature</a></p>
   </div>
 </section>
@@ -429,7 +477,7 @@
       <details>
         <summary>Will Plugr make permanent changes to my computer?</summary>
         <div class="answer">
-          <p>Only when you tell it to. “Move to Trash” asks first and sends files to your macOS Trash, so you can get them back. Tags, favorites and categories live in Plugr and never touch your plugin files.</p>
+          <p>Only when you tell it to. “Move to Trash” asks first and sends files to your macOS Trash, so you can get them back. Tags, favorites, and categories live in Plugr and never touch your plugin files.</p>
         </div>
       </details>
 
@@ -443,7 +491,7 @@
       <details>
         <summary>Does Plugr send my data anywhere?</summary>
         <div class="answer">
-          <p>Your library, projects, tags and notes stay on your Mac, and Plugr never uploads your library. It goes online to check developer websites for updates and to verify your license. Unless you turn community sharing off, it also shares the names, developers and update sources of plugins it can’t check yet, so they can be added for everyone. It never shares your projects, tags, notes or files. If you turn on iCloud sync, your data moves between your own Macs through Apple’s iCloud, not our servers. Details are in the <a class="text-link" href="/legal/privacy.html">privacy policy</a>.</p>
+          <p>Your library, projects, tags, and notes stay on your Mac, and Plugr never uploads your library. It goes online to check developer websites for updates and to verify your license. Unless you turn community sharing off, it also shares the names, developers, and update sources of plugins it can’t check yet, so they can be added for everyone. It never shares your projects, tags, notes, or files. If you turn on iCloud sync, your data moves between your own Macs through Apple’s iCloud, not our servers. Details are in the <a class="text-link" href="/legal/privacy.html">privacy policy</a>.</p>
         </div>
       </details>
     </div>
@@ -512,7 +560,7 @@
       </div>
     </div>
 
-    <p class="footer-note">Product and company names mentioned on this site, including Ableton, Logic Pro, FL Studio and plugin developers, are trademarks of their respective owners. Plugr is not affiliated with or endorsed by them. Trouble using this site? Email <a href="mailto:hello@plugr.co">hello@plugr.co</a>.</p>
+    <p class="footer-note">Product and company names mentioned on this site, including Ableton, Logic Pro, FL Studio, and plugin developers, are trademarks of their respective owners. Plugr is not affiliated with or endorsed by them. Trouble using this site? Email <a href="mailto:hello@plugr.co">hello@plugr.co</a>.</p>
     <div class="site-footer-bottom">
       <span>© 2026 Plugr™. Made by a real working producer</span>
       <span><a href="mailto:hello@plugr.co">hello@plugr.co</a></span>
@@ -541,6 +589,7 @@
 </script>
 
 <script defer src="/scripts/record.js"></script>
+<script defer src="/scripts/home.js"></script>
 <script defer src="/scripts/site.js"></script>
 </body>
 </html>

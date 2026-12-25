@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Visualizr: free music visualizer by Plugr</title>
-<meta name="description" content="Turn your track into a music video in your browser. Five audio-reactive styles, your cover art, Reels/TikTok/YouTube formats and full-length MP4 export. Free, and your audio never leaves your computer.">
+<meta name="description" content="Turn your track into a music video in your browser. Five audio-reactive styles, your cover art, Reels/TikTok/YouTube formats, and full-length MP4 export. Free, and your audio never leaves your computer.">
 <link rel="canonical" href="https://plugr.co/visualizr/">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" type="image/svg+xml" href="/assets/brand/favicon.svg">
@@ -151,7 +151,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
         <span class="lbl">or drop an audio file anywhere</span>
       </div>
       <input type="file" id="file" aria-label="Choose an audio file" accept="audio/*,.mp3,.wav,.aif,.aiff,.m4a,.flac,.ogg" class="sr">
-      <p class="note">MP3, WAV, AIFF, M4A or FLAC. Everything happens in your browser, so nothing is uploaded.</p>
+      <p class="note">MP3, WAV, AIFF, M4A, or FLAC. Everything happens in your browser, so nothing is uploaded.</p>
     </section>
 
     <section class="sec">
@@ -205,14 +205,14 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
         <video id="outVideo" controls playsinline></video>
         <div class="row" style="margin-top:10px"><button class="btn primary" id="saveBtn" style="flex:1">Save video</button></div>
         <div class="stat" id="saveStat"></div>
-        <p class="note">Made by producers for producers. <a href="https://plugr.co" style="color:var(--ink)">Plugr</a> keeps every plugin, update and project on your Mac in one place. Free for 14 days.</p>
+        <p class="note">Made by producers for producers. <a href="https://plugr.co" style="color:var(--ink)">Plugr</a> keeps every plugin, update, and project on your Mac in one place. Free for 14 days.</p>
       </div>
       <div class="wm" id="wm"></div>
     </section>
   </div>
 
   <footer class="foot">
-    <span>Visualizr is free from <a href="https://plugr.co">Plugr</a>, the Mac app that keeps every plugin, update and project in one place.</span>
+    <span>Visualizr is free from <a href="https://plugr.co">Plugr</a>, the Mac app that keeps every plugin, update, and project in one place.</span>
     <span>Space plays and pauses.</span>
   </footer>
 </main>
@@ -870,7 +870,7 @@ async function loadFile(file) {
     const buf = await ac().decodeAudioData(await file.arrayBuffer());
     const base = file.name.replace(/\.[^.]+$/, ''), parts = base.split(/\s+[-–]\s+/);
     await useBuffer(buf, file.name, parts.length > 1 ? parts.slice(1).join(' - ') : base, parts.length > 1 ? parts[0] : S.artist);
-  } catch (er) { $('#busy').hidden = true; alertLine('That file couldn\'t be read. Try an MP3, WAV, AIFF or M4A.'); }
+  } catch (er) { $('#busy').hidden = true; alertLine('That file couldn\'t be read. Try an MP3, WAV, AIFF, or M4A.'); }
 }
 
 // ---------- export ----------
