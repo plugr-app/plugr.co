@@ -7,7 +7,7 @@
     if (calm.matches || !window.IntersectionObserver) return;
     new IntersectionObserver(function (seen, io) {
       if (seen.some(function (e) { return e.isIntersecting; })) { io.disconnect(); fn(); }
-    }, { threshold: 0.6 }).observe(el);
+    }, { threshold: 0.5 }).observe(el);
   }
   function press(buttons, on) {
     buttons.forEach(function (b) { b.setAttribute('aria-pressed', b === on ? 'true' : 'false'); });
@@ -90,6 +90,7 @@
     r.addEventListener('pointerenter', function () { plugIn(i); });
     r.addEventListener('click', function () { plugIn(i); });
   });
-  plugIn(0);
+  plugIn(calm.matches ? 0 : rows.length - 1);
+  onceSeen(bay, function () { if (live === rows.length - 1) plugIn(0); });   // swings up to the first jack
   new ResizeObserver(function () { y = goal(); draw(); }).observe(bay);
 })();

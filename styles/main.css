@@ -1177,6 +1177,7 @@ main > section.closing { background: linear-gradient(180deg, var(--plugr-surface
 /* Record covers: plain color, dots, and a disc that slides out when you point at one */
 .covers-title { margin-bottom: 64px; }
 .covers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.cover { display: block; }
 .cover p { margin-top: 16px; font-size: 15px; line-height: 1.55; }
 .sleeve { position: relative; z-index: 0; display: block; aspect-ratio: 1; }
 .sleeve::before { content: ''; position: absolute; z-index: -1; inset: 0 5%; aspect-ratio: 1; border-radius: 50%; background: repeating-radial-gradient(circle, rgba(255,255,255,.05) 0 1px, transparent 1px 5px), conic-gradient(from 30deg, #2A2838, #77729C 7%, #2A2838 15%, #23212F 40%, #77729C 56%, #2A2838 65%, #23212F 90%, #2A2838); box-shadow: 0 0 0 1px rgba(255,255,255,.22); transform: translateY(-13%); transition: transform .5s cubic-bezier(.2,.8,.2,1); }
@@ -1393,3 +1394,55 @@ main > section.deadline { background: linear-gradient(100deg, #4A1420, #2A0F1C 7
 }
 @container (max-width: 320px) { .ui-cards { grid-template-columns: 1fr; } .ui-card .strip { flex-direction: row; } }
 @media (max-width: 520px) { .ui { padding: 12px; } .bar0 { margin: -12px -12px 12px; padding-inline: 12px; } .ui-mgrs { grid-template-columns: 1fr; gap: 8px; } }
+
+/* 16. SCENES ------------------------------------------------------------ */
+/* Each app picture plays once as it scrolls into view. scripts/scenes.js adds
+   .scene (never with reduced motion) and holds it on the first frame with .wait. */
+@property --sweep { syntax: '<angle>'; inherits: false; initial-value: 360deg; }
+.scene.wait, .scene.wait *, .scene.wait *::before, .scene.wait *::after { animation-play-state: paused !important; }
+.scene { --ease: cubic-bezier(.2,.8,.2,1); }
+@keyframes rise { from { opacity: 0; transform: translateY(26px); } }
+@keyframes pop { from { opacity: 0; transform: scale(.7); } 60% { opacity: 1; transform: scale(1.08); } }
+@keyframes grow-x { from { transform: scaleX(0); } }
+@keyframes grow-y { from { transform: scaleY(0); } }
+@keyframes wipe { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+@keyframes appear { from { opacity: 0; } }
+
+/* Record covers: the sleeve lands, then the disc slides out */
+.scene.cover { animation: rise .7s calc(var(--n) * 110ms) var(--ease) backwards; }
+.scene .sleeve::before { animation: slide-out .8s calc(.45s + var(--n) * 110ms) var(--ease) backwards; }
+@keyframes slide-out { from { transform: translateY(4%) rotate(-60deg); } }
+
+/* Activate: zoom from the whole record to one dot, then open its plugin */
+.scene .zoom .disc { transform-origin: 68.31% 45.16%; animation: zoom-in 1.5s cubic-bezier(.6,0,.2,1) backwards; }
+@keyframes zoom-in { from { transform: scale(.36) rotate(-40deg); } }
+.scene .aim { animation: lock .5s 1.35s var(--ease) backwards; }
+@keyframes lock { from { opacity: 0; transform: scale(2.6); } }
+.scene .aim::after { transform-origin: top; animation: grow-y .3s 1.8s ease-out backwards; }
+.scene .found { animation: rise .6s 1.95s var(--ease) backwards; }
+
+/* Records: the disc turns while the dots are swept in, then the rim lights up */
+.scene .disc.lib img { animation: turn-in 1.9s cubic-bezier(.3,.6,.2,1) backwards; -webkit-mask: conic-gradient(#000 var(--sweep), transparent calc(var(--sweep) + .5deg)); mask: conic-gradient(#000 var(--sweep), transparent calc(var(--sweep) + .5deg)); }
+@keyframes turn-in { from { --sweep: 0deg; transform: rotate(-150deg); } to { --sweep: 360deg; } }
+.scene .ring path:not(.t) { animation: draw .5s calc(.9s + var(--n, 0) * 80ms) ease-out backwards; }
+@keyframes draw { from { opacity: 0; stroke-dasharray: 0 1; } to { stroke-dasharray: 1 0; } }
+.scene .ring .beam { animation-name: appear; }
+.scene .ring text { animation: appear .5s calc(1.1s + var(--n, 0) * 80ms) backwards; }
+.scene .legend { animation: appear .6s 1.8s backwards; }
+
+/* Charts */
+.scene.chart { animation: rise .6s var(--ease) backwards; }
+.scene .dotn { animation: wipe .7s .35s steps(17) backwards; }
+.scene .bar i { transform-origin: left; animation: grow-x .9s calc(.35s + var(--n) * 140ms) var(--ease) backwards; }
+.scene .cols i { transform-origin: bottom; animation: grow-y .7s calc(.35s + var(--n) * 40ms) var(--ease) backwards; }
+
+/* Plugin cards, lists, and update managers */
+.scene .ui-card, .scene .mgr { animation: rise .6s calc(var(--n) * 110ms) var(--ease) backwards; }
+.scene.ui .new, .scene.ui .ok, .scene.ui .dim { animation: pop .45s calc(.65s + var(--n, 0) * 110ms) backwards; }
+.scene.ui-list li { animation: appear .5s calc(var(--n) * 130ms) backwards; }
+
+/* One project: both bounces draw themselves, then its plugins drop in */
+.scene .facts > span { animation: rise .5s calc(var(--n) * 90ms) var(--ease) backwards; }
+.scene .wave { animation: wipe 1.5s calc(.35s + var(--n) * 350ms) cubic-bezier(.4,.1,.3,1) backwards; }
+.scene .note { animation: appear .6s 1.4s backwards; }
+.scene .used span { animation: pop .4s calc(1.5s + var(--n) * 80ms) backwards; }
