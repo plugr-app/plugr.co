@@ -555,10 +555,20 @@ section[style*="--bg-1"] {
   background: var(--bg-1);
   border: 1px solid var(--line);
 }
-.daw-row img {
-  width: 44px;
-  height: 44px;
-  object-fit: contain;
+.daw-row .art { position: relative; display: block; width: 44px; height: 44px; border: 1px solid var(--line-2); border-radius: 14px; background: var(--bg-1); box-shadow: var(--shadow-md); }
+.daw-row .art img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; border: 0; border-radius: 13px; background: none; box-shadow: none; }
+/* Ableton: one copy shows the upright lines, the other the flat ones, and they slide together into a grid */
+.art.ableton img { clip-path: inset(0 50% 0 0); transition: transform .45s cubic-bezier(.3,1.4,.5,1); }
+.art.ableton img + img { clip-path: inset(0 0 0 50%); }
+/* Logic: a second copy, cut to the disc, spins on top. It stops where it is, like a record */
+.art.logic img + img { clip-path: circle(37.2% at 50% 48.9%); transform-origin: 50% 48.9%; animation: disc-spin 1.4s linear infinite paused; }
+@keyframes disc-spin { to { transform: rotate(360deg); } }
+@keyframes fruit { 0%, 100% { transform: none; } 14% { transform: translateY(4px) scale(1.18, .8); } 42% { transform: translateY(-20px) rotate(200deg); } 66% { transform: rotate(360deg); } 74% { transform: translateY(3px) rotate(360deg) scale(1.14, .85); } 86% { transform: translateY(-5px) rotate(360deg); } 99.9% { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: no-preference) {
+  .daw-row figure:hover .ableton img { transform: translateX(21%); }
+  .daw-row figure:hover .ableton img + img { transform: translateX(-20.5%); }
+  .daw-row figure:hover .logic img + img { animation-play-state: running; }
+  .daw-row figure:hover .flstudio img { animation: fruit 1s cubic-bezier(.4,0,.4,1); }
 }
 .daw-row figcaption {
   font-size: 13px;
