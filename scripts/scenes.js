@@ -19,7 +19,7 @@
   number('.ring', 'path:not(.t):not(.beam)');
   number('.ring', 'text');
   number('.facts', 'span');
-  number('.ui-project', '.wave');
+  number('.ui-project', '.waves');
   number('.used', 'span');
   document.querySelectorAll('.ring path:not(.t):not(.beam)').forEach(function (p) { p.setAttribute('pathLength', 1); });
 
