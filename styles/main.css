@@ -847,7 +847,9 @@ section[style*="--bg-1"] {
 .help-card p { font-size: 14px; color: var(--muted); }
 
 /* Real numbers under the home hero: everything installed as dots, the used ones lit */
-.proof h2 { font-size: clamp(2.1rem, 5vw, 3.9rem); line-height: 1.05; margin-bottom: 40px; }
+.proof-in { display: grid; gap: 28px; align-items: center; }
+@media (min-width: 880px) { .proof-in { grid-template-columns: 5fr 7fr; gap: 56px; } }
+.proof h2 { font-size: clamp(1.75rem, 2.9vw, 2.35rem); line-height: 1.12; margin-bottom: 14px; }
 .proof h2 span { display: block; text-wrap: balance; }
 .proof h2 .all { color: var(--muted); }
 .owned { display: grid; }
@@ -857,9 +859,7 @@ section[style*="--bg-1"] {
 .owned .tall.lit { clip-path: inset(0 0 87.5% 0); }
 .owned .tall { display: none; }
 @media (max-width: 700px) { .owned .wide { display: none; } .owned .tall { display: block; } }
-.proof-foot { display: grid; gap: 20px 72px; margin-top: 32px; }
-@media (min-width: 880px) { .proof-foot { grid-template-columns: 1fr 1fr; } }
-.proof-by { margin: 0; font-size: 15px; color: var(--muted); }
+.proof-by { margin-top: 10px; font-size: 14px; color: var(--muted); }
 .proof-by strong { color: var(--text); font-weight: 600; }
 
 /* Hero meta as a plain list with dot separators */
@@ -1160,7 +1160,7 @@ main > section.closing { background: linear-gradient(180deg, var(--plugr-surface
 .hero-found b { display: block; color: #A99BFF; font: 600 clamp(2.1rem, 3.6vw, 3.2rem)/1 var(--font-heading); letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
 .hero-found .fix b { color: #FFB454; }
 .hero-found span { display: block; margin-top: 8px; font-size: 15px; color: var(--text-2); }
-.hero-play + .proof { padding-top: 48px; }
+.hero-play + .proof { padding-block: 44px; }
 @media (max-width: 820px) {
   .hero-play-stage { display: block; min-height: 0; }
   .hero-play-stage::before { left: -30%; width: 160vw; top: 70%; }
