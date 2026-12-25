@@ -20,7 +20,7 @@
   number('.ring', 'text');
   number('.facts', 'span');
   number('.ui-project', '.waves');
-  number('.used', 'span');
+  number('.used', 'span, button');
   document.querySelectorAll('.ring path:not(.t):not(.beam)').forEach(function (p) { p.setAttribute('pathLength', 1); });
 
   function countUp(b) {
