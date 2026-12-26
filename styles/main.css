@@ -873,7 +873,7 @@ section[style*="--bg-1"] {
 .proof-by blockquote { margin: 0; padding: 0; border: 0; font-family: var(--font-heading); font-size: 1.5rem; font-weight: 500; line-height: 1.2; color: var(--text); text-wrap: balance; }
 .proof-by figcaption { padding-left: 14px; border-left: 2px solid var(--accent); font-size: 14px; line-height: 1.45; color: var(--muted); text-wrap: balance; }
 .proof-by strong { display: block; color: var(--text); font-weight: 600; font-size: 15px; }
-@media (min-width: 560px) { .proof-by { grid-template-columns: auto 1fr; gap: 28px; } .proof-by blockquote { max-width: 8em; } }
+@media (min-width: 560px) { .proof-by { grid-template-columns: auto 1fr; gap: 28px; } .proof-by blockquote { max-width: 12em; } }
 
 /* Hero meta as a plain list with dot separators */
 ul.hero-meta { list-style: none; }
