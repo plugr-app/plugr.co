@@ -1209,7 +1209,13 @@ main > section.closing { background: linear-gradient(180deg, var(--plugr-surface
 .covers-title { margin-bottom: 64px; }
 .covers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
 .cover { display: block; }
-.cover p { margin-top: 16px; font-size: 15px; line-height: 1.55; }
+/* Captions as a track list, numbered like side A of a record */
+.tracks { list-style: none; counter-reset: track; margin: 14px 0 0; padding: 0; color: var(--text); font-size: 15px; line-height: 1.35; --hue: #F5B865; }
+.tracks li { counter-increment: track; display: flex; gap: 14px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.tracks li:last-child { border: 0; }
+.tracks li::before { content: 'A' counter(track); flex: none; width: 1.5em; color: var(--hue); font-weight: 600; font-variant-numeric: tabular-nums; }
+.sleeve-update + .tracks { --hue: #A79BF7; } .sleeve-plugins + .tracks { --hue: #E8E4FA; } .sleeve-projects + .tracks { --hue: #7FB2E8; }
+@media (max-width: 480px) { .tracks { font-size: 14px; } .tracks li { gap: 8px; } }
 .sleeve { position: relative; z-index: 0; display: block; aspect-ratio: 1; }
 .sleeve::before { content: ''; position: absolute; z-index: -1; inset: 0 5%; aspect-ratio: 1; border-radius: 50%; background: repeating-radial-gradient(circle, rgba(255,255,255,.05) 0 1px, transparent 1px 5px), conic-gradient(from 30deg, #2A2838, #77729C 7%, #2A2838 15%, #23212F 40%, #77729C 56%, #2A2838 65%, #23212F 90%, #2A2838); box-shadow: 0 0 0 1px rgba(255,255,255,.22); transform: translateY(-13%); transition: transform .5s cubic-bezier(.2,.8,.2,1); }
 .cover:hover .sleeve::before, .cover:focus-visible .sleeve::before { transform: translateY(-26%) rotate(70deg); }
