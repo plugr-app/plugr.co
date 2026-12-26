@@ -1158,11 +1158,14 @@ main > section.closing { background: linear-gradient(180deg, var(--plugr-surface
 .hero-play-stage::before { content: ''; position: absolute; width: 90vw; aspect-ratio: 1; left: 32%; top: 50%; translate: 0 -50%; background: var(--plugr-glow); pointer-events: none; }
 .hero-play-copy { position: relative; z-index: 2; max-width: min(560px, 43vw); padding-block: 56px; }
 .hero-play h1 { font-size: clamp(2.35rem, 4.3vw, 3.7rem); margin-bottom: 20px; text-wrap: balance; }
-.hero-price { margin-top: 20px; font-size: 15px; }
-.hero-price small { display: block; margin-top: 4px; font-size: 13px; }
-.hero-price a { color: var(--text); font-weight: 500; text-decoration: underline; text-decoration-color: var(--line-2); text-underline-offset: 4px; }
-.hero-price a:hover { text-decoration-color: currentColor; }
-.hero-price + .hero-meta { margin-top: 8px; }
+.hero-price { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; margin-top: 28px; font-size: 16px; line-height: 1.35; }
+.hero-price b, .hero-price small { display: block; }
+.hero-price b { color: var(--text); font-weight: 600; font-variant-numeric: tabular-nums; }
+.hero-price small { font-size: 13px; color: var(--muted); }
+.hero-price .free { padding-right: 24px; border-right: 1px solid var(--line-2); }
+.hero-price a { display: flex; gap: 24px; color: inherit; }
+@media (max-width: 375px) { .hero-price .free { width: 100%; border: 0; } }
+.hero-price a:hover b { text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 4px; }
 .hero-play .lead { margin-bottom: 28px; }
 .record { position: absolute; width: min(980px, 70vw); aspect-ratio: 1; left: 45.5%; top: 50%; translate: 0 -50%; container-type: inline-size; }
 .record canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
