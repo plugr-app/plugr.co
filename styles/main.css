@@ -1073,6 +1073,16 @@ ul.hero-meta { gap: 6px 22px; }
 @keyframes fade { from { opacity: 0; } }
 @keyframes look { from { background: #FFB454; } to { background: #FFB454; opacity: .25; } }
 
+.ask-more { margin-top: 24px; font-size: 16px; }
+.ask-more strong { color: var(--text); }
+.fine { margin-top: 12px; font-size: 13px; line-height: 1.5; color: var(--muted); }
+.claude-chat .todo { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 8px; }
+.claude-chat .todo li { position: relative; padding-left: 26px; color: var(--text-2); }
+.claude-chat .todo li::before { content: ''; position: absolute; left: 0; top: .28em; width: 14px; height: 14px; border: 2px solid var(--muted); border-radius: 50%; }
+.claude-chat .todo .done::before { content: '✓'; border: 0; color: var(--good); font-weight: 700; line-height: 1; }
+.claude-chat .todo .now::before { border-color: var(--accent); border-right-color: transparent; }
+@media (prefers-reduced-motion: no-preference) { .claude-chat .todo .now::before { animation: disc-spin 1.1s linear infinite; } }
+
 /* Screen-reader-only label */
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
