@@ -36,7 +36,7 @@
   <link rel="preload" href="/assets/fonts/outfit-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/styles/plugr-tokens.css" />
   <link rel="stylesheet" href="/styles/fonts.css" />
-  <link rel="stylesheet" href="/styles/main.css?v=6" />
+  <link rel="stylesheet" href="/styles/main.css?v=7" />
 
   <!-- JSON-LD: Software Application schema. Helps Google show a rich
        snippet with price, rating, OS, etc. when the site ranks. -->
@@ -383,7 +383,10 @@
           <button type="button" aria-pressed="true" data-umami-event="Ask example">Which plugins do my projects use that I don’t have anymore?</button>
           <button type="button" aria-pressed="false" data-umami-event="Ask example">Which of my updates should I get first?</button>
           <button type="button" aria-pressed="false" data-umami-event="Ask example">What reverb do I actually use the most?</button>
+          <button type="button" aria-pressed="false" data-umami-event="Ask example">Update my plugins.</button>
         </div>
+        <p class="ask-more"><strong>Tell Claude to update your plugins.</strong> Plugr knows what’s out of date and where to get it. Claude opens the update apps and clicks through the installers.</p>
+        <p class="fine">Needs Plugr, the Claude desktop app, and a paid Claude plan with computer use on. You may need to sign in or approve some installs.</p>
       </div>
       <div class="visual claude-chat" role="group" aria-label="Example conversation with an AI app about a Plugr library">
         <div class="talk on">
@@ -400,6 +403,11 @@
           <div class="msg you">What reverb do I actually use the most?</div>
           <div class="tool">plugr · usage_by_type</div>
           <div class="msg claude"><strong>ValhallaVintageVerb</strong>. It’s in 264 of your 392 projects. You also have <strong>Neoverb</strong> in 79, and that one has an update waiting.</div>
+        </div>
+        <div class="talk">
+          <div class="msg you">Update my plugins.</div>
+          <div class="tool">plugr · list_updates</div>
+          <div class="msg claude">On it. I’ll open <strong>Native Access</strong> first and get Neutron 5 and Neoverb, then move on to <strong>Softube Central</strong>. After that, I’ll work through the direct downloads.</div>
         </div>
         <div class="caption">An example, with real numbers from my library</div>
       </div>
