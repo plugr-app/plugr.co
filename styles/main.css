@@ -1136,14 +1136,15 @@ main > section.closing { background: linear-gradient(180deg, var(--plugr-surface
 
 /* Guide pages */
 .guide .lead { max-width: none; padding: 20px 22px; border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 14px; background: var(--bg-1); color: var(--text); }
-.guide ol { list-style: none; margin-left: 0; counter-reset: step; }
-.guide ol li, .guide ul li { border: 1px solid var(--line); border-radius: 14px; background: var(--bg-1); margin-bottom: 10px; }
-.guide ol li { counter-increment: step; position: relative; padding: 14px 18px 14px 62px; }
-.guide ol li::before { content: counter(step); position: absolute; left: 16px; top: 14px; width: 30px; height: 30px; border-radius: 50%; background: var(--plugr-button); color: var(--plugr-button-text); font: 600 15px/30px var(--plugr-font-heading); text-align: center; }
-.guide ul { list-style: none; margin-left: 0; }
-.guide ul li { padding: 14px 18px; }
+.guide > ol { list-style: none; margin-left: 0; counter-reset: step; }
+.guide > ol > li, .guide > ul > li { border: 1px solid var(--line); border-radius: 14px; background: var(--bg-1); margin-bottom: 10px; }
+.guide > ol > li { counter-increment: step; position: relative; padding: 14px 18px 14px 62px; }
+.guide > ol > li::before { content: counter(step); position: absolute; left: 16px; top: 14px; width: 30px; height: 30px; border-radius: 50%; background: var(--plugr-button); color: var(--plugr-button-text); font: 600 15px/30px var(--plugr-font-heading); text-align: center; }
+.guide > ul { list-style: none; margin-left: 0; }
+.guide > ul > li { padding: 14px 18px; }
 .guide pre { background: var(--plugr-bg); }
 .guide pre code { background: none; padding: 0; }
+.guide .ui-list ul { margin: 0; }
 .guide .panel { margin-top: 48px; padding: 28px; border: 1px solid var(--line-2); border-radius: 20px; background: var(--plugr-glow), var(--bg-1); }
 .guide .panel h2 { margin-top: 0; }
 .guide .panel .hero-screenshot { margin-top: 22px; }
