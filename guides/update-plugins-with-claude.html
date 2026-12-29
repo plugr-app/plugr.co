@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Can Claude or ChatGPT Update Your Audio Plugins? | Plugr</title>
+  <meta name="description" content="Yes, on a Mac, with some setup. What Claude and ChatGPT can and can’t do with your VST, AU, and AAX plugins." />
+  <link rel="canonical" href="https://plugr.co/guides/update-plugins-with-claude.html" />
+  <link rel="icon" href="/favicon.ico" sizes="32x32" />
+  <link rel="icon" type="image/svg+xml" href="/assets/brand/favicon.svg" />
+  <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://plugr.co/guides/update-plugins-with-claude.html" />
+  <meta property="og:title" content="Can Claude or ChatGPT Update Your Audio Plugins?" />
+  <meta property="og:description" content="Yes, on a Mac, with some setup. What Claude and ChatGPT can and can’t do with your VST, AU, and AAX plugins." />
+  <meta property="og:image" content="https://plugr.co/assets/brand/plugr-og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Plugr logo on deep ink: Built for producers who'd rather be making music." />
+  <meta name="theme-color" content="#100E1C" />
+  <link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/outfit-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/styles/plugr-tokens.css" />
+  <link rel="stylesheet" href="/styles/fonts.css" />
+  <link rel="stylesheet" href="/styles/main.css?v=6" />
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="71e09bff-65fa-4882-a141-3a10d854eff1" data-domains="plugr.co"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-nav">
+  <div class="site-nav-inner">
+    <a href="/" class="brand" aria-label="Plugr home"><img src="/assets/brand/plugr-wordmark-on-dark.svg" alt="Plugr" width="120" height="46" /></a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+    </button>
+    <ul class="nav-links" id="primary-nav">
+      <li><a href="/features.html">Features</a></li>
+      <li><a href="/pricing.html">Pricing</a></li>
+      <li><a href="/support/">Support</a></li>
+      <li><a href="/about.html">About</a></li>
+      <li><a href="/download.html" class="cta" data-download data-mobile-label="Get the link" data-umami-event="Download CTA" data-umami-event-spot="nav">Try free</a></li>
+    </ul>
+  </div>
+</header>
+<main id="main">
+
+<section class="section">
+  <article class="prose guide">
+    <h1>Can Claude or ChatGPT update your audio plugins?</h1>
+    <p class="lead">Yes, Claude can, on a Mac, with some setup. By itself it doesn’t know which plugins you have or which are out of date. Connect it to Plugr, a Mac plugin manager, and it gets that list. Then Claude can open your update managers and click through the installers. ChatGPT can read the same list, but we’ve only tested installing with Claude.</p>
+
+    <h2>What you need</h2>
+    <ul>
+      <li>Plugr, open on your Mac. The free trial works.</li>
+      <li>The Claude desktop app, and a paid Claude plan with computer use on.</li>
+    </ul>
+
+    <h2>How to do it</h2>
+    <ol>
+      <li>In Plugr, choose Help &gt; Preferences &gt; Claude &amp; ChatGPT and connect Claude.</li>
+      <li>Ask Claude, “Which of my plugins need updating?” Tell it which ones to skip.</li>
+      <li>Say, “Update my plugins.” Claude opens Native Access, Waves Central, and your other update managers, and works through them one at a time.</li>
+      <li>Stay nearby. You may need to sign in, type your Mac password, or approve an installer.</li>
+    </ol>
+
+    <h2>What to watch for</h2>
+    <ul>
+      <li><strong>Paid upgrades.</strong> A new major version may cost money. Plugr marks those “Major upgrade”.</li>
+      <li><strong>Songs you’re finishing.</strong> Update after they’re done. A new version can change how a plugin sounds or loads.</li>
+      <li><strong>Your privacy.</strong> The library details Claude or ChatGPT asks for become part of your chat with them. Nothing is shared with them unless you connect them.</li>
+    </ul>
+
+    <div class="panel">
+    <h2>What else you can ask</h2>
+    <p>“Which plugins do my projects use that I don’t have anymore?” “What reverb do I use the most?” “Tag everything I use for mastering.” <a href="/features.html#update-with-claude">See the Claude and ChatGPT features</a>.</p>
+    <div class="claude-chat" role="img" aria-label="Example: you ask Claude to update your plugins. It finishes Native Access, works through Softube Central, and has the direct downloads left.">
+        <div class="msg you">Update my plugins.</div>
+        <div class="tool">plugr · list_updates</div>
+        <div class="msg claude">On it. I’ll go one update app at a time.
+          <ul class="todo">
+            <li class="done"><strong>Native Access</strong> Done</li>
+            <li class="now"><strong>Softube Central</strong> Clicking through the installer</li>
+            <li><strong>Direct downloads</strong> Next</li>
+          </ul></div>
+        <div class="caption">An example</div>
+      </div>
+    </div>
+
+    <p class="text-center guide-cta">
+      <a class="btn btn-primary btn-lg" href="/download.html">Try Plugr free for 14 days</a>
+    </p>
+
+    <nav class="more" aria-label="More guides"><a href="/guides/check-plugin-updates-mac.html">Check your plugins for updates by hand</a><a href="/guides/see-which-plugins-you-use.html">See which plugins you actually use</a></nav>
+  </article>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="container-wide">
+    <div class="site-footer-grid">
+      <div><div class="brand"><img src="/assets/brand/plugr-wordmark-on-dark.svg" alt="Plugr" width="120" height="46" /></div><p class="footer-tag">The ultimate music production companion app for Mac.</p></div>
+      <div><h2 class="footer-title">Product</h2><ul><li><a href="/features.html">Features</a></li><li><a href="/pricing.html">Pricing</a></li><li><a href="/download.html">Download</a></li><li><a href="/changelog.html">Changelog</a></li><li><a href="/visualizr/">Visualizr (free)</a></li></ul></div>
+      <div><h2 class="footer-title">Support</h2><ul><li><a href="/support/">Help center</a></li><li><a href="/support/getting-started.html">Getting started</a></li><li><a href="/support/faq.html">FAQ</a></li><li><a href="/support/troubleshooting.html">Troubleshooting</a></li><li><a href="/guides/check-plugin-updates-mac.html">Check for plugin updates</a></li><li><a href="/guides/find-missing-plugins.html">Find missing plugins</a></li><li><a href="/guides/macos-28-plugins.html">macOS 28 plugins</a></li><li><a href="/guides/see-which-plugins-you-use.html">Plugins you actually use</a></li><li><a href="/guides/find-unactivated-plugins.html">Unactivated plugins</a></li><li><a href="/guides/update-plugins-with-claude.html">Update with Claude</a></li><li><a href="/support/contact.html">Contact</a></li></ul></div>
+      <div><h2 class="footer-title">Legal</h2><ul><li><a href="/legal/terms.html">Terms of Service</a></li><li><a href="/legal/privacy.html">Privacy Policy</a></li><li><a href="/legal/refund.html">Refund Policy</a></li><li><a href="/legal/eula.html">License Agreement</a></li><li><a href="/about.html">About</a></li></ul></div>
+    </div>
+    <p class="footer-note">Product and company names mentioned on this site, including Ableton, Logic Pro, FL Studio, and plugin developers, are trademarks of their respective owners. Plugr is not affiliated with or endorsed by them. Trouble using this site? Email <a href="mailto:hello@plugr.co">hello@plugr.co</a>.</p>
+    <div class="site-footer-bottom"><span>© 2026 Plugr™. Made by a real working producer</span><span><a href="mailto:hello@plugr.co">hello@plugr.co</a></span></div>
+  </div>
+</footer>
+<script>(function(){var b=document.querySelector('.nav-toggle'),n=document.getElementById('primary-nav');if(!b||!n)return;b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');b.setAttribute('aria-expanded','false');}});})();</script>
+<script defer src="/scripts/site.js"></script>
+</body>
+</html>
