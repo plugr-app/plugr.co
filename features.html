@@ -25,7 +25,7 @@
   <link rel="preload" href="/assets/fonts/outfit-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/styles/plugr-tokens.css" />
   <link rel="stylesheet" href="/styles/fonts.css" />
-  <link rel="stylesheet" href="/styles/main.css?v=7" />
+  <link rel="stylesheet" href="/styles/main.css?v=14" />
   <script defer src="https://cloud.umami.is/script.js" data-website-id="71e09bff-65fa-4882-a141-3a10d854eff1" data-domains="plugr.co"></script>
 </head>
 <body>
@@ -187,16 +187,23 @@
           Plugr knows hundreds of developers out of the box (FabFilter, Soundtoys, Native Instruments, iZotope, Valhalla, UAD, Plugin Alliance, Cableguys, Xfer Records, and many more) and tells you when a new version is out and where to get it.
         </p>
         <ul class="checks">
+          <li>Go through your updates one update manager or developer at a time, and finish each one before you move on</li>
+          <li>Install some updates right in Plugr. It checks who signed the installer first</li>
           <li>“Major upgrade” badges for big version jumps, and the option to ignore paid upgrades while still getting free updates</li>
+          <li>Not ready for one? Ignore it for a few days, weeks, or months, and it comes back</li>
           <li>A Mac notification when a check finds something new, and one click to check your whole library</li>
-          <li>For a developer Plugr doesn’t know yet, it can search their site for the proper update source, or you can provide it if you know it. Then it will use that information to try to find the update source for all other plugins from that developer.</li>
+          <li>Missing a developer? Plugr can search their site, or you can add the page yourself. Then it tries the same source for their other plugins</li>
           <li>Share working sources with other users (you can turn this off), so Plugr keeps getting better</li>
         </ul>
+        <p class="fine">Install works with some plugins from FabFilter, Tokyo Dawn Labs, D16 Group, oeksound, SoundRadix, Acon Digital, Modalics, and Youlean. Your Mac asks for your password once per batch, or you can turn on installs without it in Preferences.</p>
       </div>
-      <div class="visual">
-        <img src="/assets/screenshots/updates-detail.png"
-             alt="Plugr detail panel for Massive X: v2.1.0 is available, with buttons to update it in Native Access or open the plugin"
-             width="640" height="588" loading="lazy" />
+      <div class="visual ui ui-list ui-walk" role="img" aria-label="Plugr’s Review updates list: Native Access and Waves Central each have an Open button, FabFilter and D16 Group have an Install button, and Valhalla DSP opens its website">
+<div class="head"><b>Review updates</b><span>19 updates to go</span></div>
+<ul><li><b class="num">9</b><span><strong>Native Instruments and iZotope</strong><span class="dev">in Native Access</span></span><span class="btn2">Open</span></li>
+<li><b class="num">4</b><span><strong>Waves</strong><span class="dev">in Waves Central</span></span><span class="btn2">Open</span></li>
+<li><b class="num">3</b><span><strong>FabFilter</strong><span class="dev">Pro-C 3 and 2 more</span></span><span class="btn1">Install</span></li>
+<li><b class="num">2</b><span><strong>D16 Group</strong><span class="dev">Decimort 2 and Devastor 2</span></span><span class="btn1">Install</span></li>
+<li><b class="num">1</b><span><strong>Valhalla DSP</strong><span class="dev">valhalladsp.com</span></span><span class="btn2">Open</span></li></ul>
       </div>
     </div>
 
@@ -230,7 +237,7 @@
         <ul class="checks">
           <li>Charts of your most-used instruments, effects, and developers, your years, and your tempos. Click any of them to see those projects</li>
           <li>Tempo and key detected in every project, plus the DAW version it was saved in (Ableton Live and FL Studio)</li>
-          <li>Ratings (A to F), your own workflow statuses, tags, and notes for every project</li>
+          <li>Ratings (A to F), your own workflow statuses, tags, and notes for every project. Set a status or tags on many at once, and hide the ones you’re done with</li>
           <li>Bounces found automatically and playable inline, so you can compare versions without opening your DAW</li>
           <li>Leave comments at any point in a song, like “vocal too loud” at 1:12, and tick them off as you fix them</li>
           <li>Jump from a project into your DAW, or from a plugin to every session that uses it</li>
@@ -276,7 +283,8 @@
     <h2 class="list-title">No surprises when you open an old project</h2>
     <dl class="more-list">
       <div><dt>Missing plugins, listed</dt><dd>Plugr lists the plugins your projects use that aren’t installed on this Mac. If you only have a newer version (Neutron 5 instead of Neutron 2, say), it’s listed separately, with a link to the version you do have. Click a missing plugin to get it in its maker’s update manager or on their website. If Plugr isn’t sure who makes it, it searches the web.</dd></div>
-      <div><dt>Ready for macOS 28</dt><dd>macOS 28 drops Rosetta, so Intel-only plugins stop loading. Plugr flags them now, finds leftover Intel copies you can delete, and tells you when an update has a native version.</dd></div>
+      <div><dt>Lost a VST2? Use the VST3</dt><dd>Plugr tells you when an Ableton project needs a VST2 you no longer have. If you have the VST3, it can save a copy of the project that uses it, with your settings. Your original isn’t changed. 41 plugins are tested, and others come with no guarantee. Save the copy in Live, and Plugr tells you which of those came across.</dd></div>
+      <div><dt>Ready for macOS 28</dt><dd>macOS 28 drops Rosetta, so Intel-only plugins stop loading. Plugr flags them now, tells you when an update has a native version, and lets you move the ones you don’t need to the Trash together.</dd></div>
     </dl>
   </div>
 </section>
@@ -306,8 +314,8 @@
           The rest are direct downloads. Want the links?</div>
         <div class="msg you">Which plugins do my projects use that I don’t have anymore?</div>
         <div class="tool">plugr · missing_plugins</div>
-        <div class="msg claude">Three stand out: <strong>SC BitCrusher</strong> (13 projects), <strong>Serum 2 FX</strong> (11), and <strong>Arcade</strong> (6). Serum 2 FX is in projects from this year, so that one’s worth reinstalling first.</div>
-        <div class="caption">A real conversation with a real library</div>
+        <div class="msg claude">Two stand out: <strong>CamelCrusher</strong> (195 projects) and <strong>Arcade</strong> (21). Arcade is in projects from this year, so I’d reinstall that one first.</div>
+        <div class="caption">An example, with real numbers from my library</div>
       </div>
     </div>
 
@@ -386,6 +394,7 @@
     <h2 class="list-title">And the rest</h2>
     <dl class="more-list">
       <div><dt>Duplicate detection</dt><dd>Spots older copies of a plugin sitting next to newer versions.</dd></div>
+      <div><dt>Scans while you sleep</dt><dd>Pick a day and time, and License Checks and update checks start by themselves.</dd></div>
       <div><dt>Bulk edits with undo</dt><dd>Rename, retag, or apply a source to hundreds of plugins at once, and undo any of it in one click.</dd></div>
       <div><dt>Right-click actions</dt><dd>Favorite, hide, ignore updates, rescan, tag, recategorize, or move to Trash from one menu.</dd></div>
       <div><dt>Custom categories</dt><dd>Add your own, like “Mastering Suite” or “Live FX”, when Effect and Instrument aren’t enough.</dd></div>

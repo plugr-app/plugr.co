@@ -1374,6 +1374,8 @@ main > section.deadline { background: linear-gradient(100deg, #4A1420, #2A0F1C 7
 .ui-list li { display: flex; align-items: center; gap: 13px; padding: 11px 14px; }
 .ui-list li + li { border-top: 1px solid var(--ul); }
 .ui-list li em { margin-left: auto; }
+.ui-walk .num { width: 22px; flex: none; font-size: 20px; color: #B9B3EC; text-align: center; }
+.ui-walk li > .btn1, .ui-walk li > .btn2 { margin-left: auto; flex: none; }
 .ui-list .sq { width: 8px; align-self: stretch; border-radius: 4px; background: var(--k); flex: none; }
 
 /* Project charts */
