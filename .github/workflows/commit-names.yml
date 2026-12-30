@@ -1,0 +1,30 @@
+name: Commit names
+
+# Every commit in this repo is made as plugr-app, with no co-author, session,
+# or "Generated with" lines. If this fails, fix the commit before merging:
+#   git config user.name plugr-app
+#   git config user.email 291190457+plugr-app@users.noreply.github.com
+#   git commit --amend --reset-author
+
+on: push
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          git clone -q --bare --filter=blob:none "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" site
+          cd site
+          # Commits before this one aren't checked.
+          range="45ffd0a..$GITHUB_SHA"
+          me='plugr-app <291190457+plugr-app@users.noreply.github.com>'
+          git log --format='%h %an <%ae> / %cn <%ce>' "$range" > ../names
+          git log --format='%h %B' "$range" > ../messages
+          bad=0
+          grep -vF -e "$me / $me" -e "$me / GitHub <noreply@github.com>" ../names && bad=1
+          grep -iE '^([0-9a-f]+ )?(co-authored-by:|[a-z]+-session:|.*generated with \[)' ../messages && bad=1
+          if [ "$bad" = 1 ]; then echo "::error::A commit isn't under plugr-app alone. See .github/workflows/commit-names.yml."; exit 1; fi
+          echo "All commits are under plugr-app."
